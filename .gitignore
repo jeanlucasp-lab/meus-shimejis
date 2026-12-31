@@ -1,0 +1,8 @@
+# O programa montado: rode codigo/compilar.ps1
+*.exe
+# Criados pelo programa em cada PC
+preferencias.txt
+sites.txt
+vistas.txt
+# Fotos de teste
+ferramentas/*.png

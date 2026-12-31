@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Rolagem 0 0</title>
+<!-- Página do teste "rolar": rola sozinha e diz no título a fase e quanto já rolou. -->
+<style>body{margin:0;font:16px sans-serif;height:100vh;display:flex;flex-direction:column;overflow:hidden}header{height:110px;background:#ccd}main{flex:1;overflow:auto}button{display:block;width:460px;height:60px;margin:90px auto}footer{height:160px;background:#ccd}footer button{margin:80px auto 0}</style>
+<header>topo fixo</header><main id="m"></main><footer><button>caixa fixa</button></footer>
+<script>
+for (let i = 0; i < 60; i++) { let b = document.createElement('button'); b.textContent = 'caixa ' + i; m.append(b) }
+// Cada fase: segundos e quanto rola. A roda do mouse são três puxões; a rápida leva a caixa para fora.
+const fases = [[4.5, 0], [1.2, 130], [1.5, 0], [1.2, -130], [1.5, 0], [0.18, 100], [0.18, 100], [0.18, 100], [1.8, 0], [1, 900], [2, 0]];
+let inicio = performance.now(), base = 3000;
+function quadro(agora) {
+  let t = (agora - inicio) / 1000, y = base, k = 0;
+  while (k < fases.length && t > fases[k][0]) { t -= fases[k][0]; y += fases[k][1]; k++ }
+  if (k == fases.length) { inicio = agora; k = 0; t = 0; y = base }
+  y += fases[k][1] * t / fases[k][0]; m.scrollTop = y; document.title = 'Rolagem ' + k + ' ' + m.scrollTop.toFixed(1); requestAnimationFrame(quadro)
+}
+requestAnimationFrame(quadro)
+</script>

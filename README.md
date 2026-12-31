@@ -1,0 +1,127 @@
+# Meus Shimejis
+
+![Os personagens](personagens.png)
+
+Seus personagens favoritos vivem na tela: andam, voam, escalam e fazem cenas. No foco, o escolhido digita junto com você, marca o tempo de estudo e, se você abre Instagram, TikTok e afins, atira alguma coisa no X e fecha a aba.
+
+*Desktop pets with a built-in pomodoro timer for Windows, in Brazilian Portuguese. Plain C# and WPF, no dependencies: it builds with the compiler that ships with Windows. Unofficial, non-commercial fan project.*
+
+- 13 personagens, até três na tela, cada um com o seu jeito de andar, falar e reagir
+- mais de mil conversas e cenas entre eles
+- pomodoro com pausas e bloqueio de sites que distraem
+- sem internet, sem anúncio e sem guardar nada do que você digita
+
+## Como instalar
+
+Precisa do Windows 10 ou 11. Não precisa instalar mais nada nem ser administrador.
+
+1. Clique em **Code > Download ZIP**, no alto desta página, e extraia a pasta.
+2. Abra a pasta extraída, clique com o botão direito num espaço vazio e escolha **Abrir no Terminal**.
+3. Monte o programa:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File codigo\compilar.ps1
+```
+
+4. Instale:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File codigo\instalar.ps1
+```
+
+Ele abre sozinho e passa a aparecer no Menu Iniciar. Para atualizar, repita os passos.
+
+## Como usar
+
+| Quero | Faço |
+|---|---|
+| Abrir | Pesquiso "Meus Shimejis" no Menu Iniciar |
+| Começar o foco | Botão direito > Começar foco (o relógio aparece na mesinha) |
+| Pausar | Clico no relógio |
+| Mudar foco, pausas e rodadas | Botão direito > Pomodoro |
+| Pular a pausa | Botão direito > Pular a pausa (aparece durante a pausa) |
+| Trocar o personagem | Botão direito nele > Personagem |
+| Pôr ou tirar a armadura do Tony | Espero, ou botão direito > Vestir a armadura / Tirar a armadura |
+| Ter até três na tela | Botão direito > Companhia, e escolho um ou dois (somem durante o foco e voltam na pausa) |
+| Tirar um da companhia | Botão direito nele > Tirar da tela |
+| Ver uma interação entre eles | Espero, ou botão direito > Interagir agora |
+| Mudar o tamanho | Botão direito > Tamanho |
+| Mudar de lugar | Arrasto: cada um fica pendurado por uma peça da roupa (dá para sacudir e arremessar) |
+| Ver uma fala | Clico rápido nele |
+| Ver uma cena | Clico rápido duas vezes |
+| Deixar quieto na mesinha | Botão direito > Passear pela tela |
+| Fazer carinho | Clico no personagem e seguro |
+| Escolher os sites | Botão direito > Sites bloqueados, um por linha, e salvo |
+| Fechar | Botão direito > Fechar |
+| Desinstalar | Configurações do Windows > Aplicativos > Meus Shimejis (apaga também os ajustes) |
+
+O menu do botão direito é o mesmo em todos. **Personagem** e a armadura mudam aquele em que você clicou; o resto, inclusive Fechar, vale para o programa todo. O personagem principal é o que fica na mesinha durante o foco; só ele não tem **Tirar da tela**.
+
+O pomodoro alterna foco e pausa sozinho e, depois de algumas rodadas, dá uma pausa longa. Na pausa, os sites ficam liberados. Para usar só o foco, escolha Pausa curta > Sem pausa.
+
+O programa conta quantos focos você completa no dia, mesmo se for fechado, e o personagem comemora de três em três. O dia vira às 5 da manhã.
+
+A aba só é fechada com o relógio de foco rodando. Fechou sem querer? **Ctrl+Shift+T** traz a aba de volta.
+
+## As interações
+
+Com dois ou três na tela, eles correm uns na direção dos outros e se cruzam no chão. Às vezes param e fazem uma cena; nas outras, só passam um pelo outro. Em **Interagir agora**, eles correm até se encontrar e a cena acontece sempre. Cada dupla e cada trio tem 15, e nenhuma se repete até passarem todas:
+
+- 5 conversas.
+- 5 interações físicas padrão, que valem para qualquer grupo, como a briga na nuvem de fumaça.
+- 5 interações físicas originais do grupo.
+
+O Tony Stark e o Homem de Ferro são a mesma pessoa: ele passa um bom tempo de cada jeito e troca sozinho. Cada forma tem as suas 15 interações com cada um.
+
+Você pode repetir o mesmo personagem, como dois Thors: cada um veio de um universo. Em **Companhia**, clique nele de novo; para tirar, use **Tirar**. Cada um tem 5 conversas e 5 físicas próprias para quando encontra ele mesmo.
+
+Cada um também tem duas frases famosas que viram conversa, e os outros reagem. As duplas têm falas escritas uma por uma. Nos trios, cada personagem comanda cenas suas e os outros dois reagem do jeito deles. O programa lembra o que já passou, mesmo depois de fechado.
+
+### Meus trios
+
+Clique com o botão direito em qualquer personagem e abra **Meus trios**. Em **Montar um trio**, clique em três personagens (pode repetir o mesmo): eles aparecem na hora e o trio fica guardado. Depois, é só clicar no nome dele. Cabem cinco; para trocar, use **Apagar um trio**.
+
+Estes cinco trios têm também cenas que só acontecem com eles:
+
+- Homem de Ferro, Capitão América e Thor
+- Capitão América, Leon e Johnny Silverhand
+- Thor, Meliodas e Satoru Gojo
+- Harry Potter, Satoru Gojo e Mahito
+- Johnny Silverhand, Sam, Billie Eilish e Olivia Rodrigo
+
+O principal só participa com "Passear pela tela" ligado. Arrastar alguém, começar o foco ou abrir um vídeo em tela cheia interrompe a cena.
+
+Você também pode jogar um em cima do outro: solte acima de alguém que esteja no chão da tela, e os dois reagem.
+
+Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica como), rode o `compilar.ps1` e depois o `instalar.ps1`.
+
+## O que tem na pasta
+
+- `MeusShimejis.exe`: o programa montado. O instalado é uma cópia dele, em `%LOCALAPPDATA%\Programs\Meus Shimejis`.
+- `sites.txt` e `preferencias.txt`: criados pelo programa, ao lado dele. Guardam os sites, o seu personagem, tamanho e lugar, quantos focos você fez no dia e os seus trios.
+- `vistas.txt`: as cenas que já passaram. Pode apagar para começar de novo.
+- `codigo/`: `MeusShimejis.cs` (funcionamento), `Fichas.cs` (cada personagem: cores, corpo, pose e rosto), `Cenas.cs` (cenas e falas de um só), `Pegadas.cs` (reação de cada um ao ser pego com o mouse), `Quedas.cs` (ao ser jogado), `Batidas.cs` (quando cai em cima de outro), `Dias.cs` (sono, comemoração e pausa pulada), `Encontros.cs` (movimentos das interações), `encontros.txt` (falas das interações), `Objetos.cs` (armas e objetos), `Personagens.cs` (rosto e cabelo), `Boneco.cs` (poses e movimento), `compilar.ps1`, que monta o programa de novo, e `instalar.ps1`, que instala ou atualiza neste PC (rode depois do `compilar.ps1`).
+- `GUIA-DE-PERSONAGENS.md`: como criar um personagem do zero e o histórico das mudanças. `ferramentas/` tira fotos do programa para conferir o desenho.
+- `PROJETO.md`: o arquivo base, com as regras e decisões do projeto. `personagens/` tem a personalidade de cada um, `PENDENCIAS.md` tem as ideias para depois e `CLAUDE.md` faz o Claude ler o arquivo base sozinho.
+- `CONTRIBUTING.md`: como contribuir. `AVISO.md`: de quem são os personagens. `LICENSE`: a licença. `.github/`: a conferência automática do GitHub.
+- `icone/`: o ícone.
+- `personagens.png`: foto de todos os personagens.
+
+## Bom saber
+
+- Ele voa até as janelas abertas, pousa em cima e pula de uma para outra. Maximizada ou encostada no alto da tela não serve de piso.
+- Caixas, painéis e botões largos da janela da frente também servem de piso. O programa não lê o texto deles.
+- Se você rolar a página com ele em cima, ele se equilibra e vai junto. Se a caixa sumir, ele cai. Para isso, o programa compara a imagem daquela caixa, só na memória: nada é guardado nem enviado.
+- A guarda de sites foi feita para Edge, Chrome, Brave, Opera e Vivaldi.
+- O Gojo puxa a venda para o pescoço quando fica sério ou encantado, e depois põe de volta.
+- A Ashley e o Leon aparecem nas cenas um do outro. Se os dois já estiverem na tela, essas cenas esperam.
+- Num vídeo ou jogo em tela cheia, ele some e volta depois.
+- Ele percebe que uma tecla foi apertada para mexer a mão. Não guarda nem envia o que você digita, e não usa internet.
+
+## Contribuir
+
+Veja o [CONTRIBUTING](CONTRIBUTING.md). Para criar um personagem, siga a [REGRA](REGRA.md) e o [guia](GUIA-DE-PERSONAGENS.md).
+
+## Licença
+
+O código é aberto, com a [licença MIT](LICENSE). Os personagens são homenagens de fã, sem ligação com os donos das obras nem com as pessoas retratadas, e **não** fazem parte da licença: não venda nada com eles. Os detalhes estão no [AVISO](AVISO.md).

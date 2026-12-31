@@ -1,0 +1,23 @@
+name: Compilar
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Monta o programa e confere as falas
+        shell: powershell
+        run: ./codigo/compilar.ps1
+      - name: Monta a ferramenta de fotos e testa
+        shell: powershell
+        run: |
+          ./ferramentas/montar.ps1
+          ./ferramentas/fotos.exe conferir
