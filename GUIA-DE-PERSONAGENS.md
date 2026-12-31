@@ -481,7 +481,7 @@ O Tony fica de 18 a 28 minutos, e o Homem de Ferro, de 12 a 20. O tempo está em
 
 ## Ferramenta de fotos
 
-Mostra o programa em imagem, sem abrir nada na tela, menos em `vivo`, `filme` e `rolar`. Monte uma vez a cada mudança:
+Mostra o programa em imagem e testa, **sem abrir nada na tela**: os testes que põem personagem para andar rodam em outra área de trabalho do Windows, que não aparece, em prioridade baixa (`Escondido`, em `Fotos.cs`). Teste novo desse tipo entra na lista `Abrem`: quem usa o computador não pode ser atrapalhado (pedido de 31/12/2026). A exceção é `rolar`, que lê a imagem da tela: ele só abre com a palavra `visivel` no fim, depois de combinar com a pessoa. Monte uma vez a cada mudança:
 
 ```powershell
 & .\ferramentas\montar.ps1
@@ -507,9 +507,9 @@ Depois rode `ferramentas\fotos.exe` com um destes:
 | `puxar` | pega cada um com o mouse, nos três tamanhos e dos dois lados, e confere se a peça fica embaixo da seta e se as falas vêm na hora |
 | `jogar` | simula arremessos de todos e confere se a reação acaba; `jogar 0 4` até `jogar 3 4` dividem em quatro. Este, `trios` e `atualizar` gravam as preferências na pasta do `fotos.exe`: para rodar junto com outro, copie o `fotos.exe` para uma pasta só dele, senão aparece falha falsa |
 | `encontro batida "Thor+Leon" saida.png 8 0.5 8` | o segundo caindo em cima do primeiro; `batida:2` troca as falas |
-| `bater` | joga cada um em cima de todos, inclusive do igual, 2.445 vezes, e confere o fim; `bater 0 8` até `bater 7 8` fazem um oitavo cada e podem rodar juntos (3 minutos) |
+| `bater` | joga cada um em cima de todos, inclusive do igual, 2.784 vezes, e confere o fim; `bater 0 8` até `bater 7 8` fazem um oitavo cada; quatro por vez, leva 2 minutos |
 | `cena Thor noite saida.png 2 0.6 2 4.4` | o bocejo; com `festa`, a comemoração; com `rola`, o jeito de se firmar |
-| `rolar "Leon" saida.png` | abre uma página de teste no Edge, que rola sozinha, e confere se ele vai junto e cai no limite. Com `fixa`, usa uma caixa que não rola e arrasta a janela; com `fotos`, fotografa. Não mexa no mouse durante o teste (20 segundos) |
+| `rolar "Leon" saida.png visivel` | abre uma página de teste no Edge, que rola sozinha, e confere se ele vai junto e cai no limite. Com `fixa`, usa uma caixa que não rola e arrasta a janela; com `fotos`, fotografa. Não mexa no mouse durante o teste (20 segundos) |
 | `maos saida.png 0.6 ergue:varinha aponta fala` | todos os personagens em cada gesto, com ou sem objeto, para achar braço torto |
 | `trios` | testa os trios guardados, o personagem repetido, a memória das cenas e a batida em cima de janela |
 | `cruzar` | dois correm um para o outro 120 vezes: confere que às vezes fazem cena, às vezes só passam, e que ninguém é arrastado |
@@ -538,6 +538,7 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
+- **31/12/2026: testes escondidos.** Os testes abriam personagens e menus por cima de tudo e atrapalhavam quem usava o computador. Agora o `fotos.exe` roda esses testes em uma área de trabalho invisível, e ficou bem mais rápido. `bater` e `jogar` se dividem em quantas partes quiser.
 - **31/12/2026: Ana Jords na lista.** Cinco cenas, rotina, pegada, queda, batida, rolagem, dia, 160 interações, dois bordões e a reação dela às cenas e aos bordões de todos. Coreografias novas: `caverna` e `castigo`; poses novas: `pondera` (parada) e `fone` (pendurada pelo arco do fone); objeto novo: `planner`.
 - **31/12/2026: 1155 do ET na lista.** Cinco cenas, rotina, pegada, queda, batida, rolagem, dia, 150 interações, dois bordões e a reação dele às cenas e aos bordões de todos. Coreografias novas: `sucata` e `ventoinha`; poses e gestos novos: `examina` (parado), `aba` (pendurado pelo boné) e `bone` (segura o boné); objetos novos: `placa` e `memoria`. Boné com cabelo em mechas usa `Elmo`. O site não ganha personagem novo: o `documentos.ps1` confere só quem já está lá.
 - **31/12/2026: articulações.** Cada braço e cada perna passou a ter duas metades, desenhadas por `Parte`: a de cima, a mão ou o sapato, e a de baixo por cima. Por fora, a dobra faz ponta; por dentro, o contorno de baixo entra no de cima e vira vinco. Acima de 115 graus (`Fechada`), o antebraço passa na frente do braço. O ombro e o quadril que ficam sobre a roupa têm o contorno por baixo do tronco e só uma costura fina por cima (`nasce`). Com as duas mãos na frente, o braço de trás é desenhado primeiro. No gesto "come", os cotovelos apontam para baixo.
