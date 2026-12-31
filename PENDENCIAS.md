@@ -38,6 +38,8 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
 
    Cuidado já combinado: braço chibi é curto. Nada de braço comprido, tipo polvo; na dobra, basta aparecer um pouco do cotovelo.
 
+3. **Redesenhar o Hawk, o porco do Meliodas.** Ele está muito pequeno e com cara estranha. Antes de desenhar, procurar imagens dele no anime para usar de referência; nenhuma entra no repositório. Aumentar o tamanho ao lado do Meliodas e mostrar o desenho antes de instalar. O desenho fica em `Hawk`, chamado nas cenas do Meliodas (`Cenas.cs`).
+
 ## Para depois: interação com você
 
 Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as interações são só entre os personagens: **não comece nenhuma destas sem um pedido.** Nenhuma pode usar internet, ler o texto das janelas, guardar o que é digitado ou mexer no mouse de verdade.
