@@ -92,9 +92,10 @@ Toda mudança atualiza os documentos **no mesmo envio** (pedido de 31/12/2026). 
 | desenho de um personagem | `personagens.png` (`fotos.exe retrato personagens.png`) e, se ele aparece lá, `interacoes.gif` |
 | item de menu | a tabela "Como usar" do README |
 | arquivo novo em `codigo/` | a lista "Como mexer", abaixo |
+| fala, desenho, personagem ou número citado no site | o [site](https://meus-shimejis.github.io), que tem o próprio [repositório](https://github.com/meus-shimejis/meus-shimejis.github.io) |
 | ideia pronta | [PENDENCIAS](PENDENCIAS.md): passe para "Já feito" |
 
-`ferramentas/documentos.ps1` confere nomes, contas, menu, arquivos, links, histórico e a foto da turma. Ele roda também no GitHub: **enquanto algo estiver velho, nenhuma versão é publicada.** O que ele não sabe conferir, como o sentido de um texto, continua sendo leitura: releia o que fala do que você mudou.
+`ferramentas/documentos.ps1` confere nomes, contas, menu, arquivos, links, histórico, a foto da turma e, no computador que tem a pasta do site ao lado, as falas e os números dele. Ele roda também no GitHub: **enquanto algo estiver velho, nenhuma versão é publicada.** O que ele não sabe conferir, como o sentido de um texto, continua sendo leitura: releia o que fala do que você mudou.
 
 A pessoa dona do projeto quer acrescentar mais personagens no futuro, e eles devem nascer com a mesma qualidade dos atuais.
 

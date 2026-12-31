@@ -29,12 +29,6 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    - [x] Billie Eilish: desenhado pela referência
    - [x] Olivia Rodrigo: desenhado pela referência
 
-2. **Criar um site de uma página para baixar o programa.** No GitHub, quem chega vê primeiro uma lista de arquivos, e isso assusta quem não programa. O site mostra a animação (`interacoes.gif`), os personagens e um botão grande de baixar. É também o link para usar nas postagens.
-
-   O endereço já está no ar: [meus-shimejis.github.io](https://meus-shimejis.github.io). O código dele fica em [meus-shimejis/meus-shimejis.github.io](https://github.com/meus-shimejis/meus-shimejis.github.io) e, por enquanto, só leva para este projeto. **Antes de montar a página, vem uma pesquisa com a pessoa dona do projeto.**
-
-   A lista de personagens dele precisa entrar no `ferramentas/documentos.ps1`, para não ficar velha.
-
 ## Para depois: interação com você
 
 Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as interações são só entre os personagens: **não comece nenhuma destas sem um pedido.** Nenhuma pode usar internet, ler o texto das janelas, guardar o que é digitado ou mexer no mouse de verdade.
@@ -70,6 +64,7 @@ Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as 
 
 ## Já feito
 
+- Site para baixar o programa: [meus-shimejis.github.io](https://meus-shimejis.github.io), com os personagens para pegar e soltar, as conversas, o foco e as dúvidas. O código dele fica em [meus-shimejis/meus-shimejis.github.io](https://github.com/meus-shimejis/meus-shimejis.github.io).
 - Instalação silenciosa: o exe baixado se instala sozinho no primeiro clique, sem janela.
 - Atualização automática de quem já instalou.
 - Repositório pronto para código aberto: licença, aviso sobre os personagens, instalação, como contribuir e conferência automática.
