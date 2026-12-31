@@ -506,6 +506,7 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
+- **31/12/2026: articulações.** Cada braço e cada perna passou a ter duas metades, desenhadas por `Parte`: a de cima, a mão ou o sapato, e a de baixo por cima. Por fora, a dobra faz ponta; por dentro, o contorno de baixo entra no de cima e vira vinco. Acima de 115 graus (`Fechada`), o antebraço passa na frente do braço. O ombro e o quadril que ficam sobre a roupa têm o contorno por baixo do tronco e só uma costura fina por cima (`nasce`). Com as duas mãos na frente, o braço de trás é desenhado primeiro. No gesto "come", os cotovelos apontam para baixo.
 - **31/12/2026: Elizabeth.** Três falas soltas e nove conversas do Meliodas citam a Elizabeth; a história dos dois está em `personagens/meliodas.md`.
 - **31/12/2026: caneca.** `Caneca` foi redesenhada: o ponto zero é a alça, na mão, e o corpo fica à frente (`CanecaAtras` para o gesto "ergue"). Gesto novo "bebe", em pé, que é a mania do Meliodas e vale na cena do Thor e no `brinde`, que com caneca abre mais espaço.
 - **31/12/2026: ícone do cogumelo.** `icone/icone.ico` tem sete tamanhos, de 16 a 256, cada um desenhado do vetor `img/icone.svg` do repositório do site; `icone.png` é o de 256.

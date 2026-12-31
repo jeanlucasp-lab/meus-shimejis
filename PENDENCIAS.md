@@ -29,16 +29,7 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    - [x] Billie Eilish: desenhado pela referência
    - [x] Olivia Rodrigo: desenhado pela referência
 
-2. **Arrumar as articulações de todos os personagens.** É o maior problema do desenho hoje, segundo a pessoa dona do projeto (31/12/2026). Ombro, cotovelo, punho, quadril, joelho e tornozelo precisam parecer dobras de um corpo, e não tubos emendados.
-
-   Como fazer:
-   1. Fotografar cada personagem em todas as poses e marcar onde a dobra fica ruim. Começar pelas que mais dobram: sentado, na beirada, escalando, na mesinha e pendurado.
-   2. Corrigir na base, que é uma só para todos: `Junta`, `Parte`, `Braco` e `NoOsso`, em `Boneco.cs`. Só depois ajustar o que for de um personagem.
-   3. Mostrar um personagem pronto, antes e depois, e esperar a aprovação antes de passar para os outros.
-
-   Cuidado já combinado: braço chibi é curto. Nada de braço comprido, tipo polvo; na dobra, basta aparecer um pouco do cotovelo.
-
-3. **Dar mais conteúdo a cada personagem: o mundo dele.** Pedido de 31/12/2026: eles ainda estão superficiais. Cada um deve falar da própria vida e das pessoas da história dele, e ter **muito mais falas** do que as 14 soltas de hoje.
+2. **Dar mais conteúdo a cada personagem: o mundo dele.** Pedido de 31/12/2026: eles ainda estão superficiais. Cada um deve falar da própria vida e das pessoas da história dele, e ter **muito mais falas** do que as 14 soltas de hoje.
 
    Como fazer, um personagem por vez:
    1. Pesquisar a obra e listar quem faz parte da vida dele: amigos, rivais, família, amor, lugares, acontecimentos e memes.
@@ -52,7 +43,7 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    - **Os outros:** analisar um por um e ver quem faz parte do mundo de quem. Os que são da mesma obra (Tony, Capitão e Thor; Leon e Ashley; Gojo e Mahito) falam das mesmas pessoas, cada um do seu lado.
    - **Billie Eilish e Olivia Rodrigo** são pessoas reais: só música, discos, shows e o que elas já disseram em público. Nada de vida amorosa, família ou fato inventado.
 
-4. **Atualizar o passo a passo de personagem novo, a [REGRA](REGRA.md).** Todo personagem deve nascer com esse conteúdo, sem precisar voltar depois.
+3. **Atualizar o passo a passo de personagem novo, a [REGRA](REGRA.md).** Todo personagem deve nascer com esse conteúdo, sem precisar voltar depois.
 
    O que acrescentar:
    1. **Descobrir primeiro o que ele é:** de série, filme, anime, jogo ou livro, ou uma pessoa real, como um cantor. A resposta decide o que pesquisar.
@@ -61,7 +52,7 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    4. **Definir uma quantidade mínima de falas,** bem maior que a de hoje, com uma parte só sobre as outras pessoas da história e outra sobre a vida dele.
    5. Ligar com quem já mora na tela e é da mesma obra.
 
-5. **Redesenhar o Hawk, o porco do Meliodas.** Ele está muito pequeno e com cara estranha. Antes de desenhar, procurar imagens dele no anime para usar de referência; nenhuma entra no repositório. Aumentar o tamanho ao lado do Meliodas e mostrar o desenho antes de instalar. O desenho fica em `Hawk`, chamado nas cenas do Meliodas (`Cenas.cs`).
+4. **Redesenhar o Hawk, o porco do Meliodas.** Ele está muito pequeno e com cara estranha. Antes de desenhar, procurar imagens dele no anime para usar de referência; nenhuma entra no repositório. Aumentar o tamanho ao lado do Meliodas e mostrar o desenho antes de instalar. O desenho fica em `Hawk`, chamado nas cenas do Meliodas (`Cenas.cs`).
 
 ## Para depois: interação com você
 
@@ -98,6 +89,7 @@ Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as 
 
 ## Já feito
 
+- Articulações de todos: cotovelo e joelho com ponta e vinco, ombro e quadril saindo do corpo.
 - Site para baixar o programa: [meus-shimejis.github.io](https://meus-shimejis.github.io), com os personagens para pegar e soltar, as conversas, o foco e as dúvidas. O código dele fica em [meus-shimejis/meus-shimejis.github.io](https://github.com/meus-shimejis/meus-shimejis.github.io).
 - Instalação silenciosa: o exe baixado se instala sozinho no primeiro clique, sem janela.
 - Atualização automática de quem já instalou.

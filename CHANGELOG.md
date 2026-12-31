@@ -4,6 +4,7 @@ As mudanças que você percebe no programa, da mais nova para a mais antiga. O n
 
 ## 31 de dezembro de 2026
 
+- **Braços e pernas que dobram de verdade.** O cotovelo e o joelho agora têm ponta e vinco, e o ombro e o quadril saem do corpo, em todos os personagens. Quem come segura a comida sem esconder o rosto.
 - **Meliodas fala da Elizabeth.** Ela agora aparece nas falas soltas dele e em conversas com nove personagens, incluindo ele mesmo.
 - **Meliodas com a caneca.** Ela cobria o rosto dele. Agora é maior, ele segura pela alça e bebe em pé, com o rosto livre. O Thor e os brindes entre os personagens melhoraram junto.
 - **Ícone novo.** O programa agora é um cogumelo laranja em fundo azul, o mesmo do [site](https://meus-shimejis.github.io).
