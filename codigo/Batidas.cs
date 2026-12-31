@@ -21,7 +21,7 @@ public static partial class Roteiro
     {
         { "Homem de Ferro", new Batida { Segura = true, // sobe e pega no ar
             Recebe = new[] { "Te peguei. De nada, aliás. A conta vai por e-mail.", "Calma, campeão. Eu caio todo dia. É hobby." },
-            Para = { { "Olivia Rodrigo", "Uma estrela caiu. Literalmente. Tudo inteiro?" }, { "Homem de Ferro", "Eu, caindo em mim. Péssimo piloto, ótimo gosto." }, { "Tony Stark", "Cadê a armadura? Eu te fiz uma, gênio." }, { "Capitão América", "Caiu do céu, picolé? Eu seguro." }, { "Thor", "Pesado assim? Foi o banquete ou o martelo?" }, { "Satoru Gojo", "O mais forte, resgatado por mim. Vou emoldurar." }, { "Billie Eilish", "Peguei a estrela do show. O seguro agradece." } },
+            Para = { { "Olivia Rodrigo", "Uma estrela caiu. Literalmente. Tá inteira?" }, { "Homem de Ferro", "Eu, caindo em mim. Piloto ruim, gosto ótimo." }, { "Tony Stark", "Cadê a armadura? Eu te fiz TRINTA, gênio." }, { "Capitão América", "Caiu do céu, picolé? Tô segurando." }, { "Thor", "Que peso! Foi o banquete ou o martelo?" }, { "Satoru Gojo", "Eu salvei o mais forte. Vou emoldurar isso." }, { "Billie Eilish", "Peguei a estrela do show! O seguro agradece." } },
             Salvo = new[] { "Tava tudo calculado. Tá, não tava. Valeu.", "Boa pegada, chefia. Quer um emprego?" }, NoChao = new[] { "Anotado: airbag. Muito airbag.", "A lata aguentou. Meu orgulho pediu demissão." },
             Atos = c => new[] {
                 Vem(c, 62, 95, Alto(Fica(Estado.Voando, Normal, 0), 70)),
@@ -31,7 +31,7 @@ public static partial class Roteiro
 
         { "Capitão América", new Batida { Segura = true, // apara no escudo
             Recebe = new[] { "Te peguei, filho! Respira. Isso. Batuta!", "Opa! Calma lá, soldado. Tá inteiro?" },
-            Para = { { "Olivia Rodrigo", "Peguei, senhorita. O chão estava ocupado." }, { "Ashley", "Segura, soldada. Já passou." }, { "Capitão América", "Peguei, capitão. Você faria o mesmo." }, { "Homem de Ferro", "Esqueceu que voa, Stark?" }, { "Thor", "Digno do martelo. Da aterrissagem, ainda não." }, { "Leon", "Queda segura, agente. Bom trabalho." }, { "Johnny Silverhand", "Pulou sem plano outra vez, filho?" }, { "Tony Stark", "Sem a armadura, Stark? Então deixa comigo." } },
+            Para = { { "Olivia Rodrigo", "Peguei, moça! O chão estava ocupado." }, { "Ashley", "Segura firme, filha. Já passou." }, { "Capitão América", "Peguei, capitão. O senhor faria o mesmo." }, { "Homem de Ferro", "Ora, Stark, esqueceu que voa?" }, { "Thor", "Digno do martelo. Do pouso, ainda não." }, { "Leon", "Caiu direitinho, filho!" }, { "Johnny Silverhand", "Pulou sem plano outra vez, rapaz?" }, { "Tony Stark", "Sem a armadura, Stark? Deixa comigo." } },
             Salvo = new[] { "Agradecido, filho. Bela pegada, essa.", "Supimpa! Na próxima eu te seguro." }, NoChao = new[] { "Ora bolas. Já levantei de tombo pior.", "Tô de pé. Ninguém viu, certo?" },
             Atos = c => { Func<int, double, Papel> escudo = (cara, x) => { var p = Faz("ergue", cara, x, "escudo"); p.Sacou = true; return p; }; return new[] {
                 Vem(c, 0, Topo(c.Quem[0]) + 34, escudo(Bravo, 0)),
@@ -41,7 +41,7 @@ public static partial class Roteiro
 
         { "Thor", new Batida { Segura = true, // ergue por cima da cabeça, como um troféu
             Recebe = new[] { "HA! TE PEGUEI! És leve como um frango!", "TÁ CHOVENDO GENTE! Que dia LINDO!" },
-            Para = { { "Olivia Rodrigo", "A TROVADORA CHOVEU! Que honra!" }, { "Ashley", "Que GRITO! Digno de uma valquíria!" }, { "Thor", "CHOVE THOR! E que Thor FORMOSO!" }, { "Homem de Ferro", "Homem de lata! És mais leve do que pareces!" }, { "Capitão América", "Capitão! Digno até caindo do céu!" }, { "Meliodas", "Taverneiro! Trouxeste a bebida?" }, { "Billie Eilish", "A barda caiu do céu! Um presente de Asgard!" }, { "Tony Stark", "O homem de lata SEM a lata! Que leveza!" } },
+            Para = { { "Olivia Rodrigo", "A TROVADORA CHOVEU! QUE HONRA!" }, { "Ashley", "QUE GRITO! Até o meu pai ouviu!" }, { "Thor", "CHOVE THOR! E QUE THOR BONITO!" }, { "Homem de Ferro", "Homem de lata! Tu és levinho!" }, { "Capitão América", "CAPITÃO! Digno até caindo!" }, { "Meliodas", "Taverneiro! Trouxeste a bebida?!" }, { "Billie Eilish", "A BARDA CAIU DO CÉU! Um presente!" }, { "Tony Stark", "O homem de lata SEM A LATA! Que leveza!" } },
             Salvo = new[] { "QUE PEGADA! Vem cá, me dá um abraço! VEM!", "Eu DEIXEI, tá? Que fique CLARO!" }, NoChao = new[] { "Coitado do chão! ALGUÉM ACODE O CHÃO!", "QUEM pôs esse chão aqui?! QUEM?!" },
             Atos = c => { double alto = Topo(c.Quem[0]) + 24; return new[] {
                 Vem(c, 0, alto, Faz("levanta", Bravo, 0)),
@@ -51,7 +51,7 @@ public static partial class Roteiro
 
         { "Leon", new Batida { // desvia e oferece uma erva
             Recebe = new[] { "Opa. Desviei. Foi mal, cara. Reflexo.", "Quase atirei. Não cai assim em cima de mim." },
-            Para = { { "Olivia Rodrigo", "Peguei. Sem buraco desta vez." }, { "Ashley", "Ashley! Desculpa. Achei que era um deles." }, { "Leon", "Desviei de mim mesmo. Treinamento bom demais." }, { "Capitão América", "Capitão. Desculpe, foi reflexo. Erva?" }, { "Mahito", "Criatura caindo do teto. Já vi esse filme." }, { "Johnny Silverhand", "Soldado cai em silêncio, Silverhand." }, { "Tony Stark", "Desviei. A lanterna que você fez está inteira." } },
+            Para = { { "Olivia Rodrigo", "Peguei. Dessa vez sem buraco." }, { "Ashley", "Ashley! Foi mal. Achei que era um deles." }, { "Leon", "Desviei de mim mesmo. Treinei demais." }, { "Capitão América", "Capitão. Foi mal, reflexo. Quer erva?" }, { "Mahito", "Beleza. Criatura caindo do teto. Já vi." }, { "Johnny Silverhand", "Cai mais baixo, cara. Tem coisa ouvindo." }, { "Tony Stark", "Desviei. A sua lanterna tá inteira." } },
             Salvo = new[] { "Valeu. Te devo um café.", "Belo reflexo. Não conta pra ninguém." }, NoChao = new[] { "Maravilha. Chão gelado. Bem o que faltava.", "Não, tranquilo. Podem ficar só olhando." },
             Atos = c => new[] {
                 Vem(c, 25, 0, new Papel { Pose = Correndo, Cara = Bravo, X = -80, Olha = -1, Em = 0.3 }),
@@ -61,7 +61,7 @@ public static partial class Roteiro
 
         { "Johnny Silverhand", new Batida { // os dois vão ao chão e discutem
             Recebe = new[] { "Ei, mané! Pula na plateia, não em mim!", "Que saco. Agora eu virei colchão?" },
-            Para = { { "Olivia Rodrigo", "Agora sim: mosh de respeito." }, { "Ashley", "Filha de presidente caindo do céu. Que dia." }, { "Johnny Silverhand", "Até eu caio em cima de mim. Que dia." }, { "Homem de Ferro", "Uma empresa inteira caiu em cima de mim. De novo." }, { "Billie Eilish", "Se era para um dueto, bastava pedir." }, { "Sam", "Tudo inteiro aí? Relaxa comigo, já caí pior." }, { "Tony Stark", "Tira o olho do meu braço, engenheiro." } },
+            Para = { { "Olivia Rodrigo", "Aí sim! Isso é que é mosh!" }, { "Ashley", "Filha de presidente caindo do céu. Que dia." }, { "Johnny Silverhand", "Até EU caio em cima de mim. Que saco." }, { "Homem de Ferro", "Uma empresa INTEIRA caiu em mim. De novo." }, { "Billie Eilish", "Se queria dueto, era só pedir, pô." }, { "Sam", "Tá inteira? Relaxa, já caí pior." }, { "Tony Stark", "Tira o olho do meu braço, engenheiro." } },
             Salvo = new[] { "Me segurou. Tá. Não vamos falar disso.", "Olha só. Um que segura. Tá aprendendo." }, NoChao = new[] { "Que saco. Nem o chão me respeita.", "Doeu tudo. Melhor noite do mês." },
             Atos = c => new[] {
                 Vem(c, 10, 110, Fica(Parado, Susto, 0)),
@@ -72,7 +72,7 @@ public static partial class Roteiro
 
         { "Harry Potter", new Batida { Segura = true, // para no ar com um feitiço
             Recebe = new[] { "Wingardium Leviosa! Caramba, funcionou! FUNCIONOU!", "Te segurei! Nem acredito! Alguém viu?!" },
-            Para = { { "Olivia Rodrigo", "Era para você cair no palco, não em mim!" }, { "Harry Potter", "Segurei! Acho que eu me salvei." }, { "Homem de Ferro", "Viu? Sem motor nenhum. É magia, senhor Stark." }, { "Satoru Gojo", "Professor?! O senhor não flutuava sozinho?" }, { "Mahito", "Segurei... e já me arrependi." }, { "Tony Stark", "Segurei! Pode medir à vontade, senhor Stark." } },
+            Para = { { "Olivia Rodrigo", "Era pra cair no PALCO, não em mim!" }, { "Harry Potter", "Segurei! Caramba, eu me salvei!" }, { "Homem de Ferro", "Viu? Sem motor! É magia, senhor Stark!" }, { "Satoru Gojo", "Professor?! O senhor não flutuava?!" }, { "Mahito", "Segurei... putz, me arrependi." }, { "Tony Stark", "Segurei! Pode medir, senhor Stark!" } },
             Salvo = new[] { "Valeu! Putz, achei que ia pra enfermaria de novo.", "Caramba, que reflexo! Você joga quadribol?" }, NoChao = new[] { "Ai. Tá, a culpa foi minha. Acho.", "Meus óculos! Pisei? Não pisa! ...Pisei." },
             Atos = c => { Action<Tela, double> magia = Faisca(c); return new[] {
                 Vem(c, 105, 120, Faz("aponta", Susto, -10, "varinha")),
@@ -82,7 +82,7 @@ public static partial class Roteiro
 
         { "Meliodas", new Batida { Segura = true, // cai sentado na cabeça dele, e ele mal percebe
             Recebe = new[] { "Opa! Ganhei um chapéu? Hehe.", "Chegou freguês pelo telhado! Mesa pra um?" },
-            Para = { { "Olivia Rodrigo", "Opa! O show começou pelo teto hoje?" }, { "Meliodas", "Opa. Fiquei com o dobro da altura, hehe." }, { "Thor", "Thor! A sua mesa é lá no canto, hehe." }, { "Satoru Gojo", "Ô professor, a vista daí é boa? Hehe." }, { "Mahito", "Desce daí, Mahito. Agora." }, { "Billie Eilish", "Oi, Billie! O prato sem carne já está saindo." } },
+            Para = { { "Olivia Rodrigo", "Opa! Hoje o show começou pelo teto?" }, { "Meliodas", "Opa! Fiquei com o dobro do tamanho, hehe." }, { "Thor", "Thor! A sua mesa é a do canto, hehe!" }, { "Satoru Gojo", "Ô, professor! A vista daí é boa?" }, { "Mahito", "Desce daí, Mahito. Agora." }, { "Billie Eilish", "Oi, Billie! Seu prato sem carne já vem!" } },
             Salvo = new[] { "Opa, valeu! A próxima é por conta da casa!", "Que braço, hein! Quer lavar uns pratos? Hehe." }, NoChao = new[] { "Hehe. Será que o chão tá bem?", "Caí em cima do lanche do Hawk. Foge." },
             Atos = c => { double alto = Topo(c.Quem[0]); return new[] {
                 Vem(c, 0, alto, Fica(Parado, Normal, 0)),
@@ -93,7 +93,7 @@ public static partial class Roteiro
 
         { "Satoru Gojo", new Batida { // o infinito para a queda; depois ele desliga
             Recebe = new[] { "Ops. Parou no ar, né? Eu sei. Lindo~", "Um dedinho. Faltou um dedinho. Tadinho~" },
-            Para = { { "Olivia Rodrigo", "Caiu a minha compositora~" }, { "Satoru Gojo", "Infinito com infinito. Nem eu sei no que dá~" }, { "Homem de Ferro", "Perdeu o voo, lataria? O infinito segura." }, { "Harry Potter", "Aula de hoje, Harry: o infinito." }, { "Meliodas", "Você eu quase deixei encostar, hein." }, { "Mahito", "Nem tenta, Mahito. Fica aí paradinho." }, { "Tony Stark", "Veio medir o infinito, Tony? Aproveita a vista~" } },
+            Para = { { "Olivia Rodrigo", "Ai, caiu a minha compositora~" }, { "Satoru Gojo", "Infinito com Infinito. Nem eu sei no que dá~" }, { "Homem de Ferro", "Perdeu o voo, latinha? Relaxa, segurei." }, { "Harry Potter", "Aula de hoje, Harry: não cair~" }, { "Meliodas", "Você eu quase deixei encostar, hein." }, { "Mahito", "Nem tenta, Mahito. Paradinho aí." }, { "Tony Stark", "Veio medir o Infinito, Tony? Aproveita~" } },
             Salvo = new[] { "Me segurou no colo? Ai, que cavalheiro~", "Eu deixei, tá? Mas continua, tá gostoso." }, NoChao = new[] { "Desliguei o infinito um segundo. UM segundo!", "Foi de propósito. Fica bonito em câmera lenta." },
             Atos = c => { double alto = Topo(c.Quem[0]) + 40; return new[] {
                 Vem(c, 40, alto, Fica(Parado, Normal, 0)),
@@ -104,7 +104,7 @@ public static partial class Roteiro
 
         { "Mahito", new Batida { Segura = true, // vira cama elástica
             Recebe = new[] { "Boing! Hihi, faz de novo! Eu viro mais mole!", "Ué, macio, né? Tirei os ossos hoje cedo." },
-            Para = { { "Olivia Rodrigo", "O coração dela não quebrou! Eu ouvi!" }, { "Ashley", "Você gritou antes da careta! Não vale!" }, { "Mahito", "Caí em mim! De verdade, hihi!" }, { "Satoru Gojo", "Ah... é você. Desse pulo eu não gostei." }, { "Leon", "O caçador de monstro caiu no monstro! Hehehe." }, { "Sam", "Você volta sempre... e ainda quica!" }, { "Harry Potter", "A cicatriz quica junto! Faz de novo!" }, { "Billie Eilish", "Você canta sobre medo e cai sem gritar? Uau!" } },
+            Para = { { "Olivia Rodrigo", "O coração dela não quebrou! Eu ouvi!" }, { "Ashley", "Você gritou ANTES da careta! Não vale!" }, { "Mahito", "Caí em mim! De verdade! Hihi!" }, { "Satoru Gojo", "Ah. É você. Desse pulo eu não gostei." }, { "Leon", "O caçador de monstro caiu no monstro! Hihi!" }, { "Sam", "Você volta sempre... e QUICA!" }, { "Harry Potter", "A cicatriz quica junto! De novo!" }, { "Billie Eilish", "Você caiu sem gritar?! Ué! UÉ!" } },
             Salvo = new[] { "Aaah, que colo quentinho! Posso morar aqui?", "De novo! Vai! Mais alto! Vai, vai, vai!" }, NoChao = new[] { "Ploft! Pera, cadê meu braço? Ah, tá ali.", "Hmmm, o chão é geladinho. Lambi. Não gostei." },
             Atos = c => { Papel mola = Faz("gelatina", Feliz, 0); return new[] {
                 Vem(c, 0, 62, Faz("gelatina", Encantado, 0)),
@@ -115,7 +115,7 @@ public static partial class Roteiro
 
         { "Sam", new Batida { Segura = true, // já sabia: a almofada está no lugar certo
             Recebe = new[] { "Três, dois, um... Oi. Almofada. De nada.", "Ai, eu sabia! Toda vez nessa hora!" },
-            Para = { { "Olivia Rodrigo", "Eu guardei este lugar para você cair." }, { "Ashley", "Pode abrir os olhos. Já passou." }, { "Sam", "Eu sabia que eu ia cair aqui. Almofada pronta." }, { "Thor", "Agora você grita \"HA\". Espera só." }, { "Harry Potter", "Você carrega peso demais. Senta um pouco." }, { "Johnny Silverhand", "O tempo é emprestado. A almofada também." }, { "Billie Eilish", "A sua música sempre toca bem nesta hora." }, { "Mahito", "Pode perguntar, Mahito. Eu já sei qual é." }, { "Tony Stark", "Você não dormiu de novo. Fica um pouco aí." } },
+            Para = { { "Olivia Rodrigo", "Eu guardei esse lugar pra você cair. Sério." }, { "Ashley", "Pode abrir o olho. Já passou." }, { "Sam", "Eu sabia que ia cair aqui. Trouxe almofada." }, { "Thor", "Agora você grita \"HA\". Pera só." }, { "Harry Potter", "Você carrega tanta coisa... senta um pouco." }, { "Johnny Silverhand", "Cuidado, tá? Usa a almofada. É emprestada." }, { "Billie Eilish", "Ai, a sua música sempre toca nessa hora." }, { "Mahito", "Pode perguntar, Mahito. Eu já sei." }, { "Tony Stark", "Você não dormiu, né? Fica aí um pouquinho." } },
             Salvo = new[] { "Ai, valeu. Você é tipo... muito legal, sabia?", "Tá, essa parte é nova. Gostei dela." }, NoChao = new[] { "Ai. Tá. Amanhã eu venho por outro lado.", "Toda sexta. TODA sexta esse mesmo tombo." },
             Atos = c => { Func<int, Papel> senta = cara => { var p = Faz("senta", cara, 30); p.Fundo = (t, s) => Almofada(t, 0); return p; }; return new[] {
                 Vem(c, 30, 0, new Papel { Pose = Parado, Cara = Normal, X = -85, Em = 0.3 }, (t, s) => Em(t, 35, 0, 0, 1, () => { t.Dc.PushTransform(new TranslateTransform(-125, -290)); Almofada(t, 0); t.Dc.Pop(); })),
@@ -125,7 +125,7 @@ public static partial class Roteiro
 
         { "Billie Eilish", new Batida { // não se mexe e dá nota
             Recebe = new[] { "Quatro. Por educação.", "Eu vi. Não ia me mexer. Que preguiça." },
-            Para = { { "Olivia Rodrigo", "Você gritou o caminho inteiro. Quatro. Mas afinado." }, { "Billie Eilish", "Ah, sou eu. Quatro do mesmo jeito." }, { "Johnny Silverhand", "Pular do palco é tão século passado. Quatro." }, { "Thor", "Grandão, buraco grande. Quatro também." }, { "Leon", "Caiu que nem em filme de terror. Amei." }, { "Sam", "Oi, Sam. Tudo bem? Quatro, mas um quatro fofo." } },
+            Para = { { "Olivia Rodrigo", "Gritou o caminho todo. Quatro. Mas afinado." }, { "Billie Eilish", "Ah. Sou eu. Quatro do mesmo jeito." }, { "Johnny Silverhand", "Pular do palco. Que antigo. Quatro." }, { "Thor", "Grandão, buraco grande. Quatro." }, { "Leon", "Caiu que nem filme de terror. Amei." }, { "Sam", "Oi, Sam. Tudo bem? Quatro, mas fofo." } },
             Salvo = new[] { "Tá. Isso foi legal. Valeu.", "Hmm. Quentinho. Não solta ainda." }, NoChao = new[] { "Ai. Tá. Vou ficar aqui, então.", "Que bizarro. O chão é confortável." },
             Atos = c => new[] {
                 Vem(c, 128, 0, Fica(Parado, Normal, 0)),
@@ -135,7 +135,7 @@ public static partial class Roteiro
 
         { "Tony Stark", new Batida { Segura = true, // o Dum-E pega no ar e, depois de tudo resolvido, usa o extintor
             Recebe = new[] { "Dum-E, pega! Pega! ...Pela gola. Tá, serve.", "Boa, garoto! Não. Não. Larga o extintor. LARGA." },
-            Para = { { "Olivia Rodrigo", "Eu tampei TODOS os buracos. Você achou o ar." }, { "Ashley", "Aqui é seguro. Só não encosta no Dum-E." }, { "Tony Stark", "Cuidado comigo! Eu sou feito de carne!" }, { "Homem de Ferro", "Cair sem avisar? É a minha cara mesmo." }, { "Capitão América", "Em cima do meu projeto, capitão? De novo?" }, { "Thor", "Cuidado! O martelo fica LONGE da bancada." }, { "Johnny Silverhand", "Já que caiu na oficina, deixa eu ver esse braço?" }, { "Harry Potter", "Garoto, essa vassoura tem freio? Eu ponho um." }, { "Billie Eilish", "Inteira? Ótimo. O som do show está quase pronto." } },
+            Para = { { "Olivia Rodrigo", "Eu tampei TODOS os buracos. Você achou o AR." }, { "Ashley", "Aqui é seguro. Só não encosta no Dum-E." }, { "Tony Stark", "Pera, cuidado comigo! Eu sou de CARNE!" }, { "Homem de Ferro", "Cair sem avisar? É, é a minha cara." }, { "Capitão América", "Em cima do meu projeto, vovô? DE NOVO?" }, { "Thor", "Olha o martelo! LONGE da bancada!" }, { "Johnny Silverhand", "Já que caiu aqui... deixa eu ver o braço?" }, { "Harry Potter", "Garoto, isso tem freio? Eu ponho. Dois minutos." }, { "Billie Eilish", "Tá inteira? Ótimo. O seu som tá quase pronto." } },
             Salvo = new[] { "Valeu. Não espalha. Tenho uma reputação.", "Boa mão. Tá livre terça? Preciso de estagiário." }, NoChao = new[] { "Ai. Quem projetou esse chão? Zero ergonomia.", "Tô bem. Tô bem. Não tô bem. Café." },
             Atos = c => { Func<double, bool, Action<Tela, double>> robo = (alto, espuma) => (t, s) => { DumE(t, 168, 0, -40, -alto, s); if (espuma) Espuma(t, 98, s); }; return new[] {
                 Vem(c, 98, 34, Fica(Parado, Surpreso, -60), robo(150, false)),
@@ -145,7 +145,7 @@ public static partial class Roteiro
 
         { "Ashley", new Batida { Segura = true, // corre de braços para cima e segura; os dois acabam sentados no chão
             Recebe = new[] { "PEGUEI! Gente! EU PEGUEI! Alguém filmou?!", "Ai, meu Deus, tá vivo?! Fala comigo! FALA!" },
-            Para = { { "Olivia Rodrigo", "Eu te segurei! E gritei mais alto que você!" }, { "Ashley", "Duas de mim gritando. Alguém tinha que ouvir!" }, { "Leon", "Desta vez quem te salvou fui EU, Leon!" }, { "Thor", "Você é MUITO mais pesado do que parece!" }, { "Mahito", "Você, não! Vai para lá! ...Machucou?" }, { "Homem de Ferro", "Armadura caindo em mim. Eu tenho trauma disso!" }, { "Satoru Gojo", "Você VOA! Por que caiu logo em mim?" }, { "Billie Eilish", "Caiu em silêncio? Eu gritei por você." } },
+            Para = { { "Olivia Rodrigo", "Te segurei! E gritei mais alto que VOCÊ!" }, { "Ashley", "Duas de mim gritando! Alguém TEM que ouvir!" }, { "Leon", "Dessa vez EU te salvei, Leon! EU!" }, { "Thor", "Gente, como você é PESADO!" }, { "Mahito", "Você, NÃO! Sai! ...Pera, machucou?" }, { "Homem de Ferro", "Armadura caindo em mim! Eu tenho TRAUMA!" }, { "Satoru Gojo", "Você VOA! Por que caiu em MIM?!" }, { "Billie Eilish", "Caiu quietinha? Eu gritei por você!" } },
             Salvo = new[] { "Ai, obrigada! Eu já tava no meio do grito!", "Ufa! Tá, pode soltar. Não! Pera! Agora pode." }, NoChao = new[] { "Ai! Leon! Ah, esquece. Eu levanto. Eu consigo!", "Tá tudo bem, tá tudo bem. Só quebrou meu orgulho." },
             Atos = c => new[] {
                 Vem(c, 14, 70, Faz("levanta", Susto, 0)),
@@ -155,7 +155,7 @@ public static partial class Roteiro
                 c.Fala(1, -62, 66) } } },
         { "Olivia Rodrigo", new Batida { // avisa no megafone, os dois caem e ela cola um adesivo no dodói
             Recebe = new[] { "Gente do céu! Fica quieto, tenho adesivo!", "Caiu bem em cima do meu caderno! ...Rimou." },
-            Para = { { "Olivia Rodrigo", "Déjà vu. Fui eu que caí ou fui eu que caí?" }, { "Billie Eilish", "Você caiu e NÃO gritou? Como?!" }, { "Johnny Silverhand", "Mosh sem avisar? Isso é muito rock." }, { "Thor", "CAIU UM TROVÃO! Com capa e tudo!" }, { "Homem de Ferro", "Amassou. Agora dá para pintar de roxo?" }, { "Tony Stark", "O engenheiro caiu! Quem conserta o consertador?" }, { "Sam", "Você sabia que ia cair aqui, né?" }, { "Ashley", "Belo grito! Entra no próximo disco." } },
+            Para = { { "Olivia Rodrigo", "Déjà vu. Fui eu que caí ou fui eu que caí?" }, { "Billie Eilish", "Você caiu e NÃO GRITOU?! Como?!" }, { "Johnny Silverhand", "Mosh sem avisar?! Que ROCK!" }, { "Thor", "CAIU UM TROVÃO! COM CAPA!" }, { "Homem de Ferro", "Amassou! Agora dá pra pintar de roxo?" }, { "Tony Stark", "O engenheiro caiu! Quem conserta ELE?!" }, { "Sam", "Você sabia que ia cair aqui, né?" }, { "Ashley", "Que GRITO! Tá no próximo disco!" } },
             Salvo = new[] { "Você me SEGUROU?! Eu vou chorar. Pera. Chorei.", "Obrigada! Já tem música sua. É rápida e brava." }, NoChao = new[] { "Ai. Doeu. Mas doeu bonito, sabe?", "Tô ótima! Quem caiu? Ninguém caiu!" },
             Atos = c => new[] {
                 Vem(c, 12, 90, Faz("canta", Susto, 0, "megafone")),

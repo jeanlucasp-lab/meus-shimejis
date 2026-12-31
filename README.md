@@ -45,6 +45,23 @@ Falta alguém? [Sugira um personagem](../../issues/new?template=personagem.yml),
 - **Não atrapalham.** Somem em vídeo e jogo de tela cheia, e gastam pouco: 1% a 2% do processador com um na tela.
 - **Se atualizam sozinhos.** Personagem novo chega sem você baixar nada.
 
+### Eles conversam assim
+
+> **Thor:** Meu raio acende uma cidade INTEIRA!<br>
+> **Homem de Ferro:** E queimou a minha tevê, a geladeira e a cafeteira.<br>
+> **Thor:** ...A cafeteira também?
+
+> **Leon:** Espera aqui.<br>
+> **Ashley:** Por quê?<br>
+> **Leon:** Porque sim.<br>
+> **Ashley:** Tá.<br>
+> **Leon:** ...Você tá atrás de mim, né?<br>
+> **Ashley:** Tô.
+
+> **Sam:** Seu café vai cair.<br>
+> **Tony Stark:** Meu café não vai c... COMO VOCÊ SABIA?<br>
+> **Sam:** Terceira vez hoje.
+
 *Desktop pets (shimeji) for Windows with a built-in pomodoro timer: Iron Man, Captain America, Thor, Leon, Ashley, Johnny Silverhand, Harry Potter, Meliodas, Gojo, Mahito and more. They talk to each other in Brazilian Portuguese. Free, open source, unofficial fan project.*
 
 ## É seguro?
@@ -112,7 +129,7 @@ Estes cinco trios têm também cenas que só acontecem com eles:
 - Capitão América, Leon e Johnny Silverhand
 - Thor, Meliodas e Satoru Gojo
 - Harry Potter, Satoru Gojo e Mahito
-- Johnny Silverhand, Sam, Billie Eilish e Olivia Rodrigo
+- Johnny Silverhand, Sam e Billie Eilish
 
 O principal só participa com "Passear pela tela" ligado. Arrastar alguém, começar o foco ou abrir um vídeo em tela cheia interrompe a cena.
 

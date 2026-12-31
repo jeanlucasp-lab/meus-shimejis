@@ -33,7 +33,7 @@ As que os fãs repetem. Entram curtas ou adaptadas, no jeito dele.
 - **Hawk, os restos!** (The Seven Deadly Sins): fala solta e cena.
 
 ## Como anda
-Saltitante, com as mãos na nuca. Nada o preocupa.
+Saltitante, com as mãos na nuca e só a dobra do cotovelo aparecendo de cada lado do rosto. Nada o preocupa.
 
 O olhar, quando não há nada para ver: distraído, nas nuvens.
 

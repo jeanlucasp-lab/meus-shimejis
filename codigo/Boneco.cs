@@ -16,8 +16,8 @@ public class Boneco : Canvas
 {
     // Números da pose; um quadro se aproxima do outro aos poucos, e assim toda troca de movimento sai suave.
     const int QuadrilX = 0, QuadrilY = 1, Tronco = 2, Cabeca = 3, MaoEX = 4, MaoEY = 5, MaoDX = 6, MaoDY = 7, PeEX = 8, PeEY = 9, PeDX = 10, PeDY = 11, GiroPeE = 12, GiroPeD = 13,
-        CotoveloE = 14, CotoveloD = 15, JoelhoE = 16, JoelhoD = 17, Giro = 18, Solto = 19, CabecaX = 20, CabecaY = 21, Achata = 22, Abre = 23, Quantos = 24; // Abre: cabelo e capa se espalham na queda
-    const double OssoBraco = 19.5, OssoPerna = 20.5, TamanhoCabeca = 0.9; // os ossos nunca esticam
+        CotoveloE = 14, CotoveloD = 15, JoelhoE = 16, JoelhoD = 17, Giro = 18, Solto = 19, CabecaX = 20, CabecaY = 21, Achata = 22, Abre = 23, Nuca = 24, Quantos = 25; // Abre: cabelo e capa se espalham na queda; Nuca: mãos atrás da cabeça
+    const double OssoBraco = 19.5, OssoPerna = 20.5, TamanhoCabeca = 0.9; // os ossos só esticam com as mãos na nuca: a cabeça é grande e esconderia os braços
     static readonly Point Pescoco = new Point(118, 197); // onde a cabeça encaixa no tronco
     public const double Largura = 320, Altura = 345, Chao = 290, Meio = 125;
     public const double Folga = 60; // à esquerda, para o que passa do corpo: carro, armário, ajudante. Virado, o que está à direita vem para cá
@@ -133,7 +133,7 @@ public class Boneco : Canvas
                 a[Cabeca] = j.Cabeca - Math.Sin(p - j.Mole) * j.Ginga * (0.5 + j.Mole) + Math.Sin(p * 2) * j.Aceno + Math.Sin(t * 1.3) * j.Vigia; a[CabecaX] = Math.Sin(t * 1.3) * j.Vigia * 0.7;
                 a[Solto] = Math.Sin(p) * (7 + j.Ginga) + 5;
                 if (Quem.Pose == "bolso") Maos(a, -16, -2, 17, -2, 1, -0.9); // passeia de mão no bolso ou na nuca
-                else if (Quem.Pose == "nuca") Maos(a, -23, -58, 28, -57, 1.2, -1.2);
+                else if (Quem.Pose == "nuca") MaosNaNuca(a);
                 else Maos(a, -18 - solta * j.Bracos, -4 - braco, 18 + solta * j.Bracos, -3 - braco, -1, -1);
                 break;
             case Estado.Correndo:
@@ -230,7 +230,7 @@ public class Boneco : Canvas
         return a;
     }
 
-    double OssoDoBraco { get { return OssoBraco * (1 + Quem.Perna) / 2; } }
+    double OssoDoBraco { get { return OssoBraco * (1 + Quem.Perna) / 2 * (1 + pose[Nuca]); } }
     Pegada Pego { get { return Roteiro.Pegadas[Quem.Nome]; } }
 
     // Preso por uma peça de roupa ou acessório, o corpo pende dela. As pernas chegam por último no balanço.
@@ -246,7 +246,7 @@ public class Boneco : Canvas
             case "agente": Mao(a, 90, 226, 118, 230); a[CotoveloE] = a[CotoveloD] = -1; a[Tronco] = -4; Pe(a, 100, 272 + calmo * 2, 124, 280 - calmo * 2, -8, -26); a[JoelhoE] = a[JoelhoD] = 1; break; // joelhos recolhidos, lanterna na frente
             case "palco": Mao(a, 108, 238, Pego.Onde.X, Pego.Onde.Y); a[CotoveloE] = 1.2; a[CotoveloD] = 0; Pe(a, 128 + calmo * 4, 286, 118 + calmo * 4, 288, -28, -8); break;
             case "corda": Mao(a, 78, 188, 96, 194); a[CotoveloE] = -1; a[CotoveloD] = -1; Pe(a, 110 + corre * 9, 281, 138 - corre * 9, 281, -20 - corre * 14, -20 + corre * 14); break; // segura o cachecol como corda e corre no ar
-            case "rede": Maos(a, -23, -58, 28, -57, 1.2, -1.2); a[Cabeca] += calmo * 2; Pe(a, 112 + calmo * 3, 282, 124 + calmo * 3, 286, 16, -12); break;
+            case "rede": MaosNaNuca(a); a[Cabeca] += calmo * 2; Pe(a, 112 + calmo * 3, 282, 124 + calmo * 3, 286, 16, -12); break;
             case "lotus": a[QuadrilY] = 252; Pe(a, 138, 264 + calmo * 2, 108, 266 + calmo * 2, 70, 50); Mao(a, 98, 206 + calmo * 3, 150, 252); a[CotoveloE] = -1; a[CotoveloD] = 1; break;
             case "boneco": Mao(a, 74, 208 + p * 16, 176, 208 - p * 16); a[CotoveloE] = -0.3; a[CotoveloD] = 0.3; Pe(a, 102 + p * 9, 282, 148 + p * 9, 282, -34, -34); break;
             case "calma": Maos(a, -7, -6, 3, -7, 1, -1); Pe(a, 119 + calmo * 4, 287, 130 + calmo * 4, 288, -30, -38); break;
@@ -271,6 +271,9 @@ public class Boneco : Canvas
         Mao(a, e.X, e.Y, d.X, d.Y); a[CotoveloE] = ce; a[CotoveloD] = cd;
     }
 
+    // Só a dobra do cotovelo aparece, de cada lado do rosto.
+    void MaosNaNuca(double[] a) { Maos(a, -28, -94, 34, -94, -1, 1); a[Nuca] = 1; }
+
     // Parado, cada um tem a sua postura. As mãos são dadas na medida do tronco, com origem no quadril.
     void Descansar(double[] a, double t)
     {
@@ -285,7 +288,7 @@ public class Boneco : Canvas
             case "cruza": a[QuadrilX] = 127; a[Tronco] = 5; a[Cabeca] = 4 + lento * 1.5; Pe(a, 107, 284, 143, 284, 0, 0); maos(13, -21, -13, -24, 1.2, -1.2); break;
             case "explica": a[QuadrilX] = 127; a[Tronco] = 4; a[Cabeca] = -3 + lento * 2.4; Pe(a, 107, 284, 145, 284, 0, 0); maos(-30, -27 + lento * 2, 17, -5, 0.9, -1.2); break; // mão aberta à frente, contando a ideia
             case "junta": a[Cabeca] = -3 + lento * 2; a[CabecaY] += 1; Pe(a, 116, 284, 135, 284, 0, 0); maos(-6, -10, 1, -11, 1, -1); break;
-            case "nuca": a[Tronco] = 5; a[Cabeca] = 4 + lento * 2; Pe(a, 112, 284, 140, 284, 0, 0); maos(-23, -58, 28, -57, 1.2, -1.2); break;
+            case "nuca": a[Tronco] = 5; a[Cabeca] = 4 + lento * 2; Pe(a, 112, 284, 140, 284, 0, 0); MaosNaNuca(a); break;
             case "bolso": a[Tronco] = 5; a[Cabeca] = -2 + lento * 2; Pe(a, 113, 284, 141, 284, 0, 0); maos(-16, -2, 17, -2, 1, -0.9); break;
             case "tomba": a[QuadrilX] = 129; a[Tronco] = -5; a[Cabeca] = 15 + lento * 3; a[CabecaX] = 3; Pe(a, 109, 284, 143, 284, 0, 0); maos(-22, 1, 20, 0, 0.4, -0.5); break;
             case "abraca": a[Cabeca] = -4 + lento * 2; a[Tronco] = 1; Pe(a, 115, 284, 136, 284, 0, 0); maos(-17, -3, -12, -18, 0.3, -1.2); break;
@@ -347,7 +350,7 @@ public class Boneco : Canvas
             case "enrola": a[QuadrilX] = 132; a[QuadrilY] = 266; a[Tronco] = -20; a[Cabeca] = -16; Mao(a, 94, 262, 112, 266); Pe(a, 104, 280, 120, 283, 10, 0); a[CotoveloE] = a[CotoveloD] = -1; break;
             case "gelatina": a[Achata] = 0.4 + Math.Sin(t * 20) * 0.04; Mao(a, 76, 258, 174, 258); Pe(a, 94, 284, 158, 284, 0, 0); a[CotoveloE] = -1; a[CotoveloD] = 1; break;
             case "folga": // no ar como se estivesse numa rede
-                a[Tronco] = 12; a[Cabeca] = 6 + p; Maos(a, -23, -58, 28, -57, 1.2, -1.2); Pe(a, 98, 268, 112, 276, 20, -10);
+                a[Tronco] = 12; a[Cabeca] = 6 + p; MaosNaNuca(a); Pe(a, 98, 268, 112, 276, 20, -10);
                 break;
             case "senta": a[QuadrilX] = 134; a[QuadrilY] = 266; a[Cabeca] = Math.Sin(t * 2) * 3; Mao(a, 108, 256, 158, 262); Pe(a, 92, 271, 106, 276, 40, 40); a[CotoveloE] = 0.6; a[CotoveloD] = -0.6; break;
             case "casaco": a[Tronco] = Math.Sin(t * 2.4) * 5; a[Cabeca] = -2; Mao(a, 82, 178, 168, 178); Pe(a, 115, 283, 135, 285, -20, -24); a[CotoveloE] = -0.3; a[CotoveloD] = 0.3; a[Solto] = Math.Sin(t * 2.4) * 8; break;
@@ -397,7 +400,7 @@ public class Boneco : Canvas
             case "firma": a[QuadrilY] = 257 + p; a[Tronco] = -4 + Math.Sin(t * 3.4) * 2; a[Cabeca] = 3; Mao(a, 80, 232 + p * 2, 172, 232 - p * 2); Pe(a, 98, 284, 154, 284, 0, 0); a[CotoveloE] = -0.6; a[CotoveloD] = 0.6; break; // agachado, de braços abertos
             case "surfa": a[QuadrilX] = 129; a[QuadrilY] = 255 + p * 2; a[Tronco] = -10 + p * 2; a[Cabeca] = 6; Mao(a, 70, 206 + p * 4, 176, 200 - p * 4); Pe(a, 92, 284, 158, 284, 0, -6); a[CotoveloE] = -0.5; a[CotoveloD] = 0.5; a[Abre] = 12; break;
             case "agarra": a[QuadrilX] = 134; a[QuadrilY] = 266; a[Tronco] = -18 + p; a[Cabeca] = -4 + p; Mao(a, 86, 283, 112, 284); Pe(a, 126, 284, 158, 284, 0, -10); a[CotoveloE] = a[CotoveloD] = -0.4; break; // segura no chão
-            case "umpe": a[Tronco] = Math.Sin(t * 3) * 5; a[Cabeca] = -Math.Sin(t * 3) * 4; Maos(a, -23, -58, 28, -57, 1.2, -1.2); Pe(a, 122, 284, 140, 262, 0, 24); break; // num pé só, mãos atrás da cabeça
+            case "umpe": a[Tronco] = Math.Sin(t * 3) * 5; a[Cabeca] = -Math.Sin(t * 3) * 4; MaosNaNuca(a); Pe(a, 122, 284, 140, 262, 0, 24); break; // num pé só, mãos atrás da cabeça
         }
     }
 
@@ -557,7 +560,7 @@ public class Boneco : Canvas
         Point quadrilE = tron.Transform(new Point(-8, -2)), quadrilD = tron.Transform(new Point(9, -2));
         Point maoE = new Point(pose[MaoEX], pose[MaoEY]), maoD = new Point(pose[MaoDX], pose[MaoDY]);
         bool naMesa = estado == Estado.Mesa, rede = estado == Estado.Dormindo, mania = estado == Estado.Mania, voando = estado == Estado.Voando, acenando = estado == Estado.Acenando || estado == Estado.Caindo, preso = estado == Estado.Arrastado;
-        bool maosNaFrente = naMesa || preso && Pego.Jeito != "rede" || acenando || mania && Gesto != "folga" || estado == Estado.Escalando || estado == Estado.Lendo || estado == Estado.Vergonha || estado == Estado.Parado && (Quem.Pose == "cruza" || Quem.Pose == "junta"),
+        bool maosNaFrente = pose[Nuca] < 0.5 && (naMesa || preso || acenando || mania || estado == Estado.Escalando || estado == Estado.Lendo || estado == Estado.Vergonha || estado == Estado.Parado && (Quem.Pose == "cruza" || Quem.Pose == "junta")),
             pernasNaFrente = (estado == Estado.Sentado || estado == Estado.Beirada || estado == Estado.Lendo || estado == Estado.Vergonha || mania && (Gesto == "come" || Gesto == "senta") || voando && Quem.Voo == "flutua" || preso && Pego.Jeito == "lotus");
 
         var t = new Personagem.Tela(dc, Quem.Traco);

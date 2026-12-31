@@ -30,7 +30,7 @@ Leia antes o [PROJETO](PROJETO.md), que tem as regras e as decisões, e a [REGRA
 | Bordões dele | bloco `= bordão Nome` em `codigo/encontros.txt` | 2, com a reação de todos |
 | Reação aos bordões dos outros | nos blocos `= bordão` de cada um | 2 por personagem |
 | Resposta às perguntas dos trios | abaixo de cada linha `?` | 15 |
-| Voz nas falas que todos usam | bloco `= voz Nome` | 44 |
+| Voz nas falas que todos usam | bloco `= voz Nome` | 59 |
 
 São 13 pessoas, e uma delas tem duas formas. A próxima pede 15 duplas novas, contando ela com ela mesma (150 interações), e 56 reações: 28 às cenas comandadas e 28 aos bordões. É a parte mais longa, e é ela que dá vida a ele.
 
@@ -60,7 +60,7 @@ Copie a ficha de quem tem o corpo mais parecido e troque tudo o que identifica. 
 **Medidas:** a cabeça vai de x = 71 a 174, com o queixo em y = 199. Olhos em x = 91 (longe) e 134 (perto), y = 157. A roupa tem origem no quadril, e para cima é negativo. O chão fica em y = 290.
 
 - **Corpo:** `Largo`, `Alto`, `Perna`, `Grosso` e `FormaTronco` (`TroncoForte`, `TroncoLargo`, `TroncoMoca` ou o comum). O Thor tem `Largo` 1,36; o Harry, 0,9. A silhueta deve dizer quem é, mesmo sem cor.
-- **Parado:** `Pose` pode ser peito, cintura, quadril, alerta, cruza, junta, nuca, bolso, tomba, abraca, larga, explica ou aconchega ou atras. Prefira uma que ninguém usa ou crie outra em `Descansar`, no `Boneco.cs`.
+- **Parado:** `Pose` pode ser peito, cintura, quadril, alerta, cruza, junta, nuca, bolso, tomba, abraca, larga, explica ou aconchega ou atras. Prefira uma que ninguém usa ou crie outra em `Descansar`, no `Boneco.cs`. Mãos atrás da cabeça usam sempre `MaosNaNuca`: o braço é curto, e só a dobra do cotovelo aparece de cada lado do rosto.
 - **Rosto:** `Palpebra`, `OlhoAlto`, `OlhoCai`, `Testa`, `SobrancelhaPerto`, `Labio`, `Corado`, `Iris` e `Mulher` (cílios). Pálpebra baixa cansa o olhar; testa positiva deixa sério; negativa deixa doce. Quem não tem olho comum usa `Olhar`, como o Homem de Ferro.
 - **Cabelo:** `Franja` na frente e `Tras` atrás, cada um com `Riscos` (fios), `Sombras` e `Luzes`. Os fios seguem o caimento da mecha. O cabelo balança sozinho.
 - **Roupa:** `Roupa` no tronco e `NoBraco`, `NoAntebraco`, `NaCoxa`, `NaCanela` nos ossos. Costura, bolso, dobra, fivela: dois ou três detalhes por parte. O que vai nas costas fica em `Costas`; se for pano, `Capa = true`. Saia ou vestido preenche também `Saia` (cor) e `NaSaia` (estampa), para sentar sem a barra sobrar embaixo.
@@ -506,7 +506,8 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
-- **31/12/2026: falas de gente.** Reescritas à mão as conversas das 105 duplas e as dos cinco trios exclusivos (`encontros.txt`), os avisos do foco, as reações (`Dias.cs`, `Quedas.cs`, `Batidas.cs`, `Pegadas.cs`, `Rolagem.cs`, `Rotinas.cs`) e parte das falas soltas (`Fichas.cs`), que passaram de 9 para 14 por personagem. As falas das físicas e das vozes comuns só foram passadas para a língua falada ("tá", "pra"). Cada ficha ganhou a linha "Gírias e manias".
+- **31/12/2026: todas as falas de gente, e a mão na nuca do Meliodas.** Reescritas à mão as falas que faltavam: as 5 físicas originais das 105 duplas e dos cinco trios, as 50 falas comuns de cada `= voz`, os `= eco` e `= vendo`, as mais duras das cenas comandadas, dos bordões e das perguntas dos trios, e o `Para` das batidas (`Batidas.cs`). No `Boneco.cs`, o canal `Nuca` e o `MaosNaNuca` põem as mãos atrás da cabeça parado, andando, caindo, na rede e na queda: antes a mão sumia no cabelo e parecia que ele não tinha braço. A primeira tentativa, de braço comprido, foi recusada. O README ganhou "Eles conversam assim", e a animação e a foto da turma foram refeitas.
+- **31/12/2026: falas de gente.** Reescritas à mão as conversas das 105 duplas e as dos cinco trios exclusivos (`encontros.txt`), os avisos do foco, as reações (`Dias.cs`, `Quedas.cs`, `Batidas.cs`, `Pegadas.cs`, `Rolagem.cs`, `Rotinas.cs`) e parte das falas soltas (`Fichas.cs`), que passaram de 9 para 14 por personagem. Cada ficha ganhou a linha "Gírias e manias".
 - **31/12/2026: documentos sempre em dia.** Criado o `ferramentas/documentos.ps1`, que roda também no GitHub e impede publicar com nome, conta, menu, arquivo, link, histórico ou foto da turma desatualizados. O README foi refeito para quem quer instalar: animação, botão de baixar no alto, tabela dos personagens e "É seguro?". A página de download traz o que há de novo, tirado do `CHANGELOG.md`. Comandos novos: `animar` e `retrato-confere`; o `retrato` cresce com personagem novo.
 - **31/12/2026: troca de versão sem sumir, de verdade.** Medido na tela, o personagem sumia por 0,3 segundo: a nova só abria depois de a antiga fechar. Agora a antiga fica parada, a nova aparece no mesmo lugar, virada para o mesmo lado e com a companhia onde estava, avisa (`Troca`) e só então a antiga fecha. Se a nova não aparecer em 20 segundos, a antiga continua. A troca espera todos estarem no chão e não repete mais a fala de boas-vindas.
 - **31/12/2026: instalação silenciosa.** O `MeusShimejis.exe` baixado se instala sozinho no primeiro clique, sem janela, rodando o `instalar.ps1` escondido (`Instalar.cs`; o `instalar.ps1` ganhou `-Origem`). A troca de versão deixou de piscar: a nova (`--trocar`) espera a atual fechar e assume o lugar. O teste `atualizar` confere quando o exe precisa se instalar.
