@@ -329,7 +329,7 @@ public partial class Personagem
             },
             NoAntebraco = (t, perto) => { t.Linha("M12.6,-4.6 L12.6,4.6", "#28343E", 2.6); },
             NaCanela = (t, perto) => { t.Linha("M10,-7.6 L10,7.6", "#BDB6A6", 1.3); }, NaCoxa = (t, perto) => { t.Linha("M12,7 C14,5 17,5 19,6.6 M13,-7 L17,-5", "#BDB6A6", 1.3); },
-            Volta = true, Arremesso = (t, s) => t.Em(-14, 0, 0, 0.9, () => EspadaDragao(t, false)), Objeto = Caneca,
+            Mania = "bebe", Volta = true, Arremesso = (t, s) => t.Em(-14, 0, 0, 0.9, () => EspadaDragao(t, false)), Objeto = Caneca,
             CaraNaMania = Encantado, Humores = new[] { Normal, Sapeca, Feliz, Sapeca }, Falas = new[] { "Opa! Chega mais, a mesa boa tá vaga!", "Hawk, os restos!", "Minha comida é péssima, né?", "Hehe~", "Eu sou o Pecado da Ira. E você?", "FULL COUNTER! ...Força do hábito.", "Ninguém engana o próprio coração.", "Bebida boa, comida ruim. É a casa!", "Três mil anos nas costas e nenhuma dor. Hehe.", "Fiz sopa! Volta aqui. Ei! Volta aqui!", "Ô, freguês, essa cara é fome ou é boleto?", "Relaxa, só caiu metade do teto. Hehe.", "Hawk, prova isso. ...Hawk? Cadê o Hawk?", "Fica por conta da casa. A casa é minha, hehe." }, Bronca = "Opa, opa! {0} só depois da saideira, freguês!" },
 
         new Personagem { Nome = "Satoru Gojo",

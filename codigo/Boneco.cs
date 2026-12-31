@@ -308,7 +308,9 @@ public class Boneco : Canvas
 
     string Gesto { get { return Passo != null && Passo.Gesto != null ? Passo.Gesto : Quem.Mania; } }
 
-    // A mania de cada um: comer, cantar, tocar guitarra, erguer o martelo...
+    const double GoleDe = 86, GoleAte = 113; // a mão da caneca: descansada e na boca
+
+    // A mania de cada um: comer, beber, cantar, tocar guitarra, erguer o martelo...
     void Manha(double[] a, double t)
     {
         double p = Math.Sin(t * 5);
@@ -319,6 +321,10 @@ public class Boneco : Canvas
                 double desce = Math.Max(0, Math.Min(1, Math.Sin(t * 1.5) * 3 - 1)) * 20; // dá umas mordidas, abaixa e saboreia
                 a[QuadrilX] = 134; a[QuadrilY] = 279; a[Cabeca] = Math.Sin(t * 8) * 2.4; a[CabecaY] = 2 + Math.Abs(Math.Sin(t * 8));
                 Pe(a, 94, 281, 108, 284, 58 + p * 8, 58 - p * 8); Mao(a, 108, 237 + desce + Math.Sin(t * 8) * 1.5, 134, 241 + desce + Math.Sin(t * 8) * 1.5); a[CotoveloE] = -1; a[CotoveloD] = 1;
+                break;
+            case "bebe": // caneca à frente do corpo e, de vez em quando, um gole
+                double gole = Suave(Math.Max(0, Math.Min(1, Math.Sin(t * 1.3 - 1.2) * 4 - 2.6)));
+                a[Tronco] = -1 + gole * 5; a[Cabeca] = Math.Sin(t * 2.2) * 1.6 + gole * 7; Mao(a, GoleDe + (GoleAte - GoleDe) * gole, 222 + p * 0.8 - gole * 5, 150, 239); a[CotoveloE] = -0.9; a[CotoveloD] = -1.1;
                 break;
             case "mira": // dois braços à frente, pronto para proteger
                 p = Passo == null || Passo.Objeto == Personagem.PistolaAtirando ? Math.Max(0, 0.16 - (Passo == null ? t : NoPasso) % 0.6) * 40 : 0;
@@ -592,7 +598,7 @@ public class Boneco : Canvas
         Geometry limite = rede ? NaRede : estado == Estado.Beirada || estado == Estado.Arrastado ? null : NoChao; // nada atravessa o chão nem o pano da rede
         if (limite != null) dc.PushClip(limite);
         var papel = Passo as Papel;
-        bool sacou = !Quem.Capa && (Atirando || (papel != null ? papel.Sacou : mania && (Gesto == "escudo" || coisa != null && Quem.Volta && Gesto != "come"))); // escudo e espada saem das costas quando vão para a mão
+        bool sacou = !Quem.Capa && (Atirando || (papel != null ? papel.Sacou : mania && (Gesto == "escudo" || coisa != null && Quem.Volta && Gesto != "come" && coisa != Personagem.Caneca && coisa != Personagem.CanecaAtras))); // escudo e espada saem das costas quando vão para a mão
         if (preso) { sacou = Quem.Capa; panos.Translate(Pego.Leva.X, Pego.Leva.Y); }
         if (!sacou) capa.Desenhar(dc, costas, panos * tron);
         bool pende = fios != null && rede; // as mechas pendem para fora da rede; o pano da frente cobre o resto
@@ -747,8 +753,9 @@ public class Boneco : Canvas
     void Segura(DrawingContext dc, Personagem.Tela t, Point mao, Action<Personagem.Tela, double> coisa)
     {
         dc.PushTransform(new TranslateTransform(mao.X, mao.Y));
+        dc.PushTransform(new RotateTransform(estado == Estado.Mania && Gesto == "bebe" ? Math.Max(0, (mao.X - GoleDe) / (GoleAte - GoleDe)) * 24 : 0)); // vira para beber
         coisa(t, Passo == null ? tempo : NoPasso);
-        dc.Pop();
+        dc.Pop(); dc.Pop();
     }
 
     void Chama(Personagem.Tela t, Point de, double tamanho)

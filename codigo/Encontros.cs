@@ -556,7 +556,7 @@ public static partial class Roteiro
     static readonly string[] ServeParaTrio = { "portal", "sincronia", "holograma", "oficina", "manopla", "explosao", "contra", "infinito", "monstro", "show", "levita", "gelatina", "brinde", "abraco", "espelho", "danca", "selfie", "berro", "adesivos" };
     static readonly string[] Jeitos = { "forte", "aperta", "calma", "zumbi", "robo", "maldicao", "fantasma", "armadura" }; // no lugar do objeto, o jeito da cena
 
-    static Papel Faz(string gesto, int cara, double x = double.NaN, string coisa = null) { return new Papel { Pose = Estado.Mania, Gesto = gesto, Cara = cara, X = x, Objeto = coisa == null ? null : gesto == "ergue" && (coisa == "varinha" || coisa == "guitarra") ? (t, s) => t.Em(new Matrix(-1, 0, 0, 1, 0, 0), () => Coisas[coisa](t, s)) : Coisas[coisa] }; } // na mão de trás, o que é comprido aponta para fora, e não para o rosto
+    static Papel Faz(string gesto, int cara, double x = double.NaN, string coisa = null) { return new Papel { Pose = Estado.Mania, Gesto = gesto, Cara = cara, X = x, Objeto = coisa == null ? null : gesto == "ergue" && (coisa == "varinha" || coisa == "guitarra" || coisa == "caneca") ? (t, s) => t.Em(new Matrix(-1, 0, 0, 1, 0, 0), () => Coisas[coisa](t, s)) : Coisas[coisa] }; } // na mão de trás, o que é comprido aponta para fora, e não para o rosto
     static Papel Fica(Estado pose, int cara, double x = double.NaN) { return new Papel { Pose = pose, Cara = cara, X = x }; }
     static Papel Voa(double x, double alto, double giro) { return new Papel { Pose = Caindo, Cara = Susto, X = x, Pulo = alto, Gira = giro }; }
     static Papel Tomba(double x = double.NaN) { return new Papel { Pose = Caiu, Cara = Tonto, X = x }; }
@@ -748,10 +748,10 @@ public static partial class Roteiro
             c.Ato(0.9, null, i => i == 0 ? Fica(Estado.Deitado, Feliz) : new Papel { Cara = Susto, Pulo = 60, Em = 0.5 }),
             c.Ato(1, null, i => i == 0 ? Fica(Estado.Deitado, Feliz) : Fica(Parado, Bravo)) }; } },
 
-        { "brinde", c => { string o = c.Coisa ?? "caneca"; return new[] {
-            c.Ato(0.7, null, i => Faz("brinda", Feliz, c.Trio ? c.Sinal(i) * 125 : c.Sinal(i) * 82, o)),
-            c.Com(c.Ato(0.8, Estouro(c.Trio ? -52 : 0, -104, "TIM TIM"), i => { var p = Faz("brinda", Encantado, c.Trio ? c.Sinal(i) * 104 : c.Sinal(i) * 52, o); p.Pulo = 14; p.Em = 0.3; return p; }), 1),
-            c.Ato(2.4, null, i => Faz("come", i == 0 ? Mastiga : Encantado, c.Casa(i), o)),
+        { "brinde", c => { string o = c.Coisa ?? "caneca"; bool bebida = o == "caneca"; double longe = !bebida ? 0 : c.Trio ? 40 : 28; return new[] { // a caneca fica na frente da mão e pede mais espaço
+            c.Ato(0.7, null, i => Faz("brinda", Feliz, c.Sinal(i) * ((c.Trio ? 125 : 82) + longe), o)),
+            c.Com(c.Ato(0.8, Estouro(c.Trio ? -52 - longe / 2 : 0, -104, "TIM TIM"), i => { var p = Faz("brinda", Encantado, c.Sinal(i) * ((c.Trio ? 104 : 52) + longe), o); p.Pulo = 14; p.Em = 0.3; return p; }), 1),
+            c.Ato(2.4, null, i => Faz(bebida ? "bebe" : "come", i == 0 && !bebida ? Mastiga : Encantado, c.Casa(i) + c.Sinal(i) * longe, o)),
             c.Ato(0.8, null, i => i == 0 ? Faz("ergue", Encantado, double.NaN, o) : new Papel { Cara = Feliz, Pulo = 24, Em = 0.4 }) }; } },
 
         { "abraco", c => { bool aperta = c.Coisa == "aperta"; double perto = c.Trio ? 62 : 38; Action<Tela, double> amor = (t, s) => { for (int i = 0; i < 6; i++) { double f = (s * 0.6 + i / 6.0) % 1; t.Dc.PushOpacity(Math.Min(1, 5 * f * (1 - f))); Em(t, (i - 2.5) * 34 + Math.Sin(f * 7 + i) * 9, -165 - f * 80, 0, 1.3, () => Coracao(t, "#FF6F8C")); t.Dc.Pop(); } }; return new[] {

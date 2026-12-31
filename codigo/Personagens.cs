@@ -48,7 +48,7 @@ public partial class Personagem
     public Action<Tela, int> Olhar; // quem não tem olhos comuns desenha os seus
 
     // Jeito de cada um
-    public string Mania = "come", Voo; // come, canta, toca, ergue, aponta ou mira; jato, martelo, vassoura ou flutua
+    public string Mania = "come", Voo; // come, bebe, canta, toca, ergue, aponta ou mira; jato, martelo, vassoura ou flutua
     public string Armadura; // a outra forma da mesma pessoa: o Tony e o Homem de Ferro são um só e trocam de tempos em tempos
     public Personagem Outra { get { return Array.Find(Todos, p => p.Nome == Armadura || p.Armadura == Nome); } }
     public Personagem Pessoa { get { return Array.Find(Todos, p => p.Armadura == Nome) ?? this; } } // como aparece no menu e nos trios

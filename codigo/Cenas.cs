@@ -59,7 +59,7 @@ public static partial class Roteiro
 
         { "Thor", new[] {
             new[] {
-                new Passo { Pose = Estado.Mania, Gesto = "come", Cara = Encantado, Fala = "Essa bebida é boa!", Objeto = Personagem.Caneca, Dura = 3 },
+                new Passo { Pose = Estado.Mania, Gesto = "bebe", Cara = Encantado, Fala = "Essa bebida é boa!", Objeto = Personagem.Caneca, Dura = 3 },
                 new Passo { Pose = Estado.Acenando, Cara = Feliz, Fala = "MAIS UMA!", Palco = Cacos, Dura = 3 } },
             new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Bravo, Fala = "Tragam o Thanos!", Objeto = (t, s) => { Personagem.Raios(t, 0, -40, s); Personagem.Martelo(t, 0); }, Palco = Trovao, Dura = 3.5 } },
@@ -121,7 +121,7 @@ public static partial class Roteiro
                 new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Pode atacar.", Dura = 1.8 },
                 new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Bravo, Fala = "FULL COUNTER!", Objeto = (t, s) => t.Em(-6, 0, 180, 0.8, () => Personagem.EspadaDragao(t, false)), Palco = Corte, Dura = 2.2 } },
             new[] {
-                new Passo { Pose = Estado.Mania, Gesto = "come", Cara = Encantado, Fala = "Primeira rodada é por conta da casa!", Objeto = Personagem.Caneca, Dura = 4 } } } },
+                new Passo { Pose = Estado.Mania, Gesto = "bebe", Cara = Encantado, Fala = "Primeira rodada é por conta da casa!", Objeto = Personagem.Caneca, Dura = 4 } } } },
 
         { "Satoru Gojo", new[] {
             new[] {

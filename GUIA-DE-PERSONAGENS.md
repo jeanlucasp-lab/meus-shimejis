@@ -197,7 +197,7 @@ Sozinho, cada um sorteia o próximo gesto com as próprias porcentagens (`Rotina
 
 ### 5. Objeto, mania e voo
 
-- `Mania` é o gesto dele: come, canta, toca, ergue, aponta ou mira. `Objeto` é o que segura; `Efeito`, o que aparece em volta.
+- `Mania` é o gesto dele: come, bebe, canta, toca, ergue, aponta ou mira. `Objeto` é o que segura; `Efeito`, o que aparece em volta.
 - `Arremesso` é o que ele atira na aba do site bloqueado; `Raio` é a cor, para quem não atira nada. `Volta = true` faz o objeto retornar.
 - Só voa quem voa na história: `Voo` é jato, martelo, vassoura ou flutua. Quem voa flutua antes de bater no chão, sem precisar de mais nada.
 
@@ -506,6 +506,7 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
+- **31/12/2026: caneca.** `Caneca` foi redesenhada: o ponto zero é a alça, na mão, e o corpo fica à frente (`CanecaAtras` para o gesto "ergue"). Gesto novo "bebe", em pé, que é a mania do Meliodas e vale na cena do Thor e no `brinde`, que com caneca abre mais espaço.
 - **31/12/2026: ícone do cogumelo.** `icone/icone.ico` tem sete tamanhos, de 16 a 256, cada um desenhado do vetor `img/icone.svg` do repositório do site; `icone.png` é o de 256.
 - **31/12/2026: todas as falas de gente, e a mão na nuca do Meliodas.** Reescritas à mão as falas que faltavam: as 5 físicas originais das 105 duplas e dos cinco trios, as 50 falas comuns de cada `= voz`, os `= eco` e `= vendo`, as mais duras das cenas comandadas, dos bordões e das perguntas dos trios, e o `Para` das batidas (`Batidas.cs`). No `Boneco.cs`, o canal `Nuca` e o `MaosNaNuca` põem as mãos atrás da cabeça parado, andando, caindo, na rede e na queda: antes a mão sumia no cabelo e parecia que ele não tinha braço. A primeira tentativa, de braço comprido, foi recusada. O README ganhou "Eles conversam assim", e a animação e a foto da turma foram refeitas.
 - **31/12/2026: falas de gente.** Reescritas à mão as conversas das 105 duplas e as dos cinco trios exclusivos (`encontros.txt`), os avisos do foco, as reações (`Dias.cs`, `Quedas.cs`, `Batidas.cs`, `Pegadas.cs`, `Rolagem.cs`, `Rotinas.cs`) e parte das falas soltas (`Fichas.cs`), que passaram de 9 para 14 por personagem. Cada ficha ganhou a linha "Gírias e manias".
