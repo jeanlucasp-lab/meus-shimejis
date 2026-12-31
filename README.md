@@ -2,12 +2,15 @@
 
 ![Os personagens](personagens.png)
 
-Seus personagens favoritos vivem na tela: andam, voam, escalam e fazem cenas. No foco, o escolhido digita junto com você, marca o tempo de estudo e, se você abre Instagram, TikTok e afins, atira alguma coisa no X e fecha a aba.
+Seus personagens favoritos vivem na tela: andam, voam, escalam e fazem cenas. Cada um é fiel ao original no jeito de falar, se mexer e reagir — e eles interagem entre si: conversam, brigam e armam cenas juntos, em dupla e em trio.
+
+No foco, o escolhido digita junto com você, marca o tempo de estudo e, se você abre Instagram, TikTok e afins, atira alguma coisa no X e fecha a aba.
 
 *Desktop pets with a built-in pomodoro timer for Windows, in Brazilian Portuguese. Plain C# and WPF, no dependencies: it builds with the compiler that ships with Windows. Unofficial, non-commercial fan project.*
 
-- 13 personagens, até três na tela, cada um com o seu jeito de andar, falar e reagir
-- mais de mil conversas e cenas entre eles
+- **cada um com personalidade própria**, fiel ao original: o Thor é grandioso, o Gojo é debochado, a Billie tem cara de sono
+- **eles interagem entre si:** mais de mil conversas e cenas, em dupla e em trio, e reagem aos bordões uns dos outros
+- 13 personagens, até três na tela, em três tamanhos
 - pomodoro com pausas e bloqueio de sites que distraem
 - sem anúncio e sem guardar nada do que você digita; a internet serve só para buscar versão nova
 - depois de instalado, atualiza sozinho

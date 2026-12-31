@@ -10,7 +10,7 @@ As mudanças que você percebe no programa, da mais nova para a mais antiga. O n
 
 ## 30 de dezembro de 2026
 
-- **Primeira versão.** 14 personagens que vivem na tela — andam, correm, voam, escalam, sobem nas janelas e fazem cenas, cada um com o jeito do seu original.
+- **Primeira versão.** 13 personagens que vivem na tela — andam, correm, voam, escalam, sobem nas janelas e fazem cenas, cada um com o jeito do seu original.
 - **Pomodoro.** O personagem principal vira um relógio de foco, com pausas, rodadas e bloqueio de sites que distraem.
 - **Interações.** Cada dupla e cada trio conversa e se enrosca de um jeito próprio; dá para repetir o mesmo personagem (multiverso), e ele lembra o que já aconteceu.
 - **Bordões e falas.** Cada um solta frases famosas sozinho e reage às dos outros.
