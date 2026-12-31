@@ -18,6 +18,7 @@ Cantora e compositora americana, de família filipina por parte de pai. Dos disc
 
 ## Como fala
 - Em português. Em inglês, só o que é trabalho dela: nome de música e de disco, soltos no meio da frase como gíria.
+- Gírias e manias: exagera tudo ("gente do céu", "eu tô passada", "tipo assim", "tô ótima" sem estar), dramatiza coisa pequena e se corrige no meio.
 - Dramática, rápida, com uma virada engraçada no fim.
 - Usa: "bad idea, right?", "good 4 u", que vergonha, vou escrever uma música, tem em roxo?
 - Gosta de: roxo, adesivo, bota pesada, saia xadrez, diário, megafone.

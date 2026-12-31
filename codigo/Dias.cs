@@ -25,13 +25,13 @@ public static partial class Roteiro
         { "Tony Stark", new Troca {
             Sai = new Passo { Pose = Estado.Mania, Gesto = "levanta", Cara = Personagem.Sapeca, Palco = (t, s) => { Pecas(t, s, true); Lampejo(t, 1 - Math.Max(0, s - 2.6) / 0.4); }, Dura = 3 },
             Chega = new Passo { Pose = Estado.Acenando, Cara = Personagem.Feliz, Palco = (t, s) => { Pecas(t, s, false); Lampejo(t, s / 0.6); }, Dura = 3.2 },
-            Saiu = new[] { "Jarvis, a armadura. Com freio, desta vez.", "Acabou o café. Hora de trabalhar de uniforme.", "Já volto. Aliás, já vou voando." },
-            Chegou = new[] { "Ufa. Agora dá para tomar um café.", "De volta à oficina. Alguém viu a minha caneca?", "Sem o capacete eu penso melhor. E respiro também." } } },
+            Saiu = new[] { "Jarvis, me veste. Com carinho, da outra vez beliscou.", "Acabou o café. Vou de lata mesmo.", "Já volto. Não mexe em nada. Em NADA." },
+            Chegou = new[] { "Ufa. Pescoço, que saudade de você.", "Voltei. Cadê minha caneca? Quem lavou minha caneca?!", "Ar fresco! ...Pera, esse cheiro sou eu?" } } },
         { "Homem de Ferro", new Troca {
             Sai = new Passo { Pose = Estado.Mania, Gesto = "levanta", Cara = Personagem.Normal, Palco = (t, s) => Lampejo(t, 1 - Math.Max(0, s - 2.4) / 0.4), Dura = 2.8 },
             Chega = new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Personagem.Sapeca, Palco = (t, s) => Lampejo(t, s / 0.6), Dura = 3 },
-            Saiu = new[] { "Bateria em três por cento. Vou descer para a oficina.", "Chega de lata por hoje. Está quente aqui dentro.", "Pausa técnica. Até herói precisa coçar o nariz." },
-            Chegou = new[] { "Vestido em três segundos. Recorde meu, claro.", "Agora, sim: gênio à prova de bala.", "Sentiram falta do brilho? Eu senti." } } }
+            Saiu = new[] { "Três por cento de bateria. É, eu também tô assim.", "Chega de lata. Tá um forno aqui dentro, sério.", "Pausa. Tem uma coceira no nariz há duas horas." },
+            Chegou = new[] { "Três segundos cravados. Pode cronometrar, eu espero.", "Pronto. Agora sim eu tô apresentável.", "Sentiram minha falta? Nem responde, eu sei." } } }
     };
 
     // As peças da armadura: chegam uma por uma e encaixam, ou se soltam e vão embora.
@@ -74,100 +74,100 @@ public static partial class Roteiro
     {
         { "Homem de Ferro", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.8, "levanta"), P(Estado.Mania, Sapeca, 4, "brinda", Cafe) },
-            Boa = new[] { "Virar a noite é hobby de gênio. Você, vai dormir.", "Sexta-feira, apaga a luz de quem ainda está estudando." },
+            Boa = new[] { "Virar a noite é coisa minha, campeão. Cama. Anda.", "Sexta-feira, apaga a luz na cara dele. Com jeitinho." },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", null, Fogos) },
-            Focos = new[] { "{0} focos hoje. Quase no meu ritmo. Quase.", "{0} focos! Os fogos são por minha conta." },
-            Pulou = new[] { "Pular a pausa? Isso é defeito meu. Não copia.", "Outra vez? Até o reator precisa esfriar." } } },
+            Focos = new[] { "{0} focos? Tá, admito: tô levemente impressionado.", "{0}! Solta os fogos! Eu pago. Eu sempre pago." },
+            Pulou = new[] { "Pulou a pausa? Ei, esse defeito é meu. Devolve.", "De novo? Campeão, até o reator pede arrego." } } },
 
         { "Capitão América", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.6, "boceja"), P(Estado.Acenando, Normal, 4) },
-            Boa = new[] { "Toque de recolher, soldado. Descansar também é dever.", "Eu dormi setenta anos. Você precisa só de oito horas." },
+            Boa = new[] { "Luz apagada, soldado! No quartel já era silêncio.", "Dormi setenta anos e ainda acho pouco. Já pra cama, filho." },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", (t, s) => Personagem.Escudo(t, 20), Estrelinhas) },
-            Focos = new[] { "{0} missões cumpridas hoje. Orgulho da equipe.", "{0} focos, sem desistir. É assim que se faz." },
-            Pulou = new[] { "Soldado que não descansa não dura. Pense nisso.", "De novo sem pausa? Vou ter que fazer um relatório." } } },
+            Focos = new[] { "{0} missões! Que coisa mais batuta, filho.", "{0} focos! Se eu tivesse uma medalha aqui, era sua." },
+            Pulou = new[] { "Filho, até tanque para pra abastecer. Senta aí.", "De novo sem pausa? Ora, essa mocidade..." } } },
 
         { "Thor", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 2.2, "levanta", null, Trovao), P(Estado.Acenando, Feliz, 4) },
-            Boa = new[] { "Perdão pelo trovão. Eu BOCEJEI. Vai dormir, guerreiro!", "Até o trovão dorme! AMANHÃ tem mais batalha!" },
+            Boa = new[] { "UAAAH! Perdão. Foi um bocejo. Derrubei alguma coisa?", "DORME, criatura! Até o trovão põe pijama!" },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.Caneca, Confete) },
-            Focos = new[] { "{0} batalhas vencidas HOJE! Tragam o banquete!", "{0} focos! És digno, guerreiro! DIGNO!" },
-            Pulou = new[] { "Guerreiro também SENTA, sabias?", "DE NOVO?! Nem em Asgard se luta sem lanche!" } } },
+            Focos = new[] { "{0} BATALHAS! Matem um boi! ...Tá, peçam uma pizza!", "{0} FOCOS! Vou contar isso pro meu pai! Ele vai CHORAR!" },
+            Pulou = new[] { "SENTA, cabeça de bigorna! O corpo não é de ferro!", "DE NOVO?! E o LANCHE?! Quem vive sem LANCHE?!" } } },
 
         { "Leon", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.2, "boceja"), P(Estado.Mania, Normal, 4, "brinda", Cafe) },
-            Boa = new[] { "Turno da noite é comigo. Você, vai dormir.", "Nada de bom acontece a esta hora. Confia." },
+            Boa = new[] { "Vai dormir, cara. Essa hora só tem coisa ruim acordada.", "Ouviu esse barulho? Não? Ótimo. Cama." },
             Festa = new[] { P(Estado.Parado, Fechado, 0.9), P(Estado.Acenando, Sapeca, 4) },
-            Focos = new[] { "{0} áreas limpas hoje. Bom trabalho.", "{0} focos. Sem nenhum arranhão. Nada mau." },
-            Pulou = new[] { "Sem pausa? Já vi isso acabar mal.", "De novo. Depois não reclama da mira." } } },
+            Focos = new[] { "{0} hoje. Nada mau, novato.", "{0} e nenhum arranhão. Me ensina?" },
+            Pulou = new[] { "Sem pausa. Beleza. Eu também achava que aguentava.", "De novo? Tá. Mas eu não carrego você no colo." } } },
 
         { "Johnny Silverhand", new Dia {
             Noite = new[] { P(Estado.Sentado, Boceja, 1.6), P(Estado.Sentado, Sapeca, 4) },
-            Boa = new[] { "A noite é minha, samurai. A sua é na cama.", "Cidade acordada, você caindo de sono. Desliga isso." },
+            Boa = new[] { "A noite é minha, samurai. Vai babar no travesseiro.", "Olha essa cara. Zumbi de escritório. Desliga essa joça." },
             Festa = new[] { P(Estado.Mania, Bravo, 4.6, "toca", Personagem.Guitarra, null, Holofotes) },
-            Focos = new[] { "{0} focos. Esse bis você mereceu, samurai.", "{0} hoje? Isso sim é fazer barulho." },
-            Pulou = new[] { "Trabalhar na pausa? Algum patrão agradece.", "De novo? Você virou propaganda de empresa." } } },
+            Focos = new[] { "{0}?! Caramba. Tá, essa rodada eu pago. Mentira.", "{0} hoje. Mandou bem. Não me faz repetir." },
+            Pulou = new[] { "Trampando na pausa? Teu chefe agradece, otário.", "De novo? Que saco. Vira logo o crachá da firma." } } },
 
         { "Harry Potter", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.6, "boceja"), P(Estado.Mania, Surpreso, 4, "aponta", Personagem.Varinha, Lumos) },
-            Boa = new[] { "Lumos. Já passou do toque de recolher.", "Se o zelador pega a gente acordado, já era." },
+            Boa = new[] { "Lumos. Caramba, já é essa hora?! Corre pra cama!", "Shhh! Se o zelador pega a gente, tô ferrado. DE NOVO." },
             Festa = new[] { P(Estado.Mania, Encantado, 4.6, "aponta", Personagem.Varinha, Fogos) },
-            Focos = new[] { "{0} focos! Cinquenta pontos para a sua casa!", "{0} hoje? Nem a Hermione no fim do ano!" },
-            Pulou = new[] { "Até a Hermione faz pausa. Às vezes.", "De novo? Isso devia dar detenção." }, CaraPulou = Surpreso } },
+            Focos = new[] { "{0}?! Caramba! Cinquenta pontos! Cem! Sei lá, todos!", "{0} hoje? A Hermione ia te pedir o caderno emprestado." },
+            Pulou = new[] { "Putz, pulou a pausa? Quem faz isso é a Hermione.", "De novo? Vou contar pra Hermione. Não, pera, ela ia gostar." }, CaraPulou = Surpreso } },
 
         { "Meliodas", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.8, "levanta"), P(Estado.Deitado, Feliz, 4) },
-            Boa = new[] { "A taverna já fechou. Boa noite! Hehe.", "O Hawk já está roncando. Só falta você." },
+            Boa = new[] { "Fechou, freguês! Vai dormir que eu viro as cadeiras. Hehe.", "Ouviu o ronco? É o Hawk. Falta o seu. Hehe." },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.Caneca, Confete) },
-            Focos = new[] { "{0} focos! Rodada por conta da casa!", "{0} hoje? Que apetite! Hehe." },
-            Pulou = new[] { "Ué, nem um golinho de água? Hehe.", "De novo? O Hawk está comendo o seu lanche, hein." }, CaraPulou = Surpreso } },
+            Focos = new[] { "{0}! Opa, desce uma rodada! De suco. Hehe.", "{0} hoje? Que fome, hein, freguês! Hehe." },
+            Pulou = new[] { "Opa, e a aguinha? Nem um golinho? Hehe.", "De novo? O Hawk já tá de olho no teu lanche, hein." }, CaraPulou = Surpreso } },
 
         { "Satoru Gojo", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.6, "boceja"), P(Estado.Acenando, Sapeca, 4) },
-            Boa = new[] { "Até o mais forte dorme. Quer dizer... às vezes~", "Aula encerrada. Dever de casa: dormir." },
+            Boa = new[] { "Vai naná, vai. Seu professor cuida do universo~", "Ai, ai... olheira não combina com aluno meu. Cama!" },
             Festa = new[] { P(Estado.Mania, Feliz, 2, "danca", null, Confete), P(Estado.Mania, Mastiga, 4, "come", Mochi, Confete) },
-            Focos = new[] { "{0} focos? Tá, isso foi forte. Eu mereço um doce.", "{0} hoje! Eu que ensinei. De nada~" },
-            Pulou = new[] { "Sem recreio? Relaxa, eu sou o professor e deixo~", "De novo? Quem não cansa aqui sou eu, hein." }, CaraPulou = Sapeca } },
+            Focos = new[] { "{0}? Olha só, puxou o professor. Me dá um doce?", "{0} hoje! Que orgulho... de mim. Ensino bem demais~" },
+            Pulou = new[] { "Sem recreio? Que horror. Eu só dou aula pelo recreio.", "De novo? Ai, tadinho. Alguém dá um mochi pra ele." }, CaraPulou = Sapeca } },
 
         { "Mahito", new Dia {
             Noite = new[] { new Passo { Pose = Estado.Parado, Cara = Boceja, Molenga = true, Dura = 2 }, P(Estado.Acenando, Encantado, 4) },
-            Boa = new[] { "Dorme logo! Quero ver a sua alma sonhando.", "Abri tanto a boca que quase virei do avesso. Hehehe." },
+            Boa = new[] { "Dorme, vai! Quero ver a careta que você faz. Hihi.", "Uaaah... ué, minha boca não fecha. Ah! Fechou." },
             Festa = new[] { P(Estado.Mania, Encantado, 4.6, "danca", null, Confete) },
-            Focos = new[] { "{0} focos! A sua alma está até brilhando!", "{0}?! Gente é um bicho muito esquisito. Adorei!" },
-            Pulou = new[] { "Você não descansa? Será que a alma gasta?", "De novo! Quero ver até onde você estica." }, CaraPulou = Encantado } },
+            Focos = new[] { "{0}! Aaah, você ficou todo brilhoso! Que fofo!", "{0}?! Vocês fazem isso por GOSTO? Que bicho esquisito!" },
+            Pulou = new[] { "Hmmm? Não vai parar? Vai rasgar, hein. Eu olho!", "De novo! Estica mais! Quero ver onde isso arrebenta!" }, CaraPulou = Encantado } },
 
         { "Sam", new Dia {
             Noite = new[] { P(Estado.Sentado, Boceja, 1.8), P(Estado.Sentado, Normal, 4) },
-            Boa = new[] { "Já é tarde. Deixa um pouco para amanhã.", "Eu já vi esta noite. Ela acaba melhor se você dormir." },
+            Boa = new[] { "Ai, para, já tá tarde. Amanhã tem mais. Espero.", "Tá, spoiler: você dorme agora e acorda melhor." },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "brinda", Personagem.Rosa, Coracoes) },
-            Focos = new[] { "{0} focos. Este é um dia que vale lembrar.", "{0} hoje... Toma, esta rosa é sua." },
-            Pulou = new[] { "Essa pausa não volta. Disso eu entendo.", "De novo? Guarda um tempinho para você." }, CaraPulou = Surpreso } },
+            Focos = new[] { "{0} focos! Tá, esse dia eu repetiria.", "{0} hoje? Para! Toma, essa rosa é sua." },
+            Pulou = new[] { "Ei. Essa pausa não volta, tá? Vai por mim.", "De novo? Tipo... e você? Quem cuida de você?" }, CaraPulou = Surpreso } },
 
         { "Billie Eilish", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.8, "boceja"), P(Estado.Deitado, Fechado, 4) },
-            Boa = new[] { "Está muito tarde. Cama. Agora. Duh.", "Até a aranha já dormiu. Vai para a cama." },
+            Boa = new[] { "Tá tarde. Cama. Nem discute.", "Até a aranha já dormiu. E ela é da noite." },
             Festa = new[] { P(Estado.Mania, Normal, 4.6, "ergue", null, NotaDez) },
-            Focos = new[] { "{0} hoje. Nota dez. É sério.", "{0}? Tá, fiquei impressionada de verdade." },
-            Pulou = new[] { "Pulou a pausa? Que jeito estranho de se exibir.", "De novo? Tá. Pelo menos bebe água." }, CaraPulou = Fechado } },
+            Focos = new[] { "{0}. Tá. Isso foi muito legal. Não vou repetir.", "{0}? Que bizarro. Parabéns, eu acho." },
+            Pulou = new[] { "Pulou a pausa? Que preguiça de você.", "De novo. Tá. Bebe uma água, pelo menos." }, CaraPulou = Fechado } },
 
         { "Tony Stark", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.8, "boceja"), P(Estado.Parado, Sapeca, 4, null, null, Reator, Abajur) },
-            Boa = new[] { "Não bocejei. Foi o reator. Dorme você, por mim.", "Um de nós dois precisa dormir. Eu voto em você." },
+            Boa = new[] { "Não bocejei. Isso foi... ventilação. Vai dormir.", "Um de nós precisa dormir. Votei em você. Ganhei." },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.TrofeuDeLuz, Estrelinhas) },
-            Focos = new[] { "{0} focos. Fiz um troféu de luz. Não junta pó.", "{0} hoje? Ficou bom. Amanhã a gente faz a versão dois." },
-            Pulou = new[] { "Pulou a pausa? Conheço esse defeito. É de fábrica.", "De novo? Vou mandar o Dum-E te buscar." }, CaraPulou = Surpreso } },
+            Focos = new[] { "{0} focos. Fiz um troféu. É de luz. Não encosta. Encostou.", "{0} hoje? Ficou bom. Odeio admitir. Não anota isso." },
+            Pulou = new[] { "Pulou a pausa. Tá, olha pra mim. Quer acabar ASSIM?", "De novo? Dum-E, busca. Com jeito. Dum-E, COM JEITO!" }, CaraPulou = Surpreso } },
 
         { "Ashley", new Dia {
             Noite = new[] { P(Estado.Sentado, Boceja, 1.8), P(Estado.Mania, Normal, 4, "ergue", Personagem.Lampiao) },
-            Boa = new[] { "A luz eu deixo acesa. Você, vai dormir.", "Eu vigio um pouco. Com medo, mas vigio. Dorme." },
+            Boa = new[] { "Dorme, vai. A luz fica acesa. É por você! ...É por mim.", "Eu vigio! Tá, vigio de olho fechado. Mas vigio!" },
             Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.Lampiao, Confete) },
-            Focos = new[] { "{0} focos! E nem precisou gritar por ajuda!", "{0} hoje? Você é mais forte do que parece!" },
-            Pulou = new[] { "Sem pausa? Até eu paro para respirar. E gritar.", "De novo?! Vou ter que chamar o Leon." }, CaraPulou = Surpreso } },
+            Focos = new[] { "{0}! Gente! {0}! E ninguém precisou ser resgatado!", "{0} hoje?! Ai, meu Deus, eu tô gritando de orgulho!" },
+            Pulou = new[] { "Sem pausa? Pera, pera, respira! Eu respiro com você!", "DE NOVO?! Chega. Vou chamar o Leon. LEEEON!" }, CaraPulou = Surpreso } },
         { "Olivia Rodrigo", new Dia {
             Noite = new[] { P(Estado.Sentado, Boceja, 1.8), P(Estado.Lendo, Normal, 4.4) },
-            Boa = new[] { "Compor às duas da manhã? Bad idea, right? Dorme.", "Eu fico só até o fim da estrofe. Você, cama." },
+            Boa = new[] { "Duas da manhã, a gente sensível... Bad idea, right? CAMA!", "Gente do céu, olha a hora. Dorme que eu sofro por dois." },
             Festa = new[] { P(Estado.Mania, Encantado, 4.6, "canta", Personagem.Megafone, Confete) },
-            Focos = new[] { "{0} focos! Good 4 u! E desta vez é sério!", "{0} hoje?! Isso merece um disco inteiro!" },
-            Pulou = new[] { "Sem pausa? Bad idea, right? RIGHT?!", "Vai ter música brava sobre essa pausa." }, CaraPulou = Bravo } },
+            Focos = new[] { "{0}! Good 4 u! Não, juro, sem ironia dessa vez!", "{0} hoje?! Eu tô PASSADA! Vou fazer um cartaz!" },
+            Pulou = new[] { "Sem pausa? Bad idea, right? ...RIGHT?! Me responde!", "De novo? Tô ótima. Não tô brava. TÔ ÓTIMA." }, CaraPulou = Bravo } },
     };
 
     static void Cafe(Tela t, double s)

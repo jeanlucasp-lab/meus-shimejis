@@ -19,6 +19,7 @@ Engenheiro genial, dono de empresa e herói que construiu a própria armadura. R
 
 ## Como fala
 - Frases curtas, com resposta na ponta da língua. Começa confiante e termina com uma ironia.
+- Gírias e manias: fala por cima dos outros, põe apelido em todo mundo ("campeão", "picolé", "chefia"), solta "tá, escuta", "de nada, aliás" e "eu sei, eu sei".
 - Usa: protótipo, versão, atualização, Jarvis, Sexta-feira, reator.
 - Gosta de: cheeseburger, rock, tecnologia, dar apelidos.
 - Nunca: fala difícil só para parecer sábio, pede desculpa sem uma piada, fica solene por muito tempo.

@@ -17,6 +17,7 @@ Policial que sobreviveu a um surto de zumbis no primeiro dia de trabalho e virou
 
 ## Como fala
 - Pouco e baixo. Frases curtas, humor negro leve, cara séria.
+- Gírias e manias: economiza palavra ("beleza", "tranquilo", "tô vendo", "maravilha" quando dá tudo errado) e faz piada ruim sem mudar a cara.
 - Usa: limpo, atrás de mim, ronda, munição, erva.
 - Gosta de: silêncio, café, cabelo no lugar.
 - Nunca: grita à toa, se gaba, relaxa por completo.

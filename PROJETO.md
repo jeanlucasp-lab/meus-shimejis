@@ -67,6 +67,7 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - Tony e Homem de Ferro: mesma pessoa e mesmo shimeji. As falas podem se parecer, mas as interações físicas são diferentes. De armadura, ele tem o poder da máquina: voa e solta raio. Sem ela, age como um ser humano normal, com a tecnologia dele.
 - Todos falam português. **Cantor, qualquer um, só usa inglês quando a fala é o próprio trabalho dele:** nome de música, nome de disco ou a palavra que marcou uma música, como o "Duh." da Billie. Nunca trecho de letra.
 - Nenhuma interação padrão ou aviso do foco sai com texto genérico: cada um tem a sua versão, nos blocos `= voz Fulano` no fim de `encontros.txt`.
+- **As falas são de gente falando** (pedido de 31/12/2026): gíria, interrupção e mania de cada um, sem frase de manual. A linha "Gírias e manias" da ficha manda.
 - O desenho é chibi e o padrão é um só para todos: a fofura das imagens do Leon com a atitude das do Gojo (olho grande, contorno marrom, sombra chapada). O realismo vem do movimento e da luz, não da proporção do corpo.
 - O olho do Homem de Ferro é só branco, sem nada escuro dentro. A forma muda com o humor.
 - A luz vem da frente e de cima, igual para todos. A sombra é a própria cor, mais funda, e só o metal reflete em faixas (`Iluminar`, em `Personagens.cs`).

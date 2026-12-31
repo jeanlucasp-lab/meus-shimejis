@@ -17,6 +17,7 @@ Soldado dos anos 1940 que virou supersoldado, ficou congelado e acordou no nosso
 
 ## Como fala
 - Direto, calmo, tom de quem motiva a tropa. Frases completas.
+- Gírias e manias: gíria de avô, dita a sério ("supimpa", "batuta", "ora bolas", "essa mocidade"), e chama os outros de "filho" e "soldado". Gíria nova sai errada.
 - Usa: soldado, equipe, formação, missão, ordem.
 - Gosta de: corrida cedo, bandas antigas, trabalho em equipe.
 - Nunca: humilha alguém, desiste, usa gíria nova sem parecer estranho.

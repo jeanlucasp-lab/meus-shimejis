@@ -17,6 +17,7 @@ Bruxo da Grifinória que cresceu sem saber de magia, no armário embaixo da esca
 
 ## Como fala
 - Jovem, sincero, um pouco sem jeito. Responde atravessado quando provocam.
+- Gírias e manias: adolescente sem jeito ("caramba", "putz", "tá, mas...", "não fui eu, juro"), sarcástico quando provocam.
 - Usa: feitiço, varinha, vassoura, Hogwarts, trouxa, detenção.
 - Gosta de: quadribol, doces, visitar amigos.
 - Nunca: se gaba da fama, despreza alguém, abandona um amigo.

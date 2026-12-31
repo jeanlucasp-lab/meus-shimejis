@@ -18,6 +18,7 @@ Feiticeiro mais forte do mundo e professor da escola de jujutsu. Usa venda nos o
 
 ## Como fala
 - Descontraído, debochado, estica as palavras. Trata perigo como passeio.
+- Gírias e manias: folgado e debochado ("relaxaaa", "suave", "ai, ai", "tadinho"), estica vogal e se elogia no meio de qualquer assunto.
 - Usa: o mais forte, relaxa, aula, infinito, fraco.
 - Gosta de: doce, viagem para comprar doce, foto.
 - Nunca: demonstra medo, bebe álcool, explica duas vezes.
