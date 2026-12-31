@@ -38,7 +38,7 @@ public class Boneco : Canvas
     double subiu = double.NaN;
     readonly Balanco capa = new Balanco(-46, 34, 48, 6), roupa = new Balanco(-34, 14, 95, 9);
     readonly BitmapSource[] expressoes = new BitmapSource[Personagem.Caras], cilios = new BitmapSource[Personagem.Caras];
-    readonly Pen contorno;
+    readonly Pen contorno, risco;
     double[] pose;
     Estado estado;
     double tempo, xMouse;
@@ -88,6 +88,7 @@ public class Boneco : Canvas
         cabeca = p.Pintar(Personagem.AreaCabeca, escala, p.PintarCabeca); teclado = p.Pintar(Personagem.AreaMesa, escala, p.PintarMesa);
         for (int i = 0; i < Personagem.Caras; i++) { int e = i; expressoes[i] = p.Pintar(Personagem.AreaRosto, escala, t => p.PintarRosto(t, e)); cilios[i] = p.Pintar(Personagem.AreaRosto, escala, t => { t.Camada = 2; p.PintarRosto(t, e); }); }
         contorno = new Pen(Tinta(p.Traco), 2.7) { LineJoin = PenLineJoin.Round };
+        risco = new Pen(contorno.Brush, 2.7) { LineJoin = PenLineJoin.Round, StartLineCap = PenLineCap.Round, EndLineCap = PenLineCap.Round };
         contorno.Freeze();
 
         Relogio = (Border)XamlReader.Parse(ModeloRelogio);
@@ -320,7 +321,7 @@ public class Boneco : Canvas
             case "come":
                 double desce = Math.Max(0, Math.Min(1, Math.Sin(t * 1.5) * 3 - 1)) * 20; // dá umas mordidas, abaixa e saboreia
                 a[QuadrilX] = 134; a[QuadrilY] = 279; a[Cabeca] = Math.Sin(t * 8) * 2.4; a[CabecaY] = 2 + Math.Abs(Math.Sin(t * 8));
-                Pe(a, 94, 281, 108, 284, 58 + p * 8, 58 - p * 8); Mao(a, 108, 237 + desce + Math.Sin(t * 8) * 1.5, 134, 241 + desce + Math.Sin(t * 8) * 1.5); a[CotoveloE] = -1; a[CotoveloD] = 1;
+                Pe(a, 94, 281, 108, 284, 58 + p * 8, 58 - p * 8); Mao(a, 108, 237 + desce + Math.Sin(t * 8) * 1.5, 134, 241 + desce + Math.Sin(t * 8) * 1.5); a[CotoveloE] = -1; a[CotoveloD] = -1;
                 break;
             case "bebe": // caneca à frente do corpo e, de vez em quando, um gole
                 double gole = Suave(Math.Max(0, Math.Min(1, Math.Sin(t * 1.3 - 1.2) * 4 - 2.6)));
@@ -609,17 +610,21 @@ public class Boneco : Canvas
         if (voando && Quem.NoVoo != null) Segura(dc, t, maoE, Quem.NoVoo);
         int gesto = acenando || estado == Estado.Vergonha ? 1 : voando && Quem.NoVoo != null || estado == Estado.Parado && Quem.Pose == "peito" ? 2 : mania && papel != null && MaoAberta.Contains(Gesto) ? 1 : Quem.Pose == "bolso" && (estado == Estado.Parado || estado == Estado.Andando) && puxa < 0.1 ? 3 : 0;
         bool puxaE = puxa > 0.02 && puxaLonge, puxaD = puxa > 0.02 && !puxaLonge;
-        if ((!maosNaFrente || acenando) && !puxaE) Braco(dc, ombroE, maoE, pose[CotoveloE], false, gesto);
-        if (!naMesa && !pernasNaFrente) Pernas(dc, quadrilE, quadrilD);
+        if ((!maosNaFrente || acenando) && !puxaE) Braco(dc, ombroE, maoE, pose[CotoveloE], false, gesto, false);
+        if (!naMesa && !pernasNaFrente) Pernas(dc, quadrilE, quadrilD, false);
         if (limite != null) dc.PushClip(limite);
         bool sentada = pernasNaFrente && Quem.Saia != null;
         if (sentada) dc.PushClip(new RectangleGeometry(new Rect(-60, -80, 120, 82), 0, 0, new MatrixTransform(tron))); // a saia de quando está em pé não aparece por baixo
+        // Quem nasce por cima da roupa tem o contorno por baixo dela: só aparece onde passa do corpo.
+        double rBraco = 6.5 * Quem.Grosso * 1.1, rCoxa = Quem.AteOndeCalca > 0 ? 8.7 * Quem.Grosso * 1.1 : 6.5;
+        dc.DrawEllipse(null, contorno, ombroD, rBraco, rBraco); if (maosNaFrente && !acenando || puxaE) dc.DrawEllipse(null, contorno, ombroE, rBraco, rBraco);
+        if (pernasNaFrente) { dc.DrawEllipse(null, contorno, quadrilE, rCoxa, rCoxa); dc.DrawEllipse(null, contorno, quadrilD, rCoxa, rCoxa); }
         roupa.Desenhar(dc, lado > 0 ? troncoVirado : tronco, tron);
         if (sentada) dc.Pop();
         if (limite != null) dc.Pop();
-        if (pernasNaFrente) Pernas(dc, quadrilE, quadrilD);
+        if (pernasNaFrente) Pernas(dc, quadrilE, quadrilD, true);
         if (sentada) SaiaSentada(dc, t, tron, quadrilE, quadrilD);
-        if (!maosNaFrente && !puxaD) Braco(dc, ombroD, maoD, pose[CotoveloD], true, gesto);
+        if (!maosNaFrente && !puxaD) Braco(dc, ombroD, maoD, pose[CotoveloD], true, gesto, true);
         if (rede) Rede(dc, true);
         Imagem(dc, cabeca, Personagem.AreaCabeca, cab);
         Matrix rosto = Matrix.Identity;
@@ -654,8 +659,8 @@ public class Boneco : Canvas
         bool segura = (mania || preso) && coisa != null, naDireita = !preso && (Gesto == "ergue" || Gesto == "toca");
         if (segura && puxa < 0.5) Segura(dc, t, naDireita ? maoD : maoE, coisa);
         if (estado == Estado.Lendo) Livro(t);
-        if (maosNaFrente || puxaD) Braco(dc, ombroD, maoD, pose[CotoveloD], true, puxaD && puxa > 0.6 || segura && (naDireita || Gesto == "mira" || Gesto == "come") ? 2 : gesto);
-        if (maosNaFrente && !acenando || puxaE) Braco(dc, ombroE, maoE, pose[CotoveloE], false, puxaE && puxa > 0.6 || segura && Gesto != "ergue" ? 2 : mania && MaoAberta.Contains(Gesto) ? 1 : gesto);
+        if (maosNaFrente && !acenando || puxaE) Braco(dc, ombroE, maoE, pose[CotoveloE], false, puxaE && puxa > 0.6 || segura && Gesto != "ergue" ? 2 : mania && MaoAberta.Contains(Gesto) ? 1 : gesto, true); // o de trás primeiro
+        if (maosNaFrente || puxaD) Braco(dc, ombroD, maoD, pose[CotoveloD], true, puxaD && puxa > 0.6 || segura && (naDireita || Gesto == "mira" || Gesto == "come") ? 2 : gesto, true);
         if (ComSinal) { dc.PushTransform(new MatrixTransform(cab)); Personagem.Simbolo(t, sinal, sinalHa); dc.Pop(); }
         if (solto != null) { dc.Pop(); dc.Close(); dc = fora; t = new Personagem.Tela(dc, Quem.Traco); Entortar(t, solto, carne); }
         if (some) { dc.Pop(); dc.Pop(); }
@@ -781,10 +786,10 @@ public class Boneco : Canvas
         dc.Pop();
     }
 
-    void Pernas(DrawingContext dc, Point quadrilE, Point quadrilD)
+    void Pernas(DrawingContext dc, Point quadrilE, Point quadrilD, bool nasce)
     {
-        Perna(dc, quadrilE, new Point(pose[PeEX], pose[PeEY]), pose[JoelhoE], pose[GiroPeE], false);
-        Perna(dc, quadrilD, new Point(pose[PeDX], pose[PeDY]), pose[JoelhoD], pose[GiroPeD], true);
+        Perna(dc, quadrilE, new Point(pose[PeEX], pose[PeEY]), pose[JoelhoE], pose[GiroPeE], false, nasce);
+        Perna(dc, quadrilD, new Point(pose[PeDX], pose[PeDY]), pose[JoelhoD], pose[GiroPeD], true, nasce);
     }
 
     // Sentada, a saia sai da cintura, cobre as coxas e termina antes do joelho. "em" acha um ponto do pano: u atravessa, de cima para baixo; v vai da cintura à barra.
@@ -815,25 +820,32 @@ public class Boneco : Canvas
         dc.DrawGeometry(null, contorno, forma);
     }
 
-    void Perna(DrawingContext dc, Point quadril, Point pe, double dobra, double giro, bool perto)
+    void Perna(DrawingContext dc, Point quadril, Point pe, double dobra, double giro, bool perto, bool nasce)
     {
         Point joelho = Junta(quadril, pe, OssoDaPerna, dobra);
         var t = new Personagem.Tela(dc, Quem.Traco);
+        double g = Quem.Grosso * 1.1, b = Quem.BocaCalca, ate = Quem.AteOndeCalca * 2;
+        bool curta = ate <= 1, fechada = Fechada(quadril, joelho, pe);
+        Action<bool> calca = cima => Parte(dc, quadril, joelho, pe, 0, ate, Quem.Calca, cima, nasce, 0, 17.4 * g, 16.4 * g, 15 * g, 13.8 * g + (b - 12) * 0.5, b * g);
+        Action<bool> pano = cima =>
+        {
+            if (ate < 2) Parte(dc, quadril, joelho, pe, 0, 2, Quem.Pele, cima, nasce, curta ? 0 : ate, 13, 12, 10.4, 10.6, 8.4);
+            if (ate > 0 && (!curta || cima && fechada)) calca(cima);
+            if (Quem.Bota != null) Parte(dc, quadril, joelho, pe, Quem.InicioBota, 2, Quem.Bota, cima, nasce, 0, 16.4 * g, 16 * g, 14.6 * g, 13.4);
+        };
+        pano(true); if (fechada) NoOsso(t, quadril, joelho, Quem.NaCoxa, perto);
         dc.PushTransform(new MatrixTransform(Encaixe(pe.X, pe.Y, giro)));
         t.Lisa(Sapato, Quem.Sapato); t.Lisa("M7.4,-2 C8.6,1 8.4,4 7.6,6 L-3,6 C2,4 5,1 5,-5 Z", "#30000014");
         t.Lisa("M-17.4,3 L9.4,3 L8.6,6.2 L-14,6.2 C-16.4,6 -17.6,4.6 -17.4,3 Z", Quem.Sola ?? Personagem.Tela.Tom(Quem.Sapato, 0.62)); t.Linha("M-17.2,2.8 L9.2,2.8", Quem.Traco, 1.1);
         t.Banho(Personagem.Tela.Ler(Sapato), luzDoSapato);
         t.Linha("M-9,-4.4 L-6.6,-1.6 M-11.8,-3.2 L-9.6,-0.6", Quem.Traco, 1.2); t.Contorno(Personagem.Tela.Ler(Sapato), 2);
         dc.Pop();
-        double g = Quem.Grosso * 1.1;
-        if (Quem.AteOndeCalca < 1) Parte(dc, quadril, joelho, pe, 0, 2, Quem.Pele, 13, 12, 10.4, 10.6, 8.4);
-        double b = Quem.BocaCalca;
-        Parte(dc, quadril, joelho, pe, 0, Quem.AteOndeCalca * 2, Quem.Calca, 17.4 * g, 16.4 * g, 15 * g, 13.8 * g + (b - 12) * 0.5, b * g);
-        if (Quem.Bota != null) Parte(dc, quadril, joelho, pe, Quem.InicioBota, 2, Quem.Bota, 16.4 * g, 16 * g, 14.6 * g, 13.4);
-        NoOsso(t, quadril, joelho, Quem.NaCoxa, perto); NoOsso(t, joelho, pe, Quem.NaCanela, perto);
+        pano(false); if (ate > 0 && curta && !fechada) calca(true);
+        if (!fechada) NoOsso(t, quadril, joelho, Quem.NaCoxa, perto);
+        NoOsso(t, joelho, pe, Quem.NaCanela, perto);
     }
 
-    void Braco(DrawingContext dc, Point ombro, Point mao, double dobra, bool perto, int gesto)
+    void Braco(DrawingContext dc, Point ombro, Point mao, double dobra, bool perto, int gesto, bool nasce)
     {
         Point cotovelo = Junta(ombro, mao, OssoDoBraco, dobra);
         var t = new Personagem.Tela(dc, Quem.Traco);
@@ -842,6 +854,15 @@ public class Boneco : Canvas
         Vector fim = mao - cotovelo;
         bool coberta = Quem.MangaComprida && gesto == 0;
         if (coberta && fim.Length > 0) mao += fim / fim.Length * 6;
+        bool curta = ate * 2 <= 1, fechada = Fechada(ombro, cotovelo, mao);
+        Action<bool> veste = cima => Parte(dc, ombro, cotovelo, mao, 0, ate * 2, manga, cima, nasce, 0, 13 * g, 12.6 * g, 11.6 * g, 11 * g + Math.Max(0, b - 11) * 0.6, b);
+        Action<bool> pano = cima =>
+        {
+            if (ate < 1) Parte(dc, ombro, cotovelo, mao, 0, 2, Quem.Pele, cima, nasce, curta ? 0 : ate * 2, 11.4 * g, 11.6 * g, 9.6 * g, 10 * g, 8);
+            if (ate > 0 && (!curta || cima && fechada)) veste(cima);
+            if (Quem.Luva != null) Parte(dc, ombro, cotovelo, mao, Quem.InicioLuva, 2, Quem.Luva, cima, nasce, 0, 13.4 * g, 12.6 * g, 10.4);
+        };
+        pano(true); if (fechada) NoOsso(t, ombro, cotovelo, Quem.NoBraco, perto);
         dc.PushTransform(new MatrixTransform(Encaixe(mao.X, mao.Y, Math.Atan2(fim.Y, fim.X) * 180 / Math.PI)));
         string cor = perto && Quem.MaoD != null ? Quem.MaoD : Quem.Mao ?? Quem.Pele;
         if (gesto == 3) { } // no bolso
@@ -856,15 +877,17 @@ public class Boneco : Canvas
         else if (gesto == 2) { t.Forma("M-3,-4.6 C1,-6.6 7,-6.2 8.6,-3.4 C10,0 9.4,4 6.8,5.4 C3,6.8 -1,5.8 -3,4.6 Z", cor, 2); t.Linha("M8.8,-1.8 L4.4,-1.6 M9.2,0.8 L4.6,1 M8,3.4 L4.4,3.4 M4.4,-4.4 C3.4,-1.6 3.4,1.6 4,4.4", Quem.Traco, 1.1); }
         else { t.Forma("M-3,-4.2 C2,-5.4 7,-5 9.6,-2.8 C11.6,-0.6 10.8,2.8 8.2,4 C5.6,5 0,4.8 -3,4.2 Z", cor, 2); t.Forma("M0.4,1.6 C2,5.4 4.4,8 6.8,7.4 C8.4,6.4 7,3.8 5,1.4", cor, 1.4); t.Linha("M6.6,-3.4 L9.8,-1.4 M6,-1 L10.2,0.8", Quem.Traco, 1.1); }
         dc.Pop();
-        if (ate < 1) Parte(dc, ombro, cotovelo, mao, 0, 2, Quem.Pele, 11.4 * g, 11.6 * g, 9.6 * g, 10 * g, 8);
-        if (ate > 0) Parte(dc, ombro, cotovelo, mao, 0, ate * 2, manga, 13 * g, 12.6 * g, 11.6 * g, 11 * g + Math.Max(0, b - 11) * 0.6, b);
-        if (Quem.Luva != null) Parte(dc, ombro, cotovelo, mao, Quem.InicioLuva, 2, Quem.Luva, 13.4 * g, 12.6 * g, 10.4);
-        NoOsso(t, ombro, cotovelo, Quem.NoBraco, perto); NoOsso(t, cotovelo, mao, Quem.NoAntebraco, perto);
+        pano(false); if (ate > 0 && curta && !fechada) veste(true);
+        if (!fechada) NoOsso(t, ombro, cotovelo, Quem.NoBraco, perto);
+        NoOsso(t, cotovelo, mao, Quem.NoAntebraco, perto);
         if (gesto != 3) return;
         dc.PushTransform(new MatrixTransform(Encaixe(mao.X, mao.Y, Math.Atan2(fim.Y, fim.X) * 180 / Math.PI))); // a boca do bolso, por cima do punho
         t.Forma("M-5,-5.4 L1,-4.6 L1,4.6 L-5,5.4 Z", Quem.Pele, 1.6); t.Lisa("M-0.6,-8 L7,-8 L7,8 L-0.6,8 Z", Quem.Calca); t.Pincel("M-1.6,-8 C0,-3 0,3 -1.6,8", Quem.Traco, 2.2);
         dc.Pop();
     }
+
+    // Dobrado de verdade, o antebraço e a mão passam na frente do braço.
+    static bool Fechada(Point a, Point junta, Point b) { return Math.Abs(Vector.AngleBetween(junta - a, b - junta)) > 115; }
 
     // Detalhes de um osso: deitado, x vai de 0 à ponta e y atravessa.
     static void NoOsso(Personagem.Tela t, Point de, Point ate, Action<Personagem.Tela, bool> detalhe, bool perto)
@@ -888,53 +911,76 @@ public class Boneco : Canvas
         return meio + lado * Math.Sqrt(sobra) * Math.Max(-1, Math.Min(1, dobra * 2.2));
     }
 
-    void Parte(DrawingContext dc, Point a, Point junta, Point b, double de, double ate, string cor, params double[] larguras)
+    // Metade de um braço ou perna: a de cima vai até a junta, a de baixo passa por cima dela. de e ate vão de 0 (ombro) a 2 (mão), e as larguras se espalham entre os dois.
+    // Por fora, a dobra faz ponta; por dentro, o contorno de baixo entra um pouco no de cima e vira o vinco. nasce: o ombro ou o quadril sai do corpo, sem contorno em volta.
+    void Parte(DrawingContext dc, Point a, Point junta, Point b, double de, double ate, string cor, bool cima, bool nasce, double desde, params double[] larguras)
     {
-        Geometry forma = Membro(a, junta, b, de, ate, -1, 1, larguras);
-        dc.DrawGeometry(Tinta(cor), null, forma);
-        dc.DrawGeometry(sombra, null, Membro(a, junta, b, de, ate, -1, -0.36, larguras));
-        Vector d1 = junta - a, d2 = b - junta;
-        double clara = de < 0.7 && d1 * d2 < 0 && Vector.CrossProduct(d1, d2) > 0 ? Math.Min(ate, 0.7) : ate; // na dobra fechada, a faixa de luz cruzava com ela mesma no cotovelo
-        dc.DrawGeometry(Quem.Metal ? reflexo : luz, null, Membro(a, junta, b, de, clara, Quem.Metal ? 0.42 : 0.66, Quem.Metal ? 0.72 : 1, larguras));
-        dc.DrawGeometry(null, contorno, forma.GetOutlinedPathGeometry()); // só a borda de fora: na dobra fechada, o contorno cruzava por dentro e manchava o cotovelo
+        if (cima ? Math.Max(de, desde) >= 1 : ate <= 1) return;
+        double u0 = Math.Max(desde, cima ? de : Math.Max(1, de)), u1 = cima ? Math.Min(1, ate) : ate, giro = Vector.AngleBetween(junta - a, b - junta), fora = giro > 0 ? -1 : 1, osso = (cima ? junta - a : b - junta).Length;
+        Vector d = osso < 0.01 ? new Vector(0, 1) : (cima ? junta - a : b - junta) / osso, n = new Vector(-d.Y, d.X);
+        Func<double, double> meia = u => { double k = (u - de) / (ate - de) * (larguras.Length - 1); int m = Math.Max(0, Math.Min((int)k, larguras.Length - 2)); return (larguras[m] + (larguras[m + 1] - larguras[m]) * (k - m)) / 2; };
+        Func<double, double, Point> em = (u, lado) => (cima ? a + (junta - a) * u : junta + (b - junta) * (u - 1)) + n * meia(u) * lado;
+        const int Q = 5;
+        Func<double, double, double, IEnumerable<Point>> fio = (de1, ate1, lado) => Enumerable.Range(0, Q + 1).Select(q => em(de1 + (ate1 - de1) * q / Q, lado));
+        // A ponta do cotovelo ou do joelho: uma curva por fora, que começa um pouco antes da junta e acaba um pouco depois.
+        bool acaba = !cima || ate <= 1, segue = de < 1 && ate > 1 && desde < 1, dobra = segue && !cima;
+        const double Canto = 0.26;
+        double abre = Math.Min(Math.Abs(giro), 178) * Math.PI / 360, corta = segue ? cima ? Math.Max(u0, 1 - Canto) : Math.Min(u1, 1 + Canto) : cima ? u1 : u0;
+        Vector dCima = (junta - a) / Math.Max(0.01, (junta - a).Length), bico = dCima - d; if (bico.Length > 0.02) bico.Normalize(); else bico = n * fora;
+        Func<double, IEnumerable<Point>> ponta = lado =>
+        {
+            double antes = Math.Max(de, 1 - Canto); Point p0 = a + (junta - a) * antes + new Vector(-dCima.Y, dCima.X) * meia(antes) * fora * lado, p1 = junta + bico * Math.Min(1.7, 1 / Math.Cos(abre)) * meia(1) * lado, p2 = em(corta, fora * lado);
+            return Enumerable.Range(0, Q + 3).Select(q => { double v = q / (Q + 2.0), w = 1 - v; return new Point(w * w * p0.X + 2 * v * w * p1.X + v * v * p2.X, w * w * p0.Y + 2 * v * w * p1.Y + v * v * p2.Y); });
+        };
+        double emenda = meia(1) * Math.Tan(abre) / Math.Max(1, osso); // por dentro, as duas metades se encontram no meio da dobra; dobrada demais, a de baixo passa por cima
+        Func<double, double, Geometry> faixa = (lo, hi) =>
+        {
+            var g = new StreamGeometry { FillRule = FillRule.Nonzero };
+            using (StreamGeometryContext s = g.Open())
+            {
+                // o lado de fora para antes da junta, onde a ponta assume
+                Func<double, double[]> vai = k => segue && k * fora > 0 ? cima ? new[] { u0, corta } : new[] { corta, u1 } : new[] { dobra && emenda < 0.8 ? Math.Min(u1, u0 + emenda * Math.Abs(k)) : u0, u1 };
+                double[] x = vai(hi), y = vai(lo); bool inteira = lo * hi < 0; var meio = segue && inteira ? new[] { cima ? junta + bico * meia(1) * 0.5 : junta } : new Point[0];
+                // sombra e luz nascem finas no ombro; na boca, tudo acompanha a curva do punho
+                double borda1 = Math.Abs(hi) > Math.Abs(lo) ? hi : lo; bool afina = !inteira && cima && de == 0;
+                Func<double, double, double, IEnumerable<Point>> lado = (de1, ate1, k) => Enumerable.Range(0, Q + 1).Select(q => { double u = de1 + (ate1 - de1) * q / Q; return em(u, afina ? borda1 + (k - borda1) * Math.Min(1, u / 0.4) : k); });
+                var boca1 = acaba ? Enumerable.Range(1, Q).Select(q => { double k = hi + (lo - hi) * q / (Q + 1); return em(u1, k) + d * meia(u1) * 0.34 * Math.Sqrt(1 - k * k); }) : new Point[0];
+                IEnumerable<Point> volta1 = boca1.Concat(lado(y[1], y[0], lo)); Point[] l = (cima ? lado(x[0], x[1], hi).Concat(meio).Concat(volta1) : lado(x[0], x[1], hi).Concat(volta1).Concat(meio)).ToArray();
+                s.BeginFigure(l[0], true, true); s.PolyLineTo(l, false, false);
+                if (dobra && (inteira || lo * fora > 0))
+                {
+                    double perto = Math.Min(Math.Abs(lo), Math.Abs(hi)), longe = Math.Max(Math.Abs(lo), Math.Abs(hi));
+                    Point[] p = ponta(longe).Concat(inteira ? new[] { junta } : ponta(perto).Reverse()).ToArray(); s.BeginFigure(p[0], true, true); s.PolyLineTo(p, false, false);
+                }
+            }
+            g.Freeze(); return g;
+        };
+        Brush tinta = Tinta(cor); double raio = meia(u0), boca = meia(u1);
+        if (de == 0 && cima) dc.DrawEllipse(tinta, null, a, raio, raio);
+        dc.DrawGeometry(tinta, null, faixa(-1, 1));
+        dc.DrawGeometry(sombra, null, faixa(-1, -0.36));
+        dc.DrawGeometry(Quem.Metal ? reflexo : luz, null, Quem.Metal ? faixa(0.42, 0.72) : faixa(0.66, 1));
+        double vinco = !dobra ? 0 : u0 + emenda > u1 ? u1 - u0 : Math.Min(emenda, raio * (0.4 + 0.12 * Math.Max(0, 1 - emenda * osso / raio)) / Math.Max(1, osso)); // dobra leve não faz vinco
+        var borda = new StreamGeometry();
+        using (StreamGeometryContext s = borda.Open())
+        {
+            // sai pelo lado de dentro da dobra, dá a volta na boca e retorna pelo de fora
+            s.BeginFigure(em(Math.Min(u1, u0 + vinco), -fora), false, false); s.PolyLineTo(fio(Math.Min(u1, u0 + vinco), u1, -fora).ToArray(), true, true);
+            if (acaba) s.ArcTo(em(u1, fora), new Size(boca, boca * 0.34), Math.Atan2(n.Y, n.X) * 180 / Math.PI, false, fora < 0 ? SweepDirection.Counterclockwise : SweepDirection.Clockwise, true, true);
+            else s.BeginFigure(em(corta, fora), false, false);
+            s.PolyLineTo((cima ? fio(segue ? corta : u1, u0, fora) : fio(u1, corta, fora)).ToArray(), true, true);
+            if (dobra) s.PolyLineTo(ponta(1).Reverse().ToArray(), true, true);
+            if (de > 0 && (cima || de >= 1)) s.LineTo(em(u0, -fora), true, true);
+        }
+        borda.Freeze(); dc.DrawGeometry(null, risco, borda);
+        if (de > 0 || !cima) return;
+        var volta = new StreamGeometry();
+        using (StreamGeometryContext s = volta.Open()) { s.BeginFigure(em(0, 1), false, false); s.ArcTo(em(0, -1), new Size(raio, raio), 0, false, SweepDirection.Clockwise, true, true); }
+        volta.Freeze(); dc.DrawGeometry(null, nasce ? costura : risco, volta);
     }
 
     static readonly Brush sombra = Tinta("#3C000014"), luz = Tinta("#26FFF6E0"), reflexo = Tinta("#70FFFFFF");
-
-    // Braço ou perna: dois ossos retos com a junta arredondada. de e ate vão de 0 (ombro) a 2 (mão); lo e hi escolhem uma faixa da largura, e as larguras se espalham do começo ao fim do pedaço.
-    static Geometry Membro(Point a, Point junta, Point b, double de, double ate, double lo, double hi, double[] larguras)
-    {
-        const int n = 12;
-        const double r = 0.3;
-        Point antes = junta + (a - junta) * r, depois = junta + (b - junta) * r;
-        var ida = new Point[n + 1]; var volta = new Point[n + 1];
-        for (int i = 0; i <= n; i++)
-        {
-            double u = de + (ate - de) * i / n;
-            Point p; Vector d;
-            if (u <= 1 - r) { p = a + (junta - a) * u; d = junta - a; }
-            else if (u >= 1 + r) { p = junta + (b - junta) * (u - 1); d = b - junta; }
-            else { double v = (u - 1 + r) / (2 * r), w = 1 - v; p = new Point(w * w * antes.X + 2 * v * w * junta.X + v * v * depois.X, w * w * antes.Y + 2 * v * w * junta.Y + v * v * depois.Y); d = (junta - antes) * w + (depois - junta) * v; }
-            if (d.Length < 0.01) d = new Vector(0, 1);
-            d.Normalize();
-            double onde = (double)i / n * (larguras.Length - 1);
-            int k = Math.Min((int)onde, larguras.Length - 2);
-            double meia = (larguras[k] + (larguras[k + 1] - larguras[k]) * (onde - k)) / 2;
-            ida[i] = p + new Vector(-d.Y, d.X) * meia * hi; volta[n - i] = p + new Vector(-d.Y, d.X) * meia * lo;
-        }
-        var g = new StreamGeometry { FillRule = FillRule.Nonzero };
-        using (StreamGeometryContext s = g.Open())
-        {
-            s.BeginFigure(ida[0], true, true);
-            s.PolyLineTo(ida, true, true);
-            double fim = (ida[n] - volta[0]).Length / 2, comeco = (volta[n] - ida[0]).Length / 2;
-            s.ArcTo(volta[0], new Size(fim, fim * 0.34), Math.Atan2(volta[0].Y - ida[n].Y, volta[0].X - ida[n].X) * 180 / Math.PI, false, SweepDirection.Counterclockwise, true, true);
-            s.PolyLineTo(volta, true, true);
-            if (de == 0) s.ArcTo(ida[0], new Size(comeco, comeco), 0, false, SweepDirection.Counterclockwise, true, true);
-        }
-        g.Freeze();
-        return g;
-    }
+    static readonly Pen costura = new Pen(Tinta("#C81E0E14"), 1.5);
 
     // A rede de dormir: a parte de trás e as estacas antes do corpo, o pano da frente depois.
     void Rede(DrawingContext dc, bool frente)
