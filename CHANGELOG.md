@@ -4,7 +4,8 @@ As mudanças que você percebe no programa, da mais nova para a mais antiga. O n
 
 ## 31 de dezembro de 2026
 
-- **Falas com mais personalidade.** Todo mundo ganhou gírias e manias próprias, e as conversas ficaram mais naturais: eles se interrompem, teimam e se zoam. O Tony pensa em voz alta e o Capitão fala como avô.
+- **Falas com mais personalidade.** Todo mundo ganhou gírias e manias próprias, nas conversas, nas brigas, nas brincadeiras e nas cenas em trio: eles se interrompem, teimam e se zoam. O Tony pensa em voz alta e o Capitão fala como avô.
+- **Meliodas de mãos na nuca.** Agora dá para ver que as mãos estão atrás da cabeça, com o cotovelo aparecendo de cada lado do rosto.
 - **Atualização sem piscar.** O personagem sumia por um instante quando a versão nova entrava. Agora ela aparece no lugar da antiga antes de ela fechar, com a companhia onde estava.
 - **Instalação silenciosa.** O arquivo baixado se instala sozinho no primeiro clique, sem janela nenhuma, e fica no Menu Iniciar.
 - **Atualização automática.** Com o programa aberto, ele busca versão nova sozinho e troca num momento calmo. Com o programa fechado, nada acontece. Dá para desligar no menu.
