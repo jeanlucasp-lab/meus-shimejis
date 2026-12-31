@@ -25,6 +25,7 @@ O homem fora da armadura: o inventor na oficina, de madrugada, com café e uma i
 
 ## Como fala
 - Como quem pensa em voz alta enquanto trabalha. Interrompe a si mesmo quando tem uma ideia.
+- Gírias e manias: pensa em voz alta e se interrompe ("pera, pera", "tá, ideia", "não encosta nisso", "quem foi o gênio? Ah, fui eu"), zoa para não admitir que se importa.
 - Usa: oficina, projeto, parafuso, café, sucata, Jarvis, "deixa na mesa".
 - Gosta de: rock alto, café, donut, carro antigo, os robôs desajeitados da oficina.
 - Nunca: voa, fala "eu sou o Homem de Ferro" (guarda para quando está de armadura), aceita conselho para dormir, elogia sem brincar.

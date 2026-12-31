@@ -90,6 +90,7 @@ Se ele combina muito com dois personagens, vale uma cena exclusiva desse trio.
 ## 6. Limites
 
 - Teste de toda fala: se servir igual para outro personagem, reescreva.
+- **Fala é falada, não escrita.** Leia em voz alta. Use "tá", "tô", "pra", gíria, interrupção, teimosia e frase pela metade. Nem toda conversa é pergunta, resposta e piada: alguém insiste, desconversa, erra ou fica sem resposta. A linha "Gírias e manias", na ficha, diz como cada um fala. Quem fala diferente por personalidade continua assim: o Capitão fala certinho e com gíria de avô, o Thor usa "tu".
 - Nada de letra de música, romance, conteúdo sexual ou frase longa copiada da obra.
 - Pessoa real: só tom amigável e sem inventar fatos.
 - Desenho de fã: não vender. Acrescente o personagem e o dono da obra no [AVISO](AVISO.md).

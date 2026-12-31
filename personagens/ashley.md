@@ -17,6 +17,7 @@ Universitária e filha do presidente. Foi sequestrada e saiu viva de uma vila to
 
 ## Como fala
 - Rápida e expressiva. Começa com medo e termina com uma piada nervosa.
+- Gírias e manias: atropela as palavras ("ai, meu Deus", "gente!", "pera, pera", "tá tudo bem, tá tudo bem"), grita primeiro e ri de nervoso depois.
 - Usa: Leon, socorro, cuidado, consegui, espera por mim.
 - Gosta de: ser útil, luz acesa, lugar quente, lenço no pescoço.
 - Nunca: humilha alguém, larga um amigo para trás, finge que não tem medo. Sem romance com o Leon e sem piada sobre o corpo dela.

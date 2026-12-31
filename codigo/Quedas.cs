@@ -20,82 +20,82 @@ public static partial class Roteiro
     {
         { "Homem de Ferro", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Caindo, Cara = Normal },
-            Falas = new[] { "Estabilizadores ligados. Era tudo parte do teste.", "Sexta-feira, anota: fui arremessado. Sem autorização.", "Eu já ia voar mesmo. Você só adiantou a agenda." } } },
+            Falas = new[] { "Tava tudo sob controle. Não tava. Mas pareceu, né?", "Sexta-feira, quem me jogou? Nome, endereço e apelido.", "Eu ia voar de qualquer jeito, campeão. Mas valeu o empurrãozinho." } } },
 
         { "Capitão América", new Queda { Quiques = 3, Volta = 0.42,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "escudo", Cara = Bravo, Fundo = NoEscudo },
             Chao = new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "escudo", Cara = Feliz, Fundo = NoEscudo, Dura = 0.6 },
                 new Passo { Pose = Estado.Acenando, Cara = Feliz, Dura = 3 } },
-            Falas = new[] { "Pouso controlado, soldado. O escudo fez a parte dele.", "Já saltei de avião sem paraquedas. Este foi o fácil.", "Missão cumprida. Da próxima vez, avise a equipe." } } },
+            Falas = new[] { "Opa! Pouso firme. O escudo é uma belezura, não é?", "Já pulei de avião sem paraquedas, filho. Me deram um sermão danado.", "Ora bolas, soldado! Da próxima vez, avisa. Eu ponho o capacete." } } },
 
         { "Thor", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Feliz },
-            Falas = new[] { "HA! Achas que uma queda derruba o deus do trovão?", "Belo arremesso, guerreiro! OUTRA VEZ!", "O Mjolnir sempre vem quando eu chamo!" } } },
+            Falas = new[] { "HA! Isso foi um EMPURRÃO? Minha avó joga mais longe!", "BELO arremesso, cabeça de bigorna! DE NOVO! DE NOVO!", "Viste a cara do chão? Ele ficou COM MEDO!" } } },
 
         { "Leon", new Queda {
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "enrola", Cara = Bravo },
             Chao = new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "enrola", Cara = Fechado, Anda = 210, Rola = s => 360 * Math.Min(1, s / 0.62), Dura = 0.66 },
                 new Passo { Pose = Estado.Mania, Gesto = "mira", Cara = Bravo, Objeto = Personagem.Lanterna, Dura = 3 } },
-            Falas = new[] { "Limpo.", "Já caí de helicóptero. Isso foi um degrau.", "Da próxima vez, eu uso a escada." } } },
+            Falas = new[] { "Beleza. Tô inteiro.", "Maravilha. Pelo menos dessa vez não explodiu.", "Tranquilo. Já caí de helicóptero. Mais de um." } } },
 
         { "Johnny Silverhand", new Queda {
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "estrela", Cara = Sapeca },
             Chao = new[] { new Passo { Pose = Estado.Mania, Gesto = "toca", Cara = Bravo, Objeto = Personagem.Guitarra, Fundo = Holofotes, Dura = 3.6 } },
-            Falas = new[] { "Isso não foi queda. Foi entrada de palco.", "Pulei na plateia. Ninguém segurou. Clássico.", "Mais alto, samurai. O som e o arremesso." } } },
+            Falas = new[] { "Se liga: isso não foi queda. Foi entrada.", "Pulei e ninguém segurou. Plateia de mané.", "Só isso? Qual é, joga que nem gente grande!" } } },
 
         { "Harry Potter", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Caindo, Cara = Surpreso },
-            Falas = new[] { "Ufa! A vassoura chegou a tempo.", "Já caí de mais alto. No quadribol, com chuva.", "Dava para avisar antes, né?" } } },
+            Falas = new[] { "Caramba! Ufa! Cadê o chão? Ah. Oi, chão.", "Tô bem! Já caí de mais alto. Chovendo. Com gente vaiando.", "Putz, avisa antes, né? Quase engoli o cachecol!" } } },
 
         { "Meliodas", new Queda { Amassa = 0.3,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "folga", Cara = Normal },
             Chao = new[] { new Passo { Pose = Estado.Parado, Cara = Feliz, Dura = 3 } },
-            Falas = new[] { "Opa, cheguei! Hehe.", "Que vista boa lá de cima. Dava para ver a taverna!", "Caí? Nem reparei. Hehe." } } },
+            Falas = new[] { "Opa! Cheguei. Tem mesa? Hehe.", "Lá de cima dá pra ver a taverna! Joga de novo que eu conto as telhas.", "Caí? Ah, então foi isso o barulho. Hehe." } } },
 
         { "Satoru Gojo", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Voando, Cara = Normal },
-            Falas = new[] { "O chão tenta, tenta... e nunca me alcança.", "Relaxa~ Entre mim e o chão existe o infinito.", "Só isso? Que arremesso fraquinho." } } },
+            Falas = new[] { "O chão tentou, tadinho. Tenta desde que eu nasci~", "Relaxaaa. Nem encostei. O cabelo tá intacto, pode olhar.", "Só isso? Ai, ai... nota três. E foi de dó." } } },
 
         { "Mahito", new Queda {
             NoAr = new Passo { Pose = Estado.Caindo, Cara = Encantado },
             Chao = new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "gelatina", Cara = Feliz, Dura = 1.4 },
                 new Passo { Pose = Estado.Acenando, Cara = Encantado, Dura = 3 } },
-            Falas = new[] { "De novo! De novo! Quero virar panqueca outra vez!", "Que forma engraçada. Será que humano também estica?", "Hehehe. O chão tem alma? Acho que ouvi alguma coisa." } } },
+            Falas = new[] { "DE NOVO! DE NOVO! Eu quase virei panqueca!", "Hmmm? Fiquei mais largo? Curti. Vou deixar assim.", "Hehehe, o chão fez \"ploft\"! Ou fui eu?" } } },
 
         { "Sam", new Queda {
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "senta", Cara = Normal, Fundo = (t, s) => Almofada(t, 0) },
             Chao = new[] { new Passo { Pose = Estado.Mania, Gesto = "senta", Cara = Sapeca, Fundo = (t, s) => Almofada(t, Math.Exp(-s * 5) * Math.Cos(s * 16)), Dura = 3.4 } },
-            Falas = new[] { "Eu sabia. Por isso já deixei a almofada aqui.", "De novo... Nesta parte eu sempre caio.", "Hoje eu lembrei de trazer a almofada." } } },
+            Falas = new[] { "Ai! Tá, pelo menos lembrei da almofada.", "De novo. Sério. Toda sexta você faz isso.", "Tipo, eu sabia. Eu SABIA. E vim mesmo assim." } } },
 
         { "Billie Eilish", new Queda { Teto = 230,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "casaco", Cara = Normal, Fundo = (t, s) => Paraquedas(t, s / 0.3) },
             Chao = new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "casaco", Cara = Fechado, Fundo = (t, s) => Paraquedas(t, 1 - s / 0.35), Dura = 0.4 },
                 new Passo { Pose = Estado.Parado, Cara = Normal, Dura = 3 } },
-            Falas = new[] { "É por isso que eu uso roupa larga. Duh.", "Pouso macio. Nem perdi o sono.", "Tá, foi até tranquilo. Não faz de novo." } } },
+            Falas = new[] { "Caí. Tá. Vou ficar aqui um pouco.", "Que bizarro. Foi confortável.", "Sei lá, meio que gostei. Não faz de novo." } } },
 
         { "Tony Stark", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "calcula", Cara = Fechado, Fundo = Trajeto },
             Chao = new[] {
                 new Passo { Pose = Estado.Caiu, Cara = Tonto, Dura = 0.9 },
                 new Passo { Pose = Estado.Mania, Gesto = "fala", Cara = Sapeca, Dura = 3.2 } },
-            Falas = new[] { "Errei a conta por dois centímetros. O chão é que se mexeu.", "Sem a armadura dói mais. Dado coletado.", "Queda livre, sem orçamento aprovado. Preciso de um café." } } },
+            Falas = new[] { "Errei por dois centímetros. Dois! O chão que se mexeu, eu vi.", "Ai. Tá. Nota mental: ossos. Eu tenho ossos.", "Isso doeu em lugar que eu nem sabia que tinha. Café. Alguém. Café." } } },
 
         { "Ashley", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "assusta", Cara = Susto },
             Chao = new[] {
                 new Passo { Pose = Estado.Caiu, Cara = Tonto, Dura = 0.9 },
                 new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Surpreso, Objeto = Personagem.Lampiao, Dura = 3.2 } },
-            Falas = new[] { "LEOOON! ...Ah. O chão me pegou primeiro.", "O lampião não quebrou! Eu também não!", "Avisa antes de jogar! Eu aviso antes de gritar!" } } },
+            Falas = new[] { "LEEEON! ...Ah. Já parei de cair? Tá. Obrigada, chão.", "O lampião tá inteiro! Eu tô inteira! Ai, meu Deus, tamo inteiros!", "Gente, AVISA antes de jogar! Eu aviso antes de gritar! Às vezes!" } } },
         { "Olivia Rodrigo", new Queda { Quiques = 1,
             NoAr = new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Susto, Objeto = Personagem.Megafone },
             Chao = new[] {
                 new Passo { Pose = Estado.Caiu, Cara = Tonto, Fundo = (t, s) => Buraco(t, s), Dura = 1 },
                 new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Encantado, Objeto = Personagem.Megafone, Palco = Berro, Dura = 3 } },
-            Falas = new[] { "Às vezes tem um buraco no palco. Acontece.", "Caí no meio do refrão. E terminei o refrão.", "Este tombo já virou a faixa dois!" } } },
+            Falas = new[] { "Buraco no palco de novo. A gente já é íntimo.", "Caí, mas foi no tempo da música, tá? Profissional.", "Gente do céu. Tô ótima. Tô ÓTIMA. Ninguém viu, né?" } } },
     };
 
     // O escudo deitado, embaixo dos pés.

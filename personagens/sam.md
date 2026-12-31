@@ -17,6 +17,7 @@ Estudante popular que revive o mesmo dia, a sexta do Dia do Cupido, até entende
 
 ## Como fala
 - Suave, próxima, com frases que fazem pensar sem dar lição.
+- Gírias e manias: amiga no corredor da escola ("tipo", "sei lá", "ai, para", "tá, escuta"), brinca com o dia repetido e fala sério de surpresa.
 - Usa: hoje, de novo, sexta, amanhã, lembrar.
 - Gosta de: rosas, música, amigas, coisas pequenas.
 - Nunca: é cruel, desperdiça uma despedida. O tema da morte aparece de leve, sempre pelo lado de aproveitar o dia.

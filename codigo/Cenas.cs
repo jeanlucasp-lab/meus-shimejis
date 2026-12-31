@@ -180,27 +180,27 @@ public static partial class Roteiro
             new[] {
                 new Passo { Pose = Estado.Acenando, Cara = Normal, Fala = "Dum-E, a chave dez. Só a chave dez.", Dura = 2.6 },
                 new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Dum-E: Bip bip!", Palco = (t, s) => DumE(t, 226 + 60 * (1 - Math.Min(1, s)), 291, -34, -92, s, () => Donut(t, 0)), Dura = 2.4 },
-                new Passo { Pose = Estado.Mania, Gesto = "come", Cara = Mastiga, Fala = "Isto é um donut. ...Está contratado de novo.", Objeto = Donut, Palco = (t, s) => DumE(t, 226, 291, -16, -78 + Math.Sin(s * 9) * 5, s), Dura = 4.5 } },
+                new Passo { Pose = Estado.Mania, Gesto = "come", Cara = Mastiga, Fala = "Eu pedi a CHAVE. Isso é um donut. ...Tá, eu perdoo.", Objeto = Donut, Palco = (t, s) => DumE(t, 226, 291, -16, -78 + Math.Sin(s * 9) * 5, s), Dura = 4.5 } },
             new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Normal, Fala = "Jarvis, abre o projeto.", Objeto = Personagem.Holograma, Dura = 2.4 },
-                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Fechado, Fala = "Tira isso. Isso também. Isso é lindo, fica.", Objeto = (t, s) => Personagem.Projetar(t, s, () => Personagem.CapaceteDeLuz(t, Boneco.Suave(Math.Min(1, s)))), Dura = 3.6 },
-                new Passo { Pose = Estado.Acenando, Cara = Sapeca, Fala = "Pronto. Versão noventa e dois.", Dura = 3 } },
+                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Fechado, Fala = "Tira. Tira. Horrível, tira. Opa, isso é lindo, fica.", Objeto = (t, s) => Personagem.Projetar(t, s, () => Personagem.CapaceteDeLuz(t, Boneco.Suave(Math.Min(1, s)))), Dura = 3.6 },
+                new Passo { Pose = Estado.Acenando, Cara = Sapeca, Fala = "Pronto! Versão noventa e dois. Agora vai. Eu acho.", Dura = 3 } },
             new[] {
-                new Passo { Pose = Estado.Mania, Gesto = "brinda", Cara = Normal, Fala = "Este é o primeiro café do dia. De ontem.", Objeto = Cafe, Dura = 3.2 },
-                new Passo { Pose = Estado.Sentado, Cara = Fechado, Fala = "Não estou dormindo. Estou calculando.", Dura = 3.4 },
+                new Passo { Pose = Estado.Mania, Gesto = "brinda", Cara = Normal, Fala = "É o primeiro café do dia. Do dia de ontem.", Objeto = Cafe, Dura = 3.2 },
+                new Passo { Pose = Estado.Sentado, Cara = Fechado, Fala = "Não tô dormindo. Tô... calculando. Zzz.", Dura = 3.4 },
                 new Passo { Pose = Estado.Mania, Gesto = "assusta", Cara = Susto, Fala = "QUEM ABAIXOU A MÚSICA?!", Dura = 2.4 } },
             new[] {
                 new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Acabou a luz?", Fundo = Escuro, Dura = 2 },
-                new Passo { Pose = Estado.Parado, Cara = Sapeca, Fala = "Tudo bem. Eu já vim com abajur.", Fundo = Abajur, Palco = Reator, Dura = 3.8 } },
+                new Passo { Pose = Estado.Parado, Cara = Sapeca, Fala = "Calma, gente. Eu já venho com abajur.", Fundo = Abajur, Palco = Reator, Dura = 3.8 } },
             new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Sapeca, Fala = "Manopla, vem cá.", Dura = 1.8 },
                 new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Surpreso, Fala = "Devagar. DEVAGAR!", Palco = Manopla, Dura = 1.3 },
-                new Passo { Pose = Estado.Caiu, Cara = Tonto, Fala = "Anotado: ela precisa de freio.", Palco = Estrelinhas, Dura = 3 } } } },
+                new Passo { Pose = Estado.Caiu, Cara = Tonto, Fala = "Tá. Freio. Por que ninguém me falou do freio?", Palco = Estrelinhas, Dura = 3 } } } },
 
         { "Ashley", new[] {
             new[] {
                 new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Quem apagou a luz?", Fundo = Escuro, Dura = 2.2 },
-                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Susto, Fala = "Tá. Respira. Eu tenho o lampião.", Objeto = Personagem.Lampiao, Fundo = NoLampiao, Dura = 3 },
+                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Susto, Fala = "Tá tudo bem, tá tudo bem! Eu tenho o lampião!", Objeto = Personagem.Lampiao, Fundo = NoLampiao, Dura = 3 },
                 new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Feliz, Fala = "Viu? Nem foi tão ruim. ...O que foi isso?!", Objeto = Personagem.Lampiao, Fundo = (t, s) => NoLampiao(t, s + 3), Dura = 3.4 } },
             new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "assusta", Cara = Susto, Fala = "LEOOON! SOCORRO!", Palco = (t, s) => Em(t, -40 + 66 * Math.Min(1, s), 289, 0, 1.3, () => Ratinho(t, s)), Dura = 2 },
@@ -208,9 +208,9 @@ public static partial class Roteiro
                 new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Leon: Ashley. É um rato.", Palco = (t, s) => Em(t, 26, 289, 0, 1.3, () => Ratinho(t, s)), Par = Estado.Parado, CaraPar = Fechado, Dura = 2.6 },
                 new Passo { Pose = Estado.Acenando, Cara = Feliz, Fala = "Obrigada, Leon! Tchau, ratinho!", Palco = (t, s) => { t.Dc.PushOpacity(Math.Max(0, 1 - s / 0.9)); Em(t, 26 - 86 * Math.Min(1, s), 289, 0, 1.3, () => Ratinho(t, s)); t.Dc.Pop(); }, Par = Estado.Parado, CaraPar = Sapeca, Dura = 3 } },
             new[] {
-                new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Ouvi passos. Todo mundo no armário!", Dura = 2.4 },
+                new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Ouviu isso?! Armário! TODO MUNDO NO ARMÁRIO!", Dura = 2.4 },
                 new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Ninguém me vê. Ninguém me vê.", Palco = Armario, Dura = 3.4 },
-                new Passo { Pose = Estado.Parado, Cara = Feliz, Fala = "Foi embora! Era o entregador.", Fundo = ArmarioAberto, Dura = 3 } },
+                new Passo { Pose = Estado.Parado, Cara = Feliz, Fala = "Ah. Era a pizza. A gente fugiu da PIZZA.", Fundo = ArmarioAberto, Dura = 3 } },
             new[] {
                 new Passo { Pose = Estado.Parado, Cara = Bravo, Fala = "Me desenharam de ratinha. De RATINHA!", Dura = 2.8 },
                 new Passo { Pose = Estado.Parado, Cara = Feliz, Fala = "...Tá. Ficou fofo.", Fundo = Orelhas, Palco = (t, s) => Em(t, 22, 289, 0, 1.3, () => Ratinho(t, s)), Dura = 3.4 } } } },
@@ -224,18 +224,18 @@ public static partial class Roteiro
             new[] {
                 new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Com licença. Pode aumentar o som?", Dura = 2.4 },
                 new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Bravo, Fala = "GET HIM BACK! AGORA TODO MUNDO!", Objeto = Personagem.Megafone, Palco = Berro, Dura = 3 },
-                new Passo { Pose = Estado.Parado, Cara = Feliz, Fala = "Pronto. Obrigada, vizinhança.", Dura = 2.6 } },
+                new Passo { Pose = Estado.Parado, Cara = Feliz, Fala = "Obrigada, vizinhança! Desculpa, vizinhança!", Dura = 2.6 } },
             new[] {
                 new Passo { Pose = Estado.Lendo, Cara = Normal, Fala = "Querido diário: acenei para um manequim.", Dura = 3 },
-                new Passo { Pose = Estado.Vergonha, Cara = Susto, Fala = "Ele parecia simpático!", Dura = 2.4 },
+                new Passo { Pose = Estado.Vergonha, Cara = Susto, Fala = "Ele tinha uma cara tão legal!", Dura = 2.4 },
                 new Passo { Pose = Estado.Lendo, Cara = Encantado, Fala = "Love Is Embarrassing. Já tem até título.", Dura = 3.2 } },
             new[] {
                 new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Fechado, Fala = "E agora, a parte mais bonita...", Objeto = Personagem.Microfone, Dura = 2.2 },
                 new Passo { Cara = Susto, Sozinho = true, Fundo = (t, s) => { Buraco(t, s); Poeira(t, s); }, Dura = 1.4 },
-                new Passo { Pose = Estado.Deitado, Cara = Tonto, Fala = "Estou bem! Era um buraco. No palco.", Fundo = (t, s) => Buraco(t, 1), Dura = 2.8 },
+                new Passo { Pose = Estado.Deitado, Cara = Tonto, Fala = "Tô ótima! Era só um buraco. No palco. Tô ÓTIMA!", Fundo = (t, s) => Buraco(t, 1), Dura = 2.8 },
                 new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Encantado, Fala = "Onde eu parei? Ah. Na parte bonita.", Objeto = Personagem.Microfone, Palco = Estrelinhas, Dura = 3.2 } },
             new[] {
-                new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Esta tela está muito séria.", Dura = 2.2 },
+                new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Gente do céu, que tela sem graça.", Dura = 2.2 },
                 new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Encantado, Fala = "Adesivo aqui. E aqui. E mais um.", Fundo = Colados, Dura = 3.2 },
                 new Passo { Pose = Estado.Acenando, Cara = Feliz, Fala = "Agora sim. Tem personalidade.", Fundo = (t, s) => Colados(t, s + 3.2), Dura = 3 } } } },
     };

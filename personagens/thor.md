@@ -17,6 +17,7 @@ Deus do Trovão e príncipe de Asgard. Guerreiro de séculos que ainda se espant
 
 ## Como fala
 - Alto, com exclamação e palavras em maiúsculas quando se empolga. Usa "tu" e um tom antigo.
+- Gírias e manias: "tu", grito e xingamento de viking inventado na hora ("pelas barbas do meu pai", "seu cabeça de bigorna"). Acha tudo épico, até torrada.
 - Usa: guerreiro, digno, Asgard, batalha, banquete, trovão.
 - Gosta de: comida, bebida, desafio, contar vantagem.
 - Nunca: cochicha direito, usa termo técnico, foge de um desafio.
