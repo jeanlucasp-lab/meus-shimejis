@@ -75,6 +75,7 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - Nada de letra de música, romance ou conteúdo sexual. A Billie e a Olivia são pessoas reais: só tom amigável, sem inventar fato da vida delas.
 - Por enquanto, interação nova é só entre os personagens. A única com quem usa o programa é a reação ao ser pego com o mouse, pedida em 31/12/2026. As outras ideias de interação com quem usa o programa ficam em [PENDENCIAS](PENDENCIAS.md), para depois.
 - O programa não guarda o que é digitado. A internet serve só para buscar versão nova no GitHub, pedido de 31/12/2026: nada é enviado.
+- **A comunidade participa pelos formulários em `.github/ISSUE_TEMPLATE` e pela aba Discussions.** Sugestão é ponto de partida: frase e fato são conferidos na fonte antes de virar fala, e o personagem segue a [REGRA](REGRA.md) inteira.
 - **O que entra na `main` e muda o programa chega sozinho a todo mundo que instalou.** Só mescle o que passou em todos os testes, e leia inteiro o código de quem contribui antes de aceitar.
 - Para acompanhar a rolagem, ele compara a imagem da caixa em que o personagem está, só na memória e só nesse momento. Nada é guardado, e nenhum texto é lido.
 

@@ -1,0 +1,63 @@
+name: Sugerir um personagem
+description: Conte quem você quer ver na tela. Não precisa saber programar nem desenhar.
+title: "[personagem]: "
+labels: ["personagem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Que bom ter você aqui! Só o nome, a origem e o jeito dele são obrigatórios. O resto ajuda muito, mas pode ficar em branco.
+        Antes, veja na [lista de sugestões](../issues?q=label%3Apersonagem) se alguém já pediu. Se já pediu, deixe um 👍 lá.
+  - type: input
+    id: nome
+    attributes:
+      label: Quem é o personagem?
+      placeholder: "Ex.: Ashley Graham"
+    validations:
+      required: true
+  - type: input
+    id: origem
+    attributes:
+      label: De onde ele vem?
+      description: O jogo, filme, série, anime ou livro. Se tem várias versões, diga qual.
+      placeholder: "Ex.: Resident Evil 4, a versão nova do jogo"
+    validations:
+      required: true
+  - type: textarea
+    id: jeito
+    attributes:
+      label: Como ele é e como ele fala?
+      description: A personalidade, do seu jeito. O que ele faz sempre? E o que ele nunca faria?
+      placeholder: "Ex.: assustada e corajosa ao mesmo tempo. Começa com medo e termina com uma piada nervosa. Nunca larga um amigo para trás."
+    validations:
+      required: true
+  - type: textarea
+    id: frases
+    attributes:
+      label: Que frases todo fã repete?
+      description: As famosas e as engraçadas. Se souber, diga de que filme, jogo ou episódio é cada uma. Letra de música não pode.
+      placeholder: "Ex.: LEOOON! SOCORRO! (Resident Evil 4)"
+  - type: textarea
+    id: mania
+    attributes:
+      label: O que ele faria sozinho na tela?
+      description: Um objeto, uma mania, um poder. Ele voa?
+      placeholder: "Ex.: anda com um lampião azul e se esconde quando ouve barulho."
+  - type: textarea
+    id: outros
+    attributes:
+      label: Como ele se daria com os outros?
+      description: Escolha alguns dos personagens que já existem e conte o que aconteceria entre eles.
+      placeholder: "Ex.: com o Leon, ela chama e ele protege. Com o Thor, os dois são os que mais gritam."
+  - type: textarea
+    id: visual
+    attributes:
+      label: Qual é a roupa mais marcante dele?
+      description: Descreva a roupa, as cores e o cabelo, ou ponha o link de uma imagem oficial. Ela serve só de referência, porque o desenho é todo feito aqui.
+  - type: checkboxes
+    id: ajuda
+    attributes:
+      label: Quer participar além da ideia?
+      options:
+        - label: Quero escrever falas para ele
+        - label: Quero desenhar ou programar

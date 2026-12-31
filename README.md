@@ -34,6 +34,8 @@ São 13 personagens, até três ao mesmo tempo. Cada um fala, anda e reage como 
 | **Billie Eilish** | cantora | cara de sono e ironia |
 | **Olivia Rodrigo** | cantora | drama completo, e ri de si mesma |
 
+Falta alguém? [Sugira um personagem](../../issues/new?template=personagem.yml), sem precisar programar.
+
 ## O que eles fazem
 
 - **Têm personalidade.** O jeito de andar, de dormir, de cair e até de reclamar quando você pega com o mouse muda de um para outro.
@@ -188,7 +190,13 @@ O programa guarda os seus ajustes ao lado dele, em `preferencias.txt`, `sites.tx
 
 ## Contribuir
 
-Veja o [CONTRIBUTING](CONTRIBUTING.md). Para criar um personagem, siga a [REGRA](REGRA.md) e o [guia](GUIA-DE-PERSONAGENS.md).
+Falta o seu personagem favorito? Dá para ajudar **sem saber programar**:
+
+- [Sugerir um personagem](../../issues/new?template=personagem.yml): quem é, como fala e o que faria com os outros.
+- [Dar uma ideia ou escrever uma fala](../../issues/new?template=ideia.yml).
+- [Conversar com a comunidade](../../discussions): dúvidas, prints e o próximo personagem.
+
+Quer mexer no código ou criar um personagem inteiro? O [CONTRIBUTING](CONTRIBUTING.md) explica o passo a passo.
 
 ## Licença
 
