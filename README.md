@@ -6,6 +6,8 @@
 
 ### [Baixar para Windows](../../releases/latest/download/MeusShimejis.exe)
 
+Quer ver antes de baixar? Brinque com os personagens no [site](https://meus-shimejis.github.io).
+
 Grátis, sem anúncio e sem cadastro. Tem 1 MB, funciona no Windows 10 e 11 e não pede senha de administrador.
 
 1. Abra o arquivo baixado com dois cliques.
