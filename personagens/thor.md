@@ -63,6 +63,7 @@ Elmo prateado com uma asa em cada têmpora, cabelo loiro até o ombro, barba cur
 - **Sam:** acha que ela é mais sábia que o pai dele. Usa a flor que ela põe na trança.
 - **Olivia Rodrigo:** canta junto sem saber a letra. Chora nas tristes e culpa a chuva.
 - **1155 do ET:** deu um raio direto na tomada, de presente. A máquina brilhou uma vez só.
+- **Ana Jords:** monta guarda na entrada da caverna, à espera da fera. Passou noventa dias brigando com o eco.
 - **Em trio.** Com o Homem de Ferro e o Capitão: jura que o martelo não mexeu.
 - **Em trio.** Com o Meliodas e o Gojo: o único que pede mais do ensopado.
 

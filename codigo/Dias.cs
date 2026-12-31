@@ -174,6 +174,12 @@ public static partial class Roteiro
             Festa = new[] { P(Estado.Mania, Encantado, 4.6, "ergue", Personagem.PlacaDeVideo, Confete) },
             Focos = new[] { "{0} focos sem travar! Liso, liso, liso!", "{0} hoje! Isso é overclock de gente!" },
             Pulou = new[] { "Sem pausa o chip derrete. O chip é você.", "De novo sem resfriar? Tô sentindo cheiro de queimado." }, CaraPulou = Surpreso } },
+        { "Ana Jords", new Dia {
+            Noite = new[] { P(Estado.Parado, Boceja, 1.8), P(Estado.Mania, Normal, 1.3, "joga", null, Foge), P(Estado.Acenando, Fechado, 3.2) },
+            Boa = new[] { "Sono é o hábito número um, tá? Vai pra cama.", "Bom, o dia acabou. O que sobrou vai pra lista de amanhã." },
+            Festa = new[] { P(Estado.Mania, Encantado, 4.6, "levanta", null, Juntos(NaLista(3), Confete)) },
+            Focos = new[] { "{0} focos! Você passou 99% das pessoas, tá?", "{0} riscados da lista. Isso é constância, né?" },
+            Pulou = new[] { "A pausa também é item da lista, tá?", "Pular a pausa é força bruta. Não é sobre isso." }, CaraPulou = Fechado } },
     };
 
     static void Cafe(Tela t, double s)

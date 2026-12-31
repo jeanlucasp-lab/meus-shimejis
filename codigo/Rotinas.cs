@@ -58,5 +58,7 @@ public static partial class Roteiro
             Sono = new[] { "Dormir agora? Bad idea, right? ...Tá, boa noite.", "Se eu falar dormindo, anota! Pode ser música!" } } },
         { "1155 do ET", new Rotina { Anda = 18, Corre = 7, Engatinha = 6, Persegue = 4, Mania = 22, Cena = 20, Senta = 9, Le = 3, Deita = 3, Dorme = 2, Pula = 4, Escala = 2, // mostra a placa, testa sucata e procura parafuso de quatro
             Sono = new[] { "Modo de suspensão. Não puxa da tomada, hein?", "Vou hibernar. Deixa a ventoinha ligada, me acalma." } } },
+        { "Ana Jords", new Rotina { Anda = 26, Corre = 1, Engatinha = 1, Persegue = 1, Mania = 20, Cena = 20, Senta = 12, Le = 12, Deita = 1, Dorme = 2, Pula = 1, Escala = 3, // anda reto, lê, mostra o planner e risca a lista
+            Sono = new[] { "Dormir é o hábito número um, tá? Boa noite.", "Dez e meia. Tá no planner, eu só obedeço." } } },
     };
 }

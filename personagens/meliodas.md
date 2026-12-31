@@ -72,6 +72,7 @@ Cabelo loiro bagunçado com duas antenas no alto, colete escuro, gravata vermelh
 - **Sam:** é a única que não pergunta por que ele sorri. Só entrega uma flor.
 - **Olivia Rodrigo:** reserva a sexta-feira da taverna para ela. Ela escreveu sobre o ensopado, e não foi elogio.
 - **1155 do ET:** primeiro a elogiar o ensopado, como pasta térmica. Para ele, elogio é elogio.
+- **Ana Jords:** ela perguntou a meta dele, e era ver a Elizabeth sorrir. Ela não mudou nada.
 - **Em trio.** Com o Thor e o Gojo: serve o ensopado, prova e se arrepende.
 
 ## Como reage

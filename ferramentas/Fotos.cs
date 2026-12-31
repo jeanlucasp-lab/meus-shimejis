@@ -448,17 +448,18 @@ public static class Fotos
     [STAThread]
     static void Main(string[] a)
     {
+        if (Escondido.Precisa(a[0])) { Environment.ExitCode = Escondido.Rodar(); return; }
         if (a[0] == "conferir") { var e = Roteiro.Conferir().Concat(Cortados()).Concat(Seguindo()).ToArray(); foreach (string x in e) Console.WriteLine(x); Console.WriteLine(e.Length + " erros"); Environment.ExitCode = Math.Min(1, e.Length); return; }
         if (a[0] == "encontro") { Encontrar(a); return; }
         if (a[0] == "filme") { Vivo.Filme(a); return; }
-        if (a[0] == "rolar") { Vivo.Rolar(a); return; }
+        if (a[0] == "rolar") { if (!a.Contains("visivel")) { Console.WriteLine("Este teste lê a imagem da tela e aparece na frente de tudo por até 48 segundos. Combine com quem usa o computador e acrescente: visivel"); Environment.ExitCode = 1; return; } Vivo.Rolar(a); return; }
         if (a[0] == "baguncar") { Vivo.Baguncar(int.Parse(a[1]), double.Parse(a[2])); return; }
         if (a[0] == "dia") { Vivo.Dia(); return; }
         if (a[0] == "atualizar") { Vivo.Atualizar(); return; }
         if (a[0] == "balao") { Vivo.Balao(a[1]); return; }
         if (a[0] == "puxar") { Vivo.Puxar(); return; }
-        if (a[0] == "bater") { Vivo.Bater(a.Length > 1 ? int.Parse(a[1]) : -1); return; }
-        if (a[0] == "jogar") { Vivo.Jogar(); return; }
+        if (a[0] == "bater") { Vivo.Bater(a.Length > 1 ? int.Parse(a[1]) : 0, a.Length > 2 ? int.Parse(a[2]) : a.Length > 1 ? 4 : 1); return; }
+        if (a[0] == "jogar") { Vivo.Jogar(a.Length > 1 ? int.Parse(a[1]) : 0, a.Length > 2 ? int.Parse(a[2]) : a.Length > 1 ? 4 : 1); return; }
         if (a[0] == "vivo") { Vivo.Rodar(a); return; }
         if (a[0] == "marcha") { Marcha(a); return; }
         if (a[0] == "cabelo") { Cabelo(a); return; }
@@ -589,12 +590,12 @@ static class Vivo
         var enc = new PngBitmapEncoder(); enc.Frames.Add(BitmapFrame.Create(b)); using (var f = File.Create(a[2])) enc.Save(f);
     }
 
-    public static void Jogar()
+    public static void Jogar(int parte, int partes)
     {
         File.WriteAllText(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferencias.txt"), "700|500|50|Thor|Pequeno|passeia|5|15|4|emenda|", System.Text.Encoding.UTF8);
         var m = new MeusShimejis(); m.Show(); ((System.Windows.Threading.DispatcherTimer)Le(m, "quadros")).Stop(); Poe(m, "olharJanelas", DateTime.MaxValue);
         var lista = (System.Collections.IList)Le(m, "janelas"); var tj = typeof(MeusShimejis).GetNestedType("Janela", Tudo); if (lista == null || lista.IsFixedSize) { lista = (System.Collections.IList)Activator.CreateInstance(typeof(List<>).MakeGenericType(tj)); Poe(m, "janelas", lista); } var area = (Rect)Faz(m, "AreaDeTrabalho", new Point(700, 300)); double e = (double)Le(m, "Escala");
-        foreach (Personagem p in Personagem.Todos)
+        foreach (Personagem p in Personagem.Todos.Where((x, i) => i % partes == parte))
         foreach (bool passeia in new[] { true, false }) foreach (bool janela in new[] { false, true }) foreach (double dt in new[] { 0.033, 0.1 })
         foreach (var v in new[] { new Vector(0, 0), new Vector(900, -1200), new Vector(-1200, 1200) }) foreach (double alto in new[] { 20.0, 60, 300, area.Height - 50 })
         {
@@ -1065,7 +1066,7 @@ static class Vivo
     }
 
     // Joga cada um em cima de cada outro, de vários jeitos, e confere se a cena começa, acaba e deixa os dois no chão.
-    public static void Bater(int parte)
+    public static void Bater(int parte, int partes)
     {
         File.WriteAllText(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferencias.txt"), "700|500|50|Thor|Pequeno|passeia|5|15|4|emenda|Leon", System.Text.Encoding.UTF8);
         var m = new MeusShimejis(); m.Show(); m.Dispatcher.Invoke(System.Windows.Threading.DispatcherPriority.Background, new Action(() => { }));
@@ -1073,7 +1074,7 @@ static class Vivo
         foreach (var x in turma) { ((System.Windows.Threading.DispatcherTimer)Le(x, "quadros")).Stop(); Poe(x, "olharJanelas", DateTime.MaxValue); Poe(x, "janelas", Activator.CreateInstance(typeof(List<>).MakeGenericType(typeof(MeusShimejis).GetNestedType("Janela", Tudo)))); Poe(x, "telaCheia", false); }
         foreach (var x in turma) x.IsHitTestVisible = false; // o mouse de verdade não pode segurar ninguém durante o teste
         var area = (Rect)Faz(m, "AreaDeTrabalho", new Point(700, 500)); int certos = 0;
-        foreach (Personagem a in Personagem.Todos) foreach (Personagem b in Personagem.Todos) if (parte < 0 || Array.IndexOf(Personagem.Todos, a) % 4 == parte) // cada um também com o igual
+        foreach (Personagem a in Personagem.Todos) foreach (Personagem b in Personagem.Todos) if (Array.IndexOf(Personagem.Todos, a) % partes == parte) // cada um também com o igual
         foreach (double onde in new[] { area.Left + 40, area.Left + 600, area.Right - 40 }) foreach (var v in new[] { new Vector(0, 0), new Vector(0, 1200), new Vector(400, -300), new Vector(0, -99) })
         {
             bool longe = v.Y == -99; // cai ao lado: não pode acertar
@@ -1249,4 +1250,43 @@ static class Vivo
         };
         rel.Start(); app.Run(m);
     }
+}
+
+// Os testes que abrem personagens de verdade rodam em outra área de trabalho do Windows: nada aparece na tela, e o mouse de quem usa o computador fica livre.
+static class Escondido
+{
+    static readonly string[] Abrem = { "filme", "baguncar", "dia", "atualizar", "balao", "puxar", "bater", "jogar", "vivo", "trios", "cruzar" };
+    const string Marca = "FOTOS_ESCONDIDO"; // no teste escondido, traz o número do processo que o abriu
+
+    public static bool Precisa(string teste)
+    {
+        string pai = Environment.GetEnvironmentVariable(Marca);
+        if (string.IsNullOrEmpty(pai)) return Abrem.Contains(teste) && Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == null; // no GitHub não há tela para proteger
+        var espera = new System.Threading.Thread(() => { try { System.Diagnostics.Process.GetProcessById(int.Parse(pai)).WaitForExit(); } catch (ArgumentException) { } Environment.Exit(1); }); // se quem abriu for encerrado, o teste não fica rodando sem ninguém ver
+        espera.IsBackground = true; espera.Start();
+        return false;
+    }
+
+    public static int Rodar()
+    {
+        IntPtr mesa = CreateDesktop("MeusShimejisTestes", IntPtr.Zero, IntPtr.Zero, 0, 0x10000000, IntPtr.Zero);
+        if (mesa == IntPtr.Zero) throw new System.ComponentModel.Win32Exception();
+        Environment.SetEnvironmentVariable(Marca, System.Diagnostics.Process.GetCurrentProcess().Id.ToString());
+        var i = new Inicio { Mesa = "MeusShimejisTestes", Opcoes = 0x100, Entrada = GetStdHandle(-10), Saida = GetStdHandle(-11), Erro = GetStdHandle(-12) }; i.Tamanho = System.Runtime.InteropServices.Marshal.SizeOf(i);
+        Processo p;
+        if (!CreateProcess(null, new System.Text.StringBuilder(Environment.CommandLine), IntPtr.Zero, IntPtr.Zero, true, 0x4000, IntPtr.Zero, null, ref i, out p)) throw new System.ComponentModel.Win32Exception(); // 0x4000: prioridade baixa, para não deixar o computador lento
+        WaitForSingleObject(p.Alca, 0xFFFFFFFF);
+        int codigo; GetExitCodeProcess(p.Alca, out codigo);
+        return codigo;
+    }
+
+    [System.Runtime.InteropServices.StructLayout(System.Runtime.InteropServices.LayoutKind.Sequential, CharSet = System.Runtime.InteropServices.CharSet.Unicode)]
+    struct Inicio { public int Tamanho; public string Reservado, Mesa, Titulo; public int X, Y, L, A, ColunasX, LinhasY, Cor, Opcoes; public short Mostra, Sobra; public IntPtr Resto, Entrada, Saida, Erro; }
+    [System.Runtime.InteropServices.StructLayout(System.Runtime.InteropServices.LayoutKind.Sequential)]
+    struct Processo { public IntPtr Alca, Linha; public int Id, IdLinha; }
+    [System.Runtime.InteropServices.DllImport("user32.dll", EntryPoint = "CreateDesktopW", CharSet = System.Runtime.InteropServices.CharSet.Unicode, SetLastError = true)] static extern IntPtr CreateDesktop(string nome, IntPtr aparelho, IntPtr modo, int opcoes, uint acesso, IntPtr seguranca);
+    [System.Runtime.InteropServices.DllImport("kernel32.dll", EntryPoint = "CreateProcessW", CharSet = System.Runtime.InteropServices.CharSet.Unicode, SetLastError = true)] static extern bool CreateProcess(string programa, System.Text.StringBuilder linha, IntPtr a, IntPtr b, bool herda, uint opcoes, IntPtr ambiente, string pasta, ref Inicio inicio, out Processo processo);
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")] static extern uint WaitForSingleObject(IntPtr alca, uint ms);
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")] static extern bool GetExitCodeProcess(IntPtr alca, out int codigo);
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")] static extern IntPtr GetStdHandle(int qual);
 }

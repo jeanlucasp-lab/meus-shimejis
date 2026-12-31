@@ -62,6 +62,7 @@ Raiz verde com mechas pretas, dois coques bagunçados, camiseta preta enorme com
 - **Mahito:** não tem medo dele. Dedicou uma música ao monstro debaixo da cama.
 - **Olivia Rodrigo:** canta gritando o que ela sussurra. Dividem o camarim e o silêncio depois do show.
 - **1155 do ET:** pede para desligar a ventoinha. Depois grava o barulho dela para uma música.
+- **Ana Jords:** dorme onze horas e recebeu nota dez por isso. Chama o modo caverna de quarto e pediu para renovar o prazo.
 - **Em trio.** Com o Johnny e a Sam: comanda um show bem pequeno.
 
 ## Como reage

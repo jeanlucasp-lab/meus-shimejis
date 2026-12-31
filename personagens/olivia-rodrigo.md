@@ -65,6 +65,7 @@ Cabelo castanho bem escuro, comprido e ondulado, repartido no meio, com uma mech
 - **Sam:** ela tem uma música chamada Deja Vu. A Sam tem um.
 - **Ashley:** uma grita de medo, a outra grita de raiva. Juntas, estão afinadas.
 - **1155 do ET:** pediu o PC roxo e ganhou fita isolante roxa. Grita até a máquina explodir no agudo e chama de efeito de palco.
+- **Ana Jords:** diário de um lado, planner do outro. Chora com hora marcada desde que ela achou uma vaga às cinco.
 
 ## Como reage
 - **Ao ser jogada:** grita no megafone a queda inteira, abre um buraco no palco e termina o refrão.

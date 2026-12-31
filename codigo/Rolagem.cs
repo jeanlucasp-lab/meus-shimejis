@@ -254,5 +254,7 @@ public static partial class Roteiro
             Falas = new[] { "Ninguém me falou que o palco ANDAVA!", "Tô ótima! Faz parte do show! NÃO FAZ!" } } },
         { "1155 do ET", new Rolagem { Abala = Bal(Personagem.Susto), Segue = Bal(Personagem.Surpreso, "bone"),
             Falas = new[] { "Deu gap no chão! DEU GAP NO CHÃO!", "Rolagem a quinze FPS. Eu senti cada um deles." } } },
+        { "Ana Jords", new Rolagem { Abala = Bal(Personagem.Surpreso), Segue = Bal(Personagem.Normal, "firma"),
+            Falas = new[] { "Rolando a tela sem parar? Dopamina barata, né?", "Já passaram quarenta posts, tá? Eu contei daqui." } } },
     };
 }

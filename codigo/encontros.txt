@@ -1268,6 +1268,186 @@
 @show microfone | 1f Luz! Som! FUMAÇA! | 2s Essa fumaça não é do show! É MINHA! | 1e MELHOR EFEITO DA TURNÊ!
 @ventoinha 2 | 2f Vento de clipe! De graça! | 1e MEU CABELO! MEU MOMENTO! | 2t Foi o refrão e a cantora junto.
 
+= Homem de Ferro + Ana Jords
+2n Você fez a primeira armadura numa caverna. Quanto tempo? | 1n Três meses. Não foi bem escolha. | 2e Três meses sem celular! Eu levo seis!
+1p Planner? Escuta, o Jarvis faz isso sozinho. | 2n E quem manda você fazer? | 1r O Jarvis. | 2p Então o seu planner fala.
+2n Quantas armaduras você começou esse ano? | 1f Onze. | 2n E terminou? | 1z Eu não gostei do rumo dessa conversa.
+1f Montei um reator novo! Num fim de semana! | 2n Tava na lista? | 1t Não tinha lista. | 2n Por isso a parede tá quebrada, né?
+2n Bom, o que mais te distrai? | 1p Eu. | 2r Você? | 1f Já tentou se concentrar sendo EU?
+@caverna 2 | 2n Modo caverna. Seis meses, tá? Você já conhece. | 1z Se a barba voltar, eu mando a conta. | 2e Ele saiu com OUTRA armadura.
+@castigo 2 | 2n Celular na caixa, tá? | 1p Campeã, eu SOU o celular. | 2t Enfim. Ele atendeu uma ligação pelo capacete.
+@voo | 1p Sobe, chefia. Pode cronometrar. | 2s ISSO NÃO TÁ NO PLANNER! NÃO TÁ NO PLANNER! | 1f Quarenta segundos. De nada, aliás.
+@manopla | 1f Cada tarefa feita, um raio. Motiva, né? | 2n Falta só uma: a louça. | 1t Tá. Não tem mais louça.
+@selfie | 1f Foto! Ângulo de herói! | 2n Uma só, tá? Quarenta é dopamina barata. | 1p Tirei quarenta e uma.
+
+= Capitão América + Ana Jords
+2n Que horas você acordou? | 1n Quatro e meia. E a senhorita? | 2n Cinco. | 1f Ora, dormiu até tarde!
+2e Cama arrumada, treino feito, jornal lido. Qual é o método? | 1n Um sargento gritando. | 2n Eu uso alarme.
+1n Modo caverna? No meu tempo era trincheira. | 2r E pegava sinal? | 1n Nem de fumaça. | 2e Que sonho.
+2n Setenta anos sem rede social. Como você conseguiu? | 1z Gelo. | 2n Bom... eu vou continuar com a caixa.
+1r O que é essa tal de dopamina barata? | 2n É o que te segura na tela às três da manhã. | 1b No meu tempo isso era pernilongo.
+@treino escudo | 1bE Vinte flexões! E sem olhar o relógio! | 2n Pronto, anotei as vinte. | 1n Anotar não é fazer, soldado.
+@caverna 2 | 2n Seis meses em silêncio, tá? | 1f Eu posso fazer isso o dia todo! | 2r Cento e oitenta dias, e a farda ainda tá passada.
+@castigo 2 | 2n O celular vai pra caixa. | 1f Leve! Esse treco apita e eu não sei por quê. | 2r Ele agradeceu. Ninguém nunca agradeceu.
+@brinde caneca | 1f Um brinde à disciplina! | 2n Com água, tá? São dois litros por dia. | 1f Supimpa! Essa mocidade tem jeito!
+@contra escudo | 2n Bom, uma batida só. Pra riscar da lista. | 2s ELE RISCOU A MIM DA LISTA! | 1n Planejou o soco. Faltou planejar a volta.
+
+= Thor + Ana Jords
+1e QUE FERA HABITA A TUA CAVERNA? | 2n Nenhuma. Só silêncio. | 1b UMA FERA SILENCIOSA! A PIOR DE TODAS!
+2n Qual é a sua meta pra esse ano? | 1f VENCER! | 2n Vencer o quê? | 1r ...É PRECISO ESCOLHER?
+1f Treino há mil e quinhentos anos! | 2n E faltou algum dia? | 1t Houve um banquete. | 2r De quantas horas? | 1z Horas?
+2n Fala baixo, tá? Eu tô concentrada. | 1n EU ESTOU COCHICHANDO! | 2z Enfim. Ele estava mesmo.
+1r Por que escreves antes da batalha? | 2n Pra saber quando eu ganhei. | 1e EU SEI PORQUE O OUTRO ESTÁ NO CHÃO!
+@caverna 2 | 2n Lá dentro ninguém fala, tá? | 1b QUEM ME RESPONDE DO ESCURO?! SAI DAÍ! | 2n Era o eco. Ele brigou com o eco até o dia noventa.
+@castigo 2 | 2n Celular na caixa, tá? | 1b DEVOLVE O MEU ESPELHO FALANTE! | 2r Ele puxou com as duas mãos. A caixa ganhou.
+@brinde caneca | 1eE À GUERREIRA DAS LISTAS! | 2n Um gole. Um só. | 1f ELA ANOTOU O GOLE!
+@arremesso | 1e VOA, MULHER DISCIPLINADA! | 2s EU SÓ PEDI TRÊS PASSOS! TRÊS! | 1f Atingiste a meta! E a parede!
+@explosao martelo | 1b DESPERTA, SEGUNDO CÉREBRO! | 2s ISSO É PAPEL! É PAPEL! | 1t Era de papel. Mas queimou com honra.
+
+= Leon + Ana Jords
+2n Posso ver a maleta de novo? | 1n É a terceira vez. | 2e As ervas tão em ORDEM DE COR! | 1p E de tamanho.
+1n Ronda às dez, às duas e às seis. | 2n E você dorme que horas? | 1n Boa pergunta.
+2n Qual é o plano quando dá tudo errado? | 1n Esse já é o plano. | 2r E o plano A? | 1p Nunca vi.
+1n Esse fone tá ligado? | 2n Não. É só pra ninguém falar comigo. | 1p Eu uso a cara.
+2n Uma noite inteira sem sinal. O que você fez? | 1n Corri. | 2n Cardio. Muito bom, tá?
+@caverna 2 | 2n Pode entrar. Tá vazia, tá? | 1n Agora tá. Tinha dois. | 2r Dois O QUÊ?
+@castigo 2 | 2n Celular, tá? | 1n O meu é rádio. E só dá notícia ruim. | 2n Ele leu o livro todo de frente pra porta.
+@esconde | 1n Abaixa. Não respira. | 2n Eu faço isso quando toca a campainha. | 1p Profissional.
+@monstro zumbi | 1b Atrás de mim. Zumbi. | 2n Olha esse olho fundo. Faltou sono, né? | 1p Faltou pulso.
+@toque | 1n Rápido. Tenho ronda. | 2n Quatro segundos. Tá na agenda. | 1p Sobrou um.
+
+= Johnny Silverhand + Ana Jords
+1b Rotina é coleira, mané. | 2n E quantas horas você ensaiava? | 1r ...Umas oito. Por dia. | 2p Coleira boa, né?
+1p E o teu patrão deixa tu sumir seis meses? | 2n Eu não tenho patrão. | 1e Opa. Agora tu tem a minha atenção.
+2n Qual é a sua meta? | 1b Derrubar uma torre. | 2n E o passo um? | 1z Que saco. Tô começando a gostar disso.
+2n Você sumiu no meio da conversa. | 1p Eu sou um fantasma num chip. | 2n Custava avisar antes, tá?
+1p Disciplina é pra quem tem medo de viver. | 2n Medo eu tenho é de passar a vida rolando tela. | 1n ...Tá. Essa foi punk.
+@caverna 2 | 2n Seis meses sem barulho, tá? | 1b NEM MORTO! E olha que eu tô! | 2r Dia cento e oitenta. Ele saiu com um disco pronto.
+@castigo 2 | 2n Larga o celular. | 1b ISSO É CENSURA, PÔ! | 2n Ele leu o manual da caixa e chamou de propaganda.
+@show guitarra | 1b Quero ver esse fone aguentar ISTO! | 2z Ele corta noventa e nove por cento do barulho. | 1e E o um por cento te fez bater o pé!
+@braco | 1p Metal contra planner. Vai chorar? | 2n Um milímetro por minuto, tá? | 1t Ela não ganhou. Eu é que cansei de esperar.
+@susto | 1p Vou piscar bem na cara dela. | 2n Nove e dez, igual a ontem. | 1b Ela ANOTOU o meu susto!
+
+= Harry Potter + Ana Jords
+2n Cadê o plano de estudo? | 1t Guardei num lugar seguro. | 2n Onde? | 1s Se eu soubesse, não era seguro!
+1n A minha amiga fez um igual. Colorido. | 2e Três cores? | 1t Sete. E ele briga comigo. | 2e Eu preciso conhecer essa amiga.
+2n A prova é quando? | 1r Que dia é hoje? | 2n Quinta. | 1t Putz. Então foi ontem.
+1n Eu já tive um diário que respondia. | 2r E ajudava? | 1n Tentou me matar. | 2n Bom. O meu só cobra.
+2n Todo fim de ano você corre perigo. Já virou rotina, né? | 1t Caramba. Dito assim, é bem triste.
+@caverna 2 | 2n Luz apagada, seis meses, tá? | 1f Lumos! ...Foi mal, foi costume. | 2n Ele pôs o dever em dia. O de TRÊS anos.
+@castigo 2 | 2n Celular na caixa. | 1p Alohomora! | 2p Cadeado de camelô. Não entende latim, tá?
+@levita varinha | 1f Wingardium Leviosa! | 2n Olha, daqui eu vejo a semana toda. | 1t Ela marcou a descida pras quatro. São duas.
+@voo | 1f Segura! Eu sou bem rápido nisso! | 2s E PRA FAZER O DEVER, NADA! | 1p Se o dever voasse, eu pegava.
+@duelo | 1b Expelliarmus! | 2b O PLANNER NÃO! | 1r Ele voltou sozinho pra mão dela! Que magia é essa?!
+
+= Meliodas + Ana Jords
+2n Três mil anos e nenhuma meta? | 1f Tenho uma! Ver a Elizabeth sorrir. | 2r ...Bom. Essa eu não mudo em nada.
+1f Eu abro a taverna quando acordo! | 2n E acorda que horas? | 1f Quando chega freguês! Hehe.
+2n Um cardápio bom tem só três itens, tá? | 1f O meu tem! Bebida, bebida e coragem!
+1n Ô, freguesa, pra que tanta pressa? | 2n Não é pressa, é prazo. | 1f Então senta. Prazo em pé cansa mais.
+2n Quantas canecas você quebrou hoje? | 1f Duas! | 2n Ontem foram nove. Isso é evolução. | 1e Rodada por conta da casa!
+@caverna 2 | 2n Seis meses no escuro. Aguenta? | 1z Três mil anos, freguesa. Isso é um intervalo. | 2t Acabou. Ele perguntou se já ia começar.
+@castigo 2 | 2n Celular na caixa, tá? | 1f Ah, isso liga? Eu usava de bandeja! | 2t Tinha marca de caneca na tela. Enfim.
+@contra espada | 1p Bate com essa agenda! Com vontade! | 2s AS TAREFAS VOLTARAM EM DOBRO! | 1f Full Counter! Boa sorte na segunda-feira! Hehe.
+@brinde caneca | 1eE A quem terminou a lista! | 2n Ainda falta um item. | 1f É "brindar"! Pronto, terminou!
+@braco | 1p Eu uso só o mindinho. | 2n Eu começo leve e aumento toda semana. | 1f Então volta daqui a três mil anos! Hehe.
+
+= Satoru Gojo + Ana Jords
+1p Na frente de 99%? Que fofo~ | 2n E você? | 1f Na frente do outro 1% também.
+2n Qual é o seu hábito da manhã? | 1p Acordar lindo. | 2n E depois? | 1r Tem depois?
+2n A aula não era às oito? | 1f Era! | 2n São dez. | 1p Eu não atraso. O horário é que é apressadinho~
+1e Peguei três trens por um doce! | 2n Isso é dopamina cara, né? | 1p Viu? Até a minha distração é de primeira.
+2n E no dia em que você não quer treinar? | 1r Treinar? | 2n Pra ser o mais forte. | 1p Ai, ai. Tadinha. Eu nasci assim~
+@infinito | 1p Encosta em mim. Tenta~ | 2n Metade da distância por dia. Eu tenho constância. | 1r Pera. Ela vai tentar MESMO?
+@caverna 2 | 2n Escuro e silêncio, tá? | 1f Eu já vim de venda~ | 2t Cento e oitenta dias. Ele falou em cento e setenta e nove.
+@castigo 2 | 2n Celular. Caixa. | 1s TEM SEIS MIL FOTOS MINHAS AÍ! | 2p O mais forte, gente. Perdeu pra um cadeado.
+@brinde mochi | 1e Pausa pro mochi! | 2n Um. É recompensa, não é rotina, tá? | 1p O meu é rotina, almoço e janta~
+@selfie | 1f Foto! Faz careta! | 2n Essa é a minha careta. | 1t Nove fotos. A mesma cara nas nove.
+
+= Mahito + Ana Jords
+1e Segundo cérebro? Eu te dou um de verdade! | 2n O meu é de papel, tá? | 1r Papel? Mas ele nem pisca!
+1r O que é hábito? | 2n É fazer a mesma coisa todo dia. | 1s Com a MESMA CARA?!
+2n Você começa tudo e não termina nada. | 1f Terminar é chato! Quer ver eu começar uma orelha?
+1p Por que você esconde o caderninho? | 2n Da última vez ele voltou com dente. | 1e Ele gostou de você!
+1r Distração? Onde ela mora? | 2n No bolso de todo mundo. | 1e Que maldição LINDA! Quem fez?
+@gelatina | 1e Vou te deixar molinha! | 2n Alongamento. Tava mesmo na lista. | 1b Ela RISCOU! Era pra assustar!
+@caverna 2 | 2n Quietinho por seis meses, tá? | 1e Escuro e molhado! Igual à minha casa! | 2r Ele saiu com seis braços. Um por mês, né?
+@castigo 2 | 2n Celular na caixa. | 1p Eu afino o dedo e entro na fechadura~ | 2n O dedo ficou preso. Bom, já é um limite.
+@espelho | 1f Vou copiar tudo que você faz! | 2n Ótimo. Primeiro: beber água. | 1t É golpe! Eu tô ficando SAUDÁVEL!
+@susto | 1p Adivinha! Virei notificação! | 2s TIRA! TIRA DA MINHA FRENTE! | 1e Monstro ela nem olha! Mas o "plim"...
+
+= Sam + Ana Jords
+2n Quando o dia repetia, o que você fazia primeiro? | 1n No começo? Tipo, nada. | 2n E no fim? | 1f Café com a minha irmã.
+2n Seis meses mudam muita coisa, tá? | 1n Um dia também muda. | 2r ...Posso anotar essa?
+1p Você vai derrubar café na agenda. | 2n Não vou. | 1n Três, dois... | 2t Enfim. Quarta-feira agora é marrom.
+1n Tipo, o que tem na sua lista de hoje? | 2n Três coisas. | 1f E tem alguém? | 2r ...Vou pôr.
+2n Que hábito ficou, de tanto repetir o dia? | 1f Dizer tchau direito. | 2z Esse não cabe em planilha, né?
+@caverna 2 | 2n Seis meses, tá? Todo dia igual. | 1z Ai, para. Eu inventei isso. | 2n Eu ia dar uma aula. Saí com uma.
+@castigo 2 | 2n Celular na... | 1f Na caixa. Eu sabia que você ia pedir. | 2r Ela trouxe até o livro.
+@abraco | 1f Cabe um abraço na agenda? | 2n Às três e quinze. | 1e São três e quinze. Eu conferi antes.
+@espelho calma | 1z Respira comigo. | 2n Quatro segundos entrando, seis saindo. | 1p Tá, escuta: para de contar.
+@danca | 1f Dança sem planejar. | 2t Tá, mas qual é o primeiro passo? | 1e Esse. Você acabou de dar.
+
+= Billie Eilish + Ana Jords
+1z Dormi onze horas. | 2e Hábito número um! Nota dez! | 1n Eu ia pedir desculpa. Que alívio.
+1n O que tá tocando nesse fone? | 2n Nada. É só silêncio. | 1f Amo essa.
+2n Você fez um disco inteiro no quarto? | 1n Aham. | 2n Porta fechada, sem distração? | 1p Modo caverna. Duh.
+2n Conta o seu dia em três itens. | 1n Cama. Aranha. Cama. | 2r Você voltou pra cama? | 1p Constância.
+1n Cinco da manhã é tipo que horas? | 2n É quando eu levanto. | 1p Que bizarro. É quando eu deito.
+@caverna 2 | 2n É escuro, é frio e não vem ninguém. | 1e Tá. Quando eu me mudo? | 2n Acabou o prazo. Ela pediu pra renovar.
+@castigo 2 | 2n Celular na caixa, tá? | 1n Tá. Mas a aranha fica comigo. | 2s QUE aranha?
+@show microfone | 1n Shhh. Fecha o olho. | 2z Essa serve pra estudar. | 1p E pra dormir. Escolhe.
+@danca | 1p Dança estranha. Valendo. | 2n Eu ensaiei três passos. | 1n Ensaiar é a coisa mais estranha que eu já vi. Dez.
+@guerra almofada | 1n Guerra. Sem barulho. | 2n Das nove às nove e cinco, tá? | 1p São nove e seis. Você perdeu.
+
+= Tony Stark + Ana Jords
+2n Há quanto tempo você tá acordado? | 1n Que dia é hoje? | 2n Sexta. | 1t Pera. Qual sexta?
+1n Tá, ideia: um planner que briga comigo. | 2n O meu já briga. | 1r Que bateria ele usa? | 2p Culpa.
+2n Isso aqui tem alguma organização? | 1p Eu sei onde tá tudo. | 2n Cadê o alicate? | 1n Geladeira. Atrás do leite. Viu?
+1n Na caverna eu tinha sucata, uma bateria e um prazo. | 2n E distração? | 1p Uns homens armados. Conta?
+2n Você entrega tudo. Só não dorme. | 1f Isso foi um elogio? | 2n A primeira metade, tá?
+@oficina fone | 1n Me dá esse fone. Um minuto. | 2n Já foram quarenta. | 1f Agora ele corta barulho, choro e reunião.
+@holograma | 1p Projetei a sua semana em três dimensões. | 2e O DOMINGO TÁ VAZIO! | 1z Ela se emocionou. Com um domingo.
+@caverna 2 | 2n Caverna. Seis meses. Pra descansar, tá? | 1z De novo? Tá. Cadê a sucata? | 2r Eu falei DESCANSAR. Ele fez um reator.
+@castigo 2 | 2n Celular na caixa, tá? | 1p Quem foi o gênio que fez esse cadeado? Ah, fui eu. | 2p E esqueceu a senha, né?
+@brinde caneca | 1z Café. O décimo. | 2n O meu é o segundo e último. | 1t "Último"? Que palavra horrível.
+
+= Ashley + Ana Jords
+1s Tem um BICHO na sua caverna! | 2n É o meu travesseiro. | 1s E ele tem PELO?!
+2n Respira. Fala três coisas boas. | 1t O Leon, a luz e... a porta! A porta ABERTA!
+1t Quantas vezes eu gritei hoje? | 2n Onze. Ontem foram trinta. | 1e EU TÔ MELHORANDO! | 2n Doze.
+1r Por que você fica no escuro DE PROPÓSITO? | 2n Pra não ter distração. | 1t Mas o escuro É a distração!
+2n Qual é o plano se der medo? | 1f Gritar, correr e pedir desculpa! | 2e Três passos. Perfeito.
+@caverna 2 | 2n Só entra, tá? Aqui não tem nada. | 1s TEM OLHO AQUI DENTRO! TEM OLHO! | 2n Eram os meus. Por seis meses.
+@lampiao | 1b Deixa que eu limpo a sua caverna! | 2r Eu morei aí. Isso ficava ONDE? | 1f Viu? Eu falei! Gente, eu FALEI!
+@castigo 2 | 2n Celular na caixa, tá? | 1s E SE O LEON LIGAR?! | 2n Ele tem o endereço. Respira, vira a página.
+@socorro | 1s UM BICHO! COMENDO O SEU PLANNER! | 2b Na página de HOJE?! | 1fV É um ratinho. Comeu só a segunda-feira.
+@esconde | 1p Aqui ninguém me acha! | 2n O lampião tá aceso. | 1t Eu me escondo, mas no CLARO, tá?
+
+= Olivia Rodrigo + Ana Jords
+1e Querido diário... | 2n Querido planner... | 1r O seu também te entende? | 2n Não. O meu me cobra.
+1t Eu chorei das duas às quatro. | 2n Então cabe uma música às cinco. | 1s Gente do céu. CABE!
+2n O que você faz quando tá procrastinando? | 1f Um refrão! | 2r E quando tá trabalhando? | 1t ...O mesmo refrão.
+1b Eu tô com raiva, com fome e com sono! | 2n Qual primeiro? | 1r Pera. Dá pra ESCOLHER?
+1n Tem planner roxo? | 2n Tem preto. | 1t Preto é a minha fase triste. | 2n É a minha fase produtiva.
+@caverna 2 | 2n Silêncio por seis meses, tá? | 1s Tipo assim, MESES?! | 2r Saíram onze músicas. Todas sobre a caverna.
+@castigo 2 | 2n Celular na caixa. | 1s EU TAVA NO MEIO DE UM ÁUDIO! | 2n Já tava em quarenta minutos, tá?
+@adesivos | 1f Esse planner precisa de um coração! | 2n Um, tá? Um. | 1e Um por dia! São trezentos e sessenta e cinco!
+@berro | 1b GRITA O QUE TE ATRAPALHA! | 2b "VOCÊ TEM UM MINUTINHO?"! | 1e Nossa! Essa guardou por ANOS!
+@show microfone | 1f Vem cantar comigo! | 2n Eu marco o tempo. | 1t Ela cronometrou o meu agudo, gente.
+
+= 1155 do ET + Ana Jords
+1f Fiz um servidor pro seu segundo cérebro! | 2n E a cópia de segurança? | 1f Tem! No mesmo HD! | 2z Respira, Ana. Respira.
+2n Qual dessas caixas é lixo? | 1b NENHUMA! | 2n E qual você abriu esse ano? | 1t ...A do garfo.
+1n Modo caverna é tipo modo avião? | 2n É. Só que sem avião. | 1e E sem ATUALIZAÇÃO! Eu quero!
+2n Você passou nove horas nesse PC. | 1e E ele LIGOU! | 2n Por quanto tempo? | 1p Nove segundos. Valeu cada hora.
+1r O seu cérebro roda games? | 2n Só depois das seis. | 1f Bloqueio dos pais em você mesma! Respeito!
+@sucata | 1f O segundo cérebro ficou pronto! | 2n Tá cheirando a queimado, né? | 1t Ele teve a primeira ideia. Foi isso.
+@caverna 2 | 2n Seis meses sem tela, tá? | 1s SEM TELA?! E O TESTE?! | 2r Ele montou um PC de pedra. E RODOU.
+@castigo 2 | 2n Celular na caixa. | 1p Cadeado? Eu abro com um clipe! | 2n O clipe tava segurando o PC, né?
+@ventoinha | 1f Um ventinho pra clarear as ideias! | 2s AS MINHAS FOLHAS! | 1t A segunda-feira dela tá em cima da árvore.
+@selfie | 1f Capa de vídeo! Faz cara de espanto! | 2n Eu tenho cara de método. Serve? | 1p Serve. Ponho uma seta e escrevo "ELA SABIA".
+
 # Multiverso: cada um com ele mesmo, de outro universo. O 1 é quem comanda.
 
 = Homem de Ferro + Homem de Ferro
@@ -1462,6 +1642,18 @@
 @guerra memoria | 1p Quem perder fica com a peça NOVA! | 2b NEM BRINCA COM ISSO! | 1f Empate. Ninguém merece esse castigo.
 @abraco | 1n Você também guarda tudo? | 2t Tudo. Vai que serve. | 1f Vem cá. Serviu.
 
+= Ana Jords + Ana Jords
+1n O seu alarme tocou que horas? | 2n Cinco. | 1p Quatro e cinquenta e nove. | 2b Tá. Amanhã a gente conversa.
+1n No meu universo o meu celular sumiu. | 2n No meu também. | 1r Quem escondeu? | 2p A gente, né?
+1n Se eu tô na frente de 99%... | 2n ...e eu também... | 1r Quem é o 1%? | 2p Vamos dormir. A gente resolve amanhã.
+1n Tenho três itens hoje. | 2n Eu também, três. | 1e Dá pra dividir! | 2n Um e meio pra cada? Não. Isso dá bagunça.
+1z Quem falar primeiro perde. | 2z ... | 1z ... | 2p Você abriu o olho. Conta como falar, tá?
+@portal | 1n Abriu uma porta. Isso tava no seu planner? | 2n Às quatro. Você atrasou. | 1p No meu fuso eu cheguei cedo.
+@sincronia | 1n Três passos, no mesmo tempo, tá? | 2n No mesmo tempo, né? | 1e Produtividade em dobro. Agora sim.
+@caverna | 1n A última a sair ganha. | 2z Combinado. | 1t Cento e oitenta dias. Esquecemos que era uma aposta.
+@castigo | 1n Eu guardo o seu, você guarda o meu. | 2r E a chave, tá com quem? | 1s ...Eu achei que tava com você.
+@abraco | 1n Você também se cobra muito? | 2n Todo dia. | 1f Vem cá. Esse a gente nem anota.
+
 # Trios. Cada personagem comanda duas cenas: a linha com @ tem a fala de abertura e a do fim.
 # Embaixo, a reação de cada um dos outros, na segunda e na terceira fala.
 
@@ -1519,6 +1711,7 @@ Sam: t Tá, amanhã eu aviso todo mundo.
 Billie Eilish: n Nossa. Que grave bom.
 Ashley: s "Seguro"? Foi o que disseram da ponte!
 Olivia Rodrigo: s "Quase seguro" vai ser o nome do meu próximo disco!
+Ana Jords: n "Quase seguro" não é um plano, tá?
 1155 do ET: f Queimou? Não joga fora! Eu aproveito!
 @selfie | 1f Foto do grupo! Eu no meio, claro. | 1p Vou cortar vocês e deixar só eu.
 Homem de Ferro: b O meio é meu! Quer dizer, nosso!
@@ -1535,6 +1728,7 @@ Sam: e Guarda essa pra sempre, por favor.
 Billie Eilish: p Ninguém sorri. Regra minha.
 Ashley: f Espera, o meu cabelo! Tá, pode ir!
 Olivia Rodrigo: b Corta ELE! Eu fiquei ótima nessa!
+Ana Jords: n Uma foto só. Essa já é a sétima.
 1155 do ET: n Faltou a seta vermelha apontando pro nada.
 
 = comanda Capitão América
@@ -1553,6 +1747,7 @@ Billie Eilish: t Doeu. Mas foi afinado.
 Tony Stark: t A curva tava certa. A minha testa, não.
 Ashley: s ABAIXA! Por que ninguém abaixa?!
 Olivia Rodrigo: e Passou raspando! Faz de novo!
+Ana Jords: e Ele calculou ANTES de jogar! Aprendam!
 1155 do ET: e Esse escudo tem zero de atraso! ZERO!
 @monstro robo | 1b Robô inimigo! Em formação! | 1f Vitória da equipe. Quem trouxe lanche?
 Capitão América: b O flanco esquerdo é meu, capitão!
@@ -1569,6 +1764,7 @@ Billie Eilish: n Tá. Esse bipe dava uma música.
 Tony Stark: b Esse eu montei com sono! Desliga!
 Ashley: s Leva esse robô pra lá! PRA LÁ!
 Olivia Rodrigo: b UM ROBÔ! EU TENHO UM MEGAFONE E MUITA RAIVA!
+Ana Jords: n Três passos: formação, soco e lanche.
 1155 do ET: s Não quebra a placa dele! Dá pra usar!
 
 = comanda Thor
@@ -1587,6 +1783,7 @@ Billie Eilish: t A minha jaqueta ainda tá lá em cima.
 Tony Stark: s Hoje eu não tenho motor! NÃO TENHO MOTOR!
 Ashley: s ME PÕE NO CHÃO! Por favor!
 Olivia Rodrigo: s EU NÃO SOU BOLINHA! EU SOU COMPOSITORA!
+Ana Jords: s EU TINHA REUNIÃO ÀS QUATRO!
 1155 do ET: s A PLACA TÁ NO AR! E EU TAMBÉM!
 @brinde caneca | 1eE CANECAS AO ALTO! Suco pros jovens! | 1e OUTRA! OUTRA!
 Thor: e BEBES IGUAL A MIM! NA BARBA TODA!
@@ -1603,6 +1800,7 @@ Billie Eilish: f Ao silêncio. Tipo, agora.
 Tony Stark: p O meu é café. Conta como brinde.
 Ashley: f O meu é suco! Suco!
 Olivia Rodrigo: f O meu é suco de uva! Porque é roxo!
+Ana Jords: n O meu é água. Segundo litro, tá?
 1155 do ET: s Suco longe do gabinete! LONGE!
 
 = comanda Leon
@@ -1621,6 +1819,7 @@ Billie Eilish: t Ai. Doeu devagarinho.
 Tony Stark: t Ai! Lá na oficina ninguém corre assim!
 Ashley: t Leon, você podia ter avisado!
 Olivia Rodrigo: t Ele desviou até da minha indireta!
+Ana Jords: n Desviei. Eu treino com notificação.
 1155 do ET: t Levei três. O meu tempo de resposta é ruim.
 @monstro zumbi | 1b Zumbi! Mirem na cabeça! | 1p Agora sim ele descansa em paz.
 Leon: p Metade da bala é minha, hein.
@@ -1637,6 +1836,7 @@ Billie Eilish: e Ele tropeça no ritmo!
 Tony Stark: s Alguém me passa uma chave inglesa!
 Ashley: s De novo, não! Eu fecho os olhos, você mira!
 Olivia Rodrigo: s Essa cara é a minha na segunda-feira!
+Ana Jords: n Devagar, mas todo dia. Esse é perigoso, né?
 1155 do ET: n Esse aí travou e ninguém reiniciou.
 
 = comanda Johnny Silverhand
@@ -1655,6 +1855,7 @@ Billie Eilish: e Arrepiei. Que bizarro.
 Tony Stark: e Aumenta! Eu troco os vidros depois!
 Ashley: b Tampei o ouvido, mas tô gostando!
 Olivia Rodrigo: e MAIS ALTO! MAIS ALTO!
+Ana Jords: z Fone no máximo. Enfim... gostei.
 1155 do ET: e Esse volume soltou os meus parafusos!
 @mosh | 1e Me segurem, que eu vou pular! | 1f É disso que eu sentia falta.
 Johnny Silverhand: p Segurei. Você faria o mesmo. Acho.
@@ -1671,6 +1872,7 @@ Billie Eilish: f Sem tênis na minha cara, por favor.
 Tony Stark: t Segurei! Com as costas! Erro meu.
 Ashley: s Eu não aguento você, não! Ai!
 Olivia Rodrigo: b Vem! E cuidado com os buracos!
+Ana Jords: s Cuidado com o PLANNER! E com ele, né?
 1155 do ET: s Segura por baixo! Tá escrito FRÁGIL!
 
 = comanda Harry Potter
@@ -1689,6 +1891,7 @@ Billie Eilish: f Tô deitada no ar. Me acorda depois.
 Tony Stark: r Pera, sem cabo? Faz de novo. DE NOVO.
 Ashley: s Eu tô alta demais! ALTA DEMAIS!
 Olivia Rodrigo: e Eu quero isso na minha turnê!
+Ana Jords: n Daqui de cima dá pra ver a bagunça toda.
 1155 do ET: e Tô flutuando! Ventilação por baixo!
 @pomo | 1p Soltei o pomo. Valendo cento e cinquenta! | 1e Peguei! O jogo acabou!
 Harry Potter: b Dois apanhadores não é justo!
@@ -1705,6 +1908,7 @@ Billie Eilish: n Tadinho. Eu soltava.
 Tony Stark: b Espera, que eu monto uma rede!
 Ashley: e Achei! Não... era o meu broche.
 Olivia Rodrigo: t Eu corro atrás e ele foge. Clássico.
+Ana Jords: n Uma bolinha só na cabeça. Isso é foco, gente.
 1155 do ET: r Essa bolinha roda a quantos hertz?
 
 = comanda Meliodas
@@ -1723,6 +1927,7 @@ Billie Eilish: n Me dei um tapa. Que bizarro.
 Tony Stark: t Ai. Sem armadura. Que ideia, Tony.
 Ashley: t Na aula de defesa pessoal não era assim!
 Olivia Rodrigo: t Eu bati e doeu em MIM. Que metáfora.
+Ana Jords: t Bati de leve e voltou a semana inteira.
 1155 do ET: t Devolveu em dobro. Que placa é essa?!
 @brinde caneca | 1eE Rodada da casa! Tem suco e tem coragem! | 1p Quem vai lavar isso tudo?
 Meliodas: f Eu sirvo e você lava, hehe.
@@ -1739,6 +1944,7 @@ Billie Eilish: n O meu sem barulho, por favor.
 Tony Stark: f Eu pago a louça, se ele não cozinhar.
 Ashley: f Não tem nada boiando no copo. Já amei!
 Olivia Rodrigo: f Coragem eu já tenho. Me vê o suco!
+Ana Jords: n Um copo só, tá? Amanhã eu levanto às cinco.
 1155 do ET: n O meu só com gelo. É pro processador.
 
 = comanda Satoru Gojo
@@ -1757,6 +1963,7 @@ Billie Eilish: n Eu vou sentar e esperar ele cansar.
 Tony Stark: b A distância encolhe e não acaba! Que raiva!
 Ashley: b Eu empurro, empurro e não chego!
 Olivia Rodrigo: b Eu não chego NUNCA! Isso dá um refrão!
+Ana Jords: n Falta metade. Sempre falta só metade.
 1155 do ET: e Nem a poeira chega! Eu quero um desses!
 @ima | 1e Aula de hoje: atração. Venham cá! | 1f Viram? Ninguém resiste a mim.
 Satoru Gojo: r Atraído por mim mesmo. Normal~
@@ -1773,6 +1980,7 @@ Billie Eilish: t O meu cabelo chegou antes de mim.
 Tony Stark: s As minhas ferramentas foram junto!
 Ashley: s Tô escorregando! Alguém me segura!
 Olivia Rodrigo: s A minha bota tá indo sozinha!
+Ana Jords: b Nem força de vontade segura isso!
 1155 do ET: s ÍMÃ NÃO! OLHA O MEU HD!
 
 = comanda Mahito
@@ -1791,6 +1999,7 @@ Billie Eilish: f Tô molinha. Amei.
 Tony Stark: s Os meus dedos! Eu preciso dos dedos!
 Ashley: s MEUS BRAÇOS! Devolve os meus braços!
 Olivia Rodrigo: s Não estica o meu cabelo! Levou uma hora!
+Ana Jords: t Isso é flexível demais. Cadê as minhas costas?
 1155 do ET: t Virei pasta térmica. Literalmente.
 @roda | 1f Humanos rodam pra ficar felizes, né? | 1t O mundo ainda tá rodando?
 Mahito: e Uma roda dentro da roda!
@@ -1807,6 +2016,7 @@ Billie Eilish: f Tá. Melhor que terapia.
 Tony Stark: t O café subiu. Literalmente.
 Ashley: t PARA ESSA RODA! EU QUERO DESCER!
 Olivia Rodrigo: t Agora eu entendi a palavra "refrão"!
+Ana Jords: t Andando em círculo. É igual viver sem meta.
 1155 do ET: n Essa rotação tá baixa. Dá pra subir.
 
 = comanda Sam
@@ -1825,6 +2035,7 @@ Billie Eilish: f Tá. Só mais um pouquinho.
 Tony Stark: r Eu não tava... tá. Só um pouco.
 Ashley: z Era disso que eu precisava naquela noite.
 Olivia Rodrigo: z Eu não ia chorar. Agora eu vou.
+Ana Jords: f Esse nem precisava estar na agenda.
 1155 do ET: f Esquenta mais que placa em teste. Gostei.
 @espelho calma | 1f Todo mundo parado. Yoga. Copiem! | 1p A intenção foi linda.
 Sam: z Eu já conheço essa pose.
@@ -1841,6 +2052,7 @@ Billie Eilish: z Nasci pra ficar parada.
 Tony Stark: z Tô calmo. Projetando, mas calmo.
 Ashley: n Respirar eu sei. Faço muito, e rápido.
 Olivia Rodrigo: t Essa posição se chama VERGONHA?
+Ana Jords: z Enfim, alguém que me entende.
 1155 do ET: t Travei nessa pose. Alguém me reinicia?
 
 = comanda Billie Eilish
@@ -1859,6 +2071,7 @@ Sam: e Eu queria repetir só esta parte!
 Tony Stark: f Shh! Eu desliguei até o ventilador!
 Ashley: z Shhh. Pela primeira vez, nem eu grito.
 Olivia Rodrigo: z Shhh. Prometo que eu não grito.
+Ana Jords: z Baixinho assim dá até pra estudar.
 1155 do ET: n Desliguei a ventoinha. Só por você.
 @danca | 1p Dança esquisita. Quem parecer normal perde. | 1f Ninguém normal aqui. Que orgulho.
 Billie Eilish: p Esse passo é meu. Abusada.
@@ -1875,6 +2088,7 @@ Sam: e Melhor sexta da minha vida!
 Tony Stark: p Eu danço mal. Mas com MUITA confiança.
 Ashley: f Eu danço igual eu corro: apavorada!
 Olivia Rodrigo: e Normal? Eu nem ensaiei!
+Ana Jords: n Contei os passos. Já perdi, né?
 1155 do ET: p Eu danço igual a cursor travado.
 
 = comanda Tony Stark
@@ -1893,6 +2107,7 @@ Sam: f As minhas fotos! Voltaram!
 Billie Eilish: n Tá. Ficou bem melhor. Valeu.
 Ashley: r Tinha nove mensagens do meu pai!
 Olivia Rodrigo: s Não abre o bloco de notas! É TUDO VERSO!
+Ana Jords: e Você desligou as notificações?! TODAS?!
 1155 do ET: n Se sobrar peça, guarda pra mim.
 @holograma | 1p Projeto novo! Pode olhar. Com o OLHO. | 1z Por isso eu trabalho de madrugada.
 Tony Stark: r Por que eu não pensei nisso? Ah, pensei.
@@ -1909,6 +2124,7 @@ Sam: e Parece um céu de bolso.
 Billie Eilish: e Eu quero isso no meu palco.
 Ashley: s Um capacete sem ninguém dentro?! DE NOVO?!
 Olivia Rodrigo: e Gira, gira! Agora em roxo!
+Ana Jords: r Dá pra pôr a minha agenda aí?
 1155 do ET: r E isso roda games ou só gira?
 
 = comanda Ashley
@@ -1927,6 +2143,7 @@ Sam: n Respira. A luz sempre volta.
 Billie Eilish: e Tá, isso é a minha estética.
 Tony Stark: r Quem deixou isso ligado? Ah. Não é meu.
 Olivia Rodrigo: s O PALCO APAGOU?! Alguém viu o buraco?!
+Ana Jords: n Escuro eu conheço. ISSO, não.
 1155 do ET: f Luz sem tomada! Que tecnologia ANTIGA! Amei!
 @socorro | 1s SOCORRO! Tem uma coisa peluda ali! | 1fV É um ratinho. Oi. Desculpa o grito.
 Ashley: s SOBE EM ALGUMA COISA! Eu já subi!
@@ -1943,6 +2160,7 @@ Sam: f Ele também tá com medo de você.
 Billie Eilish: f Own. Agora ele tá comigo.
 Tony Stark: n O Dum-E ia adorar um estagiário desse tamanho.
 Olivia Rodrigo: b EU GRITO JUNTO! AAAAH!
+Ana Jords: n Calma. Ele cabe num copo, tá?
 1155 do ET: n É um mouse com fio? Ah. Com rabo.
 
 = comanda Olivia Rodrigo
@@ -1961,6 +2179,7 @@ Sam: b EU QUERO QUE SEJA AMANHÃ!
 Billie Eilish: n Aaah. Pronto. Gritei.
 Tony Stark: b QUEM ENCOSTOU NO MEU EQUALIZADOR?!
 Ashley: s AAAAAH! Eu sou MUITO boa nisto!
+Ana Jords: b "SÓ CINCO MINUTINHOS" É MENTIRA!
 1155 do ET: b O FRETE É MAIS CARO QUE A PEÇA!
 @adesivos | 1f Vocês tão sérios demais. Fiquem parados! | 1e Agora sim. Que turma linda.
 Olivia Rodrigo: f Na testa, não! ...Tá. Na testa.
@@ -1977,6 +2196,7 @@ Sam: n Eu já tinha deixado o lugar da borboleta.
 Billie Eilish: n No moletom. Do lado da aranha.
 Tony Stark: t Isso era um botão importante. Agora é uma flor.
 Ashley: f Cobriu o meu arranhão! Adorei!
+Ana Jords: f Tá, um laranja. Esse é de tarefa feita.
 1155 do ET: n No boné pode. Na ventoinha, não.
 
 = comanda 1155 do ET
@@ -1995,6 +2215,7 @@ Billie Eilish: n Esse barulho. Alguém grava esse barulho.
 Tony Stark: n Dá licença. Esse fio tá me olhando torto.
 Ashley: s Por que isso tá fazendo TIC-TAC?!
 Olivia Rodrigo: e VAI! Eu acredito em você, lata velha!
+Ana Jords: n Pergunta séria: tem cópia de segurança?
 1155 do ET: s Esse cabo é MEU! Onde você achou?!
 @ventoinha | 1p Tá calor aqui, né? Achei uma ventoinha de servidor. | 1f Resfriou. Esta sala e a do vizinho.
 Homem de Ferro: p Gracinha. A minha bota faz mais vento.
@@ -2011,7 +2232,44 @@ Billie Eilish: z Me leva pra longe. Obrigada.
 Tony Stark: s OS PROJETOS! Segura os PROJETOS!
 Ashley: s EU SOU LEVE! ALGUÉM SEGURA O MEU PÉ!
 Olivia Rodrigo: e CABELO DE DIVA! ...AI! A MINHA FRANJA!
+Ana Jords: s A SEMANA! A MINHA SEMANA TODA VOOU!
 1155 do ET: e DÁ PRA IR MAIS! BOTA NO MÁXIMO!
+
+= comanda Ana Jords
+@caverna | 1n Então, todo mundo no modo caverna. Seis meses, tá? | 1f Viu? Seis meses, e só um pouquinho de choro.
+Homem de Ferro: z Caverna? Da última vez eu saí voando.
+Capitão América: n Silêncio no rádio, soldados.
+Thor: b QUEM APAGOU O SOL?!
+Leon: n Ouvi um passo. Não era nosso.
+Johnny Silverhand: b Isso aqui é solitária, pô!
+Harry Potter: n Eu já morei num armário. Isso é enorme.
+Meliodas: f Opa! Isso dava uma adega e tanto! Hehe!
+Satoru Gojo: p Escuro? Relaxaaa. Eu brilho~
+Mahito: e Que cheirinho de casa! Quem mais mora aqui?
+Sam: n Tá, escuta: que dia é hoje? É sério.
+Billie Eilish: z Ninguém me acorda, tá.
+Tony Stark: n Alguém trouxe uma bateria de carro? Não? Tá.
+Ashley: s TEM UM OLHO ME OLHANDO! TEM DOIS!
+Olivia Rodrigo: t Tá, e quem vai me ouvir CHORAR aqui?!
+1155 do ET: s Zero de sinal! ZERO! Nem discada!
+Ana Jords: z Finalmente. Ninguém fala, né?
+@castigo | 1n Celular na caixa, todo mundo. Sem drama, tá? | 1e Olha só. Vocês sabem LER.
+Homem de Ferro: b Tem protótipo meu aí dentro! Devolve!
+Capitão América: n Ora, eu nem tinha achado o botão de ligar.
+Thor: b A CAIXA ENGOLIU O MEU ORÁCULO!
+Leon: n Sem sinal. Maravilha.
+Johnny Silverhand: b Abre isso, ou eu abro no chute!
+Harry Potter: r Putz. E coruja, também vai pra caixa?
+Meliodas: f Eu anotava pedido atrás dele! Com faca!
+Satoru Gojo: s A MINHA FOTO NOVA! NINGUÉM VIU AINDA!
+Mahito: p Aaah, eu passo pela fechadura, vai~
+Sam: n Deixa ele aí. Olha pra cá um pouquinho.
+Billie Eilish: n Tá. Ninguém me liga mesmo.
+Tony Stark: p Pode levar. Eu tenho outros seis.
+Ashley: s E SE FOR EMERGÊNCIA?! TUDO É EMERGÊNCIA!
+Olivia Rodrigo: s EU TAVA DIGITANDO! E TAVA FICANDO BOM!
+1155 do ET: b Não tranca! Ele precisa de VENTILAÇÃO!
+Ana Jords: n O meu já tá aí desde ontem.
 
 # Bordões: as frases que todo mundo conhece. Quem diz é o dono da frase; cada um dos outros reage, e o dono fecha.
 # Servem para dupla e para trio. São curtas ou adaptadas, nunca letra de música.
@@ -2032,6 +2290,7 @@ Sam: f Filha, amiga, atrasada... de novo.
 Billie Eilish: z Cansada. Cansada. Cansada. Duh.
 Ashley: f Estudante. Resgatada. Barulhenta. Viva.
 Olivia Rodrigo: p Dramática. Barulhenta. Roxa. Arrependida.
+Ana Jords: n Acordo cedo, anoto tudo. Quatro, né?
 1155 do ET: n Barato. Usado. Testado. Funcionando.
 1n Tem um lugar de shawarma aqui perto. Não sei o que é, mas eu quero. | 1m Shh. Ninguém fala. Só mastiga.
 Homem de Ferro: f Você também salvou o mundo hoje? Eu pago.
@@ -2048,6 +2307,7 @@ Sam: f Vamos. Comida com amigo nunca é igual.
 Billie Eilish: n Falafel pra mim. Sem carne.
 Ashley: e Depois da comida da vila? Eu topo qualquer coisa!
 Olivia Rodrigo: m ...Isso merecia uma música.
+Ana Jords: m Refeição livre. Tava prevista, tá?
 1155 do ET: f Bora! Mas o molho fica longe da placa.
 
 = bordão Capitão América
@@ -2066,6 +2326,7 @@ Sam: n Eu já fiz. O mesmo dia, sete vezes.
 Billie Eilish: z Eu cochilo o dia todo. Mesma coisa.
 Ashley: t Eu consigo por uns cinco minutos. Correndo.
 Olivia Rodrigo: f Eu também! Sofrer e cantar, o dia todo.
+Ana Jords: n O dia todo não. Tem que ter pausa, tá?
 1155 do ET: e Vinte e quatro horas ligado! Igual ao meu servidor!
 1n Então... você foi parar na detenção. | 1z Gravei uns doze vídeos assim. Eu me arrependo.
 Homem de Ferro: p Detenção? Eu comprei a escola.
@@ -2082,6 +2343,7 @@ Sam: n Sexta também. E na outra sexta.
 Billie Eilish: p Eu estudei em casa.
 Ashley: r Detenção? Eu fui SEQUESTRADA! Conta?
 Olivia Rodrigo: p Eu iria só pra ter assunto.
+Ana Jords: n Sala quieta e sem celular? Isso é castigo?
 1155 do ET: r Detenção com vídeo? Quantos inscritos?
 
 = bordão Thor
@@ -2100,6 +2362,7 @@ Sam: f Dá pra ver que você gosta dele.
 Billie Eilish: f O meu irmão é bem legal, na verdade.
 Ashley: t Toda família tem um que some e volta estranho.
 Olivia Rodrigo: f Briga de irmão? Isso dá disco duplo!
+Ana Jords: n Bom, conversa primeiro. Trovão depois.
 1155 do ET: n Peça de outra marca também encaixa na família.
 1bE Noobmaster! Sai do jogo ou eu vou até a tua casa! | 1f Ele saiu. A honra tá restaurada!
 Homem de Ferro: p Eu acho o endereço em três segundos.
@@ -2116,6 +2379,7 @@ Sam: t Ele volta em cinco minutos. Eu sei.
 Billie Eilish: p Põe no mudo. Sempre funciona.
 Ashley: s Não fui eu! Eu só jogo no fácil!
 Olivia Rodrigo: b Deixa que EU dou o recado! Cadê o megafone?!
+Ana Jords: n Ele joga até tarde, né? Dá pra notar.
 1155 do ET: s Calma! Pode ser só a internet dele!
 
 = bordão Leon
@@ -2134,6 +2398,7 @@ Sam: n Calma, eles voltam. Eu já vi.
 Billie Eilish: f Cidade vazia? Até que enfim.
 Ashley: b Eu ouvi isso, Leon! E aquele sino não era de bingo!
 Olivia Rodrigo: n Foram embora sem mim? Já tenho a faixa três.
+Ana Jords: r Todo mundo saiu no mesmo minuto? Que disciplina!
 1155 do ET: n Caiu o servidor. Some todo mundo.
 1p "Vai comprar o quê, forasteiro?" Um mercador vive me perguntando isso. | 1n Ele guarda tudo dentro do casaco. Eu não pergunto.
 Homem de Ferro: f A loja. Embrulha pra presente.
@@ -2150,6 +2415,7 @@ Sam: f Uma rosa só. É pra alguém.
 Billie Eilish: n Tem aranha?
 Ashley: p Uma armadura do meu tamanho. Ele tinha!
 Olivia Rodrigo: e Ele tem adesivo? Tem caderno roxo?
+Ana Jords: n Três itens. Leva lista, senão ele te enrola.
 1155 do ET: e Ele tem processador aí dentro? Pergunta!
 
 = bordão Johnny Silverhand
@@ -2168,6 +2434,7 @@ Sam: z Só mais cinco minutos. Eu tenho tempo.
 Billie Eilish: z Antes do meio-dia, não.
 Ashley: s Queimar?! Não dá pra começar com um café?
 Olivia Rodrigo: b EU ACORDEI! Queimar o quê? O diário, não!
+Ana Jords: n Eu já acordei. Faz quatro horas.
 1155 do ET: n Já queimei uma fonte. Conta como bairro?
 1p Eu queimei meia cidade pra provar que tinha razão. | 1n E tinha.
 Homem de Ferro: t Eu conserto meia cidade toda semana.
@@ -2184,6 +2451,7 @@ Sam: n E alguém te ouviu, pelo menos?
 Billie Eilish: n Eu só escrevo sobre isso.
 Ashley: n Um bilhete também resolvia, sabia?
 Olivia Rodrigo: p Eu escrevi um disco inteiro pelo mesmo motivo.
+Ana Jords: n E o plano B, qual era?
 1155 do ET: t E nem era overclock?
 
 = bordão Harry Potter
@@ -2202,6 +2470,7 @@ Sam: f Eu sei. Você me contou ontem. Que foi hoje.
 Billie Eilish: p É o que um culpado diria.
 Ashley: f Eu acredito! Eu também não me inscrevi em nada!
 Olivia Rodrigo: f Eu acredito! E faço o refrão da sua defesa!
+Ana Jords: n Puseram na sua agenda sem perguntar, né?
 1155 do ET: n Então alguém usou a sua senha.
 1p O Snape exigiu um "senhor". Eu disse que ele não precisava me chamar assim. | 1t Valeu a detenção.
 Homem de Ferro: f Cinco pontos pro garoto dos óculos!
@@ -2218,6 +2487,7 @@ Sam: p Eu ri antes de você terminar.
 Billie Eilish: f Tá. Isso foi icônico.
 Ashley: e Que coragem! Eu só gritaria.
 Olivia Rodrigo: e Que resposta! A minha só vem no banho, três dias depois.
+Ana Jords: p Dez pela resposta. Zero pelo horário.
 1155 do ET: p Resposta com zero de atraso. Respeito.
 
 = bordão Meliodas
@@ -2236,6 +2506,7 @@ Sam: n Eu demorei pra reparar nas pessoas. Tipo, muito.
 Billie Eilish: z Preguiça. Não me acorda.
 Ashley: p Gritar no ouvido dos outros. É pecado?
 Olivia Rodrigo: p Reler mensagem antiga à meia-noite.
+Ana Jords: p Abro o celular na fila. Pronto, confessei.
 1155 do ET: t Gula. De peça usada.
 1p Quem não aprecia uma boa bebida não merece beber! O que vai ser? | 1f A bebida é boa. A comida é por sua conta e risco.
 Homem de Ferro: n Suco verde. Não pergunta.
@@ -2252,6 +2523,7 @@ Sam: f Chocolate quente. Hoje, com chantili.
 Billie Eilish: n Água. Gelo. Muito gelo.
 Ashley: n Água. Com a tampa lacrada, por favor.
 Olivia Rodrigo: f Chá com mel! A garganta agradece.
+Ana Jords: n Café. Mas só até as duas, tá?
 1155 do ET: n Água destilada. É pro radiador.
 
 = bordão Satoru Gojo
@@ -2270,6 +2542,7 @@ Sam: n Toda sexta você diz isso.
 Billie Eilish: p Você sabe que isso virou meme, né?
 Ashley: p Em filme de terror, quem diz isso é o primeiro!
 Olivia Rodrigo: p Good 4 u!
+Ana Jords: n Certo. E o treino foi que horas?
 1155 do ET: n No papel, todo processador vence.
 1n Entre o céu e a terra, só eu sou o honrado. | 1p Podem aplaudir. Eu espero.
 Homem de Ferro: p No céu tem vaga? Eu estaciono lá.
@@ -2286,6 +2559,7 @@ Sam: f Desce um pouco. Aqui tem lanche.
 Billie Eilish: z Legal. Dá pra ser honrado em silêncio?
 Ashley: p Honrado, segura o lampião um minutinho?
 Olivia Rodrigo: n Espera, pega o megafone. Assim fica mais humilde.
+Ana Jords: n Humildade: anotar pra amanhã.
 1155 do ET: r E o temido Pentium fica onde?
 
 = bordão Mahito
@@ -2304,6 +2578,7 @@ Sam: n O corpo acorda. A alma já sabe, tá?
 Billie Eilish: n Isso é pergunta das três da manhã.
 Ashley: r A alma. O corpo vem correndo atrás.
 Olivia Rodrigo: p O refrão. O resto vem atrás.
+Ana Jords: n O hábito. Os dois vão atrás.
 1155 do ET: n O gabinete. Depois a gente acha o resto.
 1e Eu nasci da raiva que as pessoas sentem umas das outras. E vocês? | 1f Que sem graça. O meu é melhor!
 Homem de Ferro: p De uma caverna e uma caixa de sucata.
@@ -2320,6 +2595,7 @@ Sam: p Eu? Acho que foi numa sexta.
 Billie Eilish: z De um cochilo. Acho.
 Ashley: n De um pai e uma mãe. Sem raiva nenhuma, eu juro.
 Olivia Rodrigo: f De um caderno, às duas da manhã.
+Ana Jords: n Eu nasci foi da segunda-feira, acho.
 1155 do ET: t O meu nome nasceu de um soquete. Juro.
 
 = bordão Sam
@@ -2338,6 +2614,7 @@ Sam: f Para nós duas, desta vez.
 Billie Eilish: n Nossa. Essa me pegou.
 Ashley: z Já pensei nisso uma noite inteira. Hoje eu ligo mais pra casa.
 Olivia Rodrigo: z Ai. Me dá um minuto. E um lápis.
+Ana Jords: n ...Tá. Fechei o planner. Pode falar.
 1155 do ET: n Por isso eu salvo a cada cinco minutos.
 1p "Quem tenta o absurdo alcança o impossível." Tava na parede do banheiro. | 1f Viu? Alguém escreveu isso pra nós.
 Homem de Ferro: f É o lema da minha empresa! Desde agora.
@@ -2354,6 +2631,7 @@ Sam: r Você também parou pra ler?
 Billie Eilish: f Parede de banheiro entende a gente.
 Ashley: f Eu só achei bilhete assustador. Prefiro o seu!
 Olivia Rodrigo: e Poesia de porta de banheiro é a melhor que existe!
+Ana Jords: e Isso é porta de banheiro ou é método?
 1155 do ET: e Era sobre rodar games num Pentium. Certeza!
 
 = bordão Billie Eilish
@@ -2372,6 +2650,7 @@ Sam: f Ontem você dividiu o lanche comigo.
 Billie Eilish: p Não. I'M the bad guy.
 Ashley: r Você?! Eu conheci os de verdade. Você é um doce.
 Olivia Rodrigo: f Duh! ...Eu sempre quis fazer isso.
+Ana Jords: n E mesmo assim dorme cedo, né?
 1155 do ET: p Eu sou o cara da fonte genérica. Pior.
 1n Mesma entrevista, um ano depois. O que mudou em você? | 1p Legal. Ano que vem, mesma hora.
 Homem de Ferro: f A armadura! Umas nove vezes!
@@ -2388,6 +2667,7 @@ Sam: n Eu respondo diferente toda vez. É a graça.
 Billie Eilish: z O cabelo. De novo.
 Ashley: f Um ano atrás eu tinha medo. Agora eu tenho medo e um lampião.
 Olivia Rodrigo: t Eu leio o meu diário do ano passado e me escondo.
+Ana Jords: e Revisão ANUAL! Todo mundo devia fazer!
 1155 do ET: n Mesmo PC. Mais poeira.
 
 = bordão Tony Stark
@@ -2406,6 +2686,7 @@ Sam: n Foi você. Daqui a uma hora você lembra.
 Billie Eilish: p Eu não. Acabei de chegar.
 Ashley: s NÃO FUI EU! Ah, é só café. Então... fui eu.
 Olivia Rodrigo: b Não fui eu! Eu sou do time do chá!
+Ana Jords: n Pia limpa é o hábito número dois, tá?
 1155 do ET: t Era café? Jurei que era pasta térmica.
 1p Cai fora, Lula Molusco! | 1n Não era com você. Força do hábito.
 Tony Stark: b Lula Molusco é você! Olha esse nariz!
@@ -2422,6 +2703,7 @@ Sam: f Tadinho. Ele só queria sossego.
 Billie Eilish: z O Lula Molusco sou eu.
 Ashley: b Chega de tentáculo! Nem brinca com isso!
 Olivia Rodrigo: r Eu até conferi o meu nariz.
+Ana Jords: r Eu? Eu nem reclamei do barulho ainda.
 1155 do ET: r Eu?! Ah. Achei que era pela barba.
 
 = bordão Ashley
@@ -2440,6 +2722,7 @@ Mahito: r Mas eu ainda nem fiz careta!
 Sam: n Ela sempre grita a esta hora.
 Billie Eilish: n Bela nota. Posso usar numa música?
 Olivia Rodrigo: b LEOOON! ...Eu não preciso. Só quis participar.
+Ana Jords: n Ele chega em quarenta segundos. Constante.
 1155 do ET: n Alarme testado. Funcionando MUITO bem.
 1b Na internet me desenharam de ratinha. De RATINHA! | 1e ...Tá, eu guardei o desenho. Ficou fofo.
 Ashley: f A minha tinha um lacinho!
@@ -2456,6 +2739,7 @@ Mahito: e Quer que eu faça de verdade? Brincadeirinha!
 Sam: f Eu achei a sua cara. No bom sentido.
 Billie Eilish: f Que fofo. Quero num moletom.
 Olivia Rodrigo: e Fica parada: vou colar uma borboleta em você.
+Ana Jords: n Guardou em qual pasta? Tem pasta, né?
 1155 do ET: f Podia ser pior. Podia ser mouse sem fio.
 
 = bordão Olivia Rodrigo
@@ -2474,6 +2758,7 @@ Mahito: e Fui brincar com um menino forte demais!
 Sam: n Já testei todas num dia só. Ninguém lembra.
 Billie Eilish: n Deixei a aranha escolher o filme. Durou nove horas.
 Ashley: t Eu abri a porta porque bateram com educação!
+Ana Jords: n Espera vinte e quatro horas, tá? Sempre.
 1155 do ET: t Eu tiro pen drive sem ejetar. Todo dia.
 1n Às vezes tem um buraco no palco. Acontece. | 1f Aí a gente levanta, acena e segue a música.
 Olivia Rodrigo: f Eu acenei lá de DENTRO!
@@ -2490,6 +2775,7 @@ Mahito: f Eu caí e virei poça! Recomendo!
 Sam: n Já tropecei em cada degrau desta rua. Hoje eu desvio de todos.
 Billie Eilish: n Se eu cair, me deixa lá. Deve ser tão quieto.
 Ashley: t Eu caí num alçapão de castelo. E SEM PLATEIA!
+Ana Jords: n Cair não tava no plano. Levantar tava.
 1155 do ET: n Isso é um gap. Um gap com profundidade.
 
 = bordão 1155 do ET
@@ -2508,6 +2794,7 @@ Billie Eilish: n O meu fone roda música triste. Sem parar.
 Tony Stark: n O Dum-E tentou. Perdeu pro tutorial.
 Ashley: t O lampião roda no gancho. Dá medo.
 Olivia Rodrigo: f Eu rodei na baliza! DUAS vezes!
+Ana Jords: n Só depois da tarefa, tá?
 1155 do ET: e Rodou! A quatro FPS! Mas RODOU!
 1p Olha isso: liso, liso, liso. ...Pera. | 1t Tava carregando. O liso vem depois.
 Homem de Ferro: p Campeão, isso aí é uma foto.
@@ -2524,7 +2811,44 @@ Billie Eilish: z Ele dormiu. Deixa.
 Tony Stark: n Isso travou em 2009. Com carinho.
 Ashley: s A bolinha tá girando! ISSO É BOM OU RUIM?!
 Olivia Rodrigo: t Igual à resposta dele: digitando... digitando...
+Ana Jords: n Voltou? Nesse tempo eu li um capítulo.
 1155 do ET: n Assopra do lado que volta.
+
+= bordão Ana Jords
+1n Vou entrar no modo caverna. Só saio quando terminar, tá? | 1z ...Alguém viu o meu carregador?
+Homem de Ferro: n Fui sem querer e voltei de armadura. Recomendo pouco.
+Capitão América: f Missão com prazo! Assim que se fala!
+Thor: e EU GUARDO A ENTRADA! QUE VENHA O URSO!
+Leon: n Tem saída pelos fundos? Confere antes.
+Johnny Silverhand: p Some lá. Alguém tem que fazer barulho aqui fora.
+Harry Potter: r Tem cachorro de três cabeças? Da outra vez tinha.
+Meliodas: f Eu levo a comida! ...Ué, por que correu?
+Satoru Gojo: p Seis meses sem me ver? Tadinha~
+Mahito: e Posso morar no teto? Eu fico quietinho!
+Sam: n Tá. Mas sai pra ver o céu de vez em quando.
+Billie Eilish: n Eu chamo isso de quarto.
+Tony Stark: n Leva café. E um martelo. Longa história.
+Ashley: s SOZINHA?! Leva luz! Leva DUAS!
+Olivia Rodrigo: t E vai reclamar da vida pra QUEM?!
+1155 do ET: n Caverna é fresquinha. Nem precisa de cooler!
+Ana Jords: p De novo? A gente saiu ontem.
+1n Quer sair na frente de 99% das pessoas? Faz hoje. Só isso, tá? | 1p Enfim, não é sobre passar os outros. É sobre passar o você de ontem.
+Homem de Ferro: p Oi. Prazer. O um por cento.
+Capitão América: n Eu volto e busco os 99. Ninguém fica pra trás.
+Thor: b QUEM É ESSE UM POR CENTO?! TRAGAM-NO AQUI!
+Leon: n Prefiro ir atrás. Dá pra ver todo mundo.
+Johnny Silverhand: b Fila pra quê, mané? Eu tô indo pro outro lado.
+Harry Potter: t Na prova de poções eu sou os 99.
+Meliodas: f Eu fico no fim! É lá que abre a taverna!
+Satoru Gojo: p Errou a conta. Noventa e nove vírgula nove~
+Mahito: r Cem pessoas? Dá pra juntar numa só!
+Sam: n Ou vai do lado de alguém. Tipo, também vale.
+Billie Eilish: z Pode passar. Eu tô deitada.
+Tony Stark: n Teve largada? Eu tava na oficina.
+Ashley: t Quando tem monstro, eu SOU o um por cento!
+Olivia Rodrigo: t Eu sou o um por cento da minha bateria.
+1155 do ET: t Tô em 99% faz duas horas! NÃO SAI DISSO!
+Ana Jords: p O um por cento levantou antes da gente. Certeza.
 
 # Multiverso nos trios. "eco": o que o segundo diz quando um igual a ele já deu a resposta.
 # "vendo": o que cada um comenta quando assiste a dois iguais.
@@ -2694,6 +3018,17 @@ Olivia Rodrigo: t Igual à resposta dele: digitando... digitando...
 1n Qual é o original e qual veio no lote?
 1p Iguais por fora. Quero ver a temperatura.
 
+= eco Ana Jords
+1n Isso já tava anotado aqui.
+1n Repetiu. É assim que vira hábito, né?
+1p Você copiou da minha lista?
+1f Assino embaixo. As duas assinam.
+1z Enfim. O mesmo que eu disse.
+= vendo Ana Jords
+1r Dois iguais? Então dá pra dividir a lista, né?
+1n Um trabalha e o outro descansa. Quem é quem?
+1p Bom, isso sim é dobrar a produtividade.
+
 # Conversas de trio. "?" abre um assunto; cada um tem a sua resposta, e quem pergunta também responde no fim.
 
 ? n Qual é o lanche perfeito?
@@ -2712,6 +3047,7 @@ Tony Stark: f Donut. Dois. E café até tremer.
 Ashley: f Qualquer coisa que venha embalada.
 Olivia Rodrigo: f Batata frita com sorvete. Bad idea, right?
 1155 do ET: p Qualquer um que não suje o teclado.
+Ana Jords: n O que eu deixei pronto no domingo.
 
 
 ? f O que vocês fariam com um dia livre?
@@ -2730,6 +3066,7 @@ Tony Stark: n Dormir! Tá, mentira. Oficina.
 Ashley: f Dormir com a porta destrancada.
 Olivia Rodrigo: f Dirigir sem destino. E estacionar MUITO.
 1155 do ET: e Feira de peça usada! Às seis da manhã!
+Ana Jords: r Livre? Livre de que horas a que horas?
 
 
 ? n Do que vocês têm medo?
@@ -2748,6 +3085,7 @@ Tony Stark: n De casa em silêncio.
 Ashley: s Eu fiz uma lista: sino, corda, armadura que anda...
 Olivia Rodrigo: t De buraco. No chão, de preferência.
 1155 do ET: s De ouvir o estalo e não achar a faísca.
+Ana Jords: s De abrir o celular "só um minutinho".
 
 
 ? p Quem ronca mais aqui?
@@ -2766,6 +3104,7 @@ Tony Stark: p Eu precisaria dormir pra roncar.
 Ashley: n Eu não ronco. Eu grito dormindo.
 Olivia Rodrigo: p Eu não ronco. Eu faço vocalize.
 1155 do ET: p Não é ronco. É a ventoinha.
+Ana Jords: n Não sei. Fone.
 
 
 ? f Qual é o maior talento de vocês?
@@ -2784,6 +3123,7 @@ Tony Stark: p Me dá uma sucata e um café. Só.
 Ashley: f Caber em qualquer armário.
 Olivia Rodrigo: e Baliza. Sério. De primeira.
 1155 do ET: f Achar uso pra cabo que ninguém conhece.
+Ana Jords: n Fazer de novo no dia seguinte.
 
 
 ? e E se a gente montasse uma banda?
@@ -2802,6 +3142,7 @@ Tony Stark: e Eu monto a caixa de som. Do tamanho da parede.
 Ashley: e Eu faço o agudo! Vocês já ouviram.
 Olivia Rodrigo: b O megafone é MEU!
 1155 do ET: e Eu toco o leitor de disquete!
+Ana Jords: f Eu toco piano e marco os ensaios. Às sete, tá?
 
 
 ? n Como vocês acordam de manhã?
@@ -2820,6 +3161,7 @@ Tony Stark: z Com a testa em cima do teclado.
 Ashley: s Assustada. Depois vejo que era o despertador.
 Olivia Rodrigo: t Com um refrão na cabeça e o cabelo no teto.
 1155 do ET: t Apertando o botão três vezes até ligar.
+Ana Jords: n No primeiro alarme. O segundo é enfeite.
 
 
 ? r Que poder falta para vocês?
@@ -2838,6 +3180,7 @@ Tony Stark: n Saber parar. Pera, só mais uma coisa...
 Ashley: n Abrir porta sem precisar de alavanca.
 Olivia Rodrigo: p Apagar mensagem enviada. De todo mundo.
 1155 do ET: n Ver um PC no lixo e passar reto.
+Ana Jords: p Ler a mensagem e não responder na hora.
 
 
 ? t Quem lava a louça hoje?
@@ -2856,6 +3199,7 @@ Tony Stark: p O Dum-E. São dois pratos quebrados por dia.
 Ashley: f Eu! Depois de tudo, pia cheia é um sonho.
 Olivia Rodrigo: b Eu lavo. Com raiva sai mais limpo.
 1155 do ET: n Eu. A seco. Com pincel.
+Ana Jords: n Quem sujou. É o hábito mais difícil da casa.
 
 
 ? b Como se ganha uma briga?
@@ -2874,6 +3218,7 @@ Tony Stark: n Voltando pra casa com todo mundo.
 Ashley: p Gritando o nome de quem sabe brigar.
 Olivia Rodrigo: p Escrevendo a última palavra. Com refrão.
 1155 do ET: n Cansando o outro. Eu não desligo.
+Ana Jords: z Dormindo oito horas. No outro dia passou.
 
 
 ? n O que vocês levariam para uma ilha deserta?
@@ -2892,6 +3237,7 @@ Tony Stark: p Nada. Já montei muita coisa numa caverna.
 Ashley: s Ilha de novo?! Um lampião e um jet ski.
 Olivia Rodrigo: f Caderno, lápis e alguém pra ouvir o drama.
 1155 do ET: p Uma caixa de cabo. Algum deles serve.
+Ana Jords: e Sem sinal nenhum? Eu não levo nada. Eu me MUDO.
 
 
 ? p Qual é o segredo do cabelo de vocês?
@@ -2910,6 +3256,7 @@ Tony Stark: t Mão suja de graxa, sem querer.
 Ashley: f Corte novo. Cansei de prender em galho.
 Olivia Rodrigo: z Sono ruim, vento e muito volume.
 1155 do ET: f Boné. Acabou o segredo.
+Ana Jords: n Escova e constância. Nessa ordem, tá?
 
 
 ? s E se o computador travar com a gente aqui dentro?
@@ -2928,6 +3275,7 @@ Tony Stark: f Aí a gente desmonta e faz um melhor.
 Ashley: n Eu procuro um duto. Eu caibo.
 Olivia Rodrigo: s E OS MEUS RASCUNHOS?!
 1155 do ET: s NINGUÉM DESLIGA NO BOTÃO!
+Ana Jords: n Pausa forçada. Aproveita e bebe água.
 
 
 ? r Vocês notaram que tem alguém olhando a gente?
@@ -2946,6 +3294,7 @@ Tony Stark: f Vi. Tá com cara de quem precisa de café.
 Ashley: s Tem alguém?! Ah... oi! Parece gente boa.
 Olivia Rodrigo: f Oi! Se perguntarem, eu não tava chorando.
 1155 do ET: n Oi! Quanto de memória tem aí?
+Ana Jords: p Notei. Já são doze minutos. Volta pra tarefa, tá?
 
 
 ? n Se vocês pudessem repetir um dia, qual seria?
@@ -2964,6 +3313,7 @@ Tony Stark: n Um dia comum, com alguém me chamando pra jantar.
 Ashley: f O do jet ski. O sol nascendo e ninguém atrás.
 Olivia Rodrigo: n O da baliza. Com mais gente filmando.
 1155 do ET: f O dia em que o lote veio com placa BOA.
+Ana Jords: f Uma terça comum em que deu tudo certo.
 
 # A voz de cada um. As falas que qualquer personagem pode dizer têm aqui a versão dele: o texto igual ao de cima, => e o que ele diz.
 # Antes de mudar, leia o arquivo dele em personagens/. A Billie tem também a versão dela das perguntas dos trios.
@@ -3882,3 +4232,64 @@ Acabou a pausa. Quando quiser, começa de novo! => Acabou a pausa. Aperta o bot�
 Acabou! Agora descanse um pouco. => Acabou! Liso, liso, liso! Agora deixa esfriar.
 Ciclo completo! Descanse {0} minutos. => Ciclo completo e não travou! {0} minutos de ventoinha no máximo!
 Acabou! Descanse {0} minutos. => Acabou! {0} minutos desligado. Só não puxa da tomada!
+
+= voz Ana Jords
+Qual é o lanche perfeito? => Então, qual é o lanche de vocês? O meu tá marcado pras dez.
+O que vocês fariam com um dia livre? => Um dia sem nada na agenda. O que vocês fariam? Com horário, tá?
+Do que vocês têm medo? => Do que vocês têm medo? O meu vibra no bolso.
+Quem ronca mais aqui? => Quem ronca aqui? É pra eu escolher o fone.
+Qual é o maior talento de vocês? => No que vocês são bons? Uma coisa só, tá? Sem lista.
+E se a gente montasse uma banda? => E se a gente montasse uma banda? Ensaio às sete. Da manhã, né?
+Como vocês acordam de manhã? => Quantos alarmes vocês precisam pra levantar? Sem mentir, tá?
+Que poder falta para vocês? => Que poder falta pra vocês? Acordar cedo conta como poder.
+Quem lava a louça hoje? => De quem é a louça hoje? Eu fiz uma tabela. Alguém usou de guardanapo.
+Como se ganha uma briga? => Como se ganha uma briga? Eu silencio a conversa.
+O que vocês levariam para uma ilha deserta? => Ilha deserta, seis meses. O que vocês levam? A minha mala tá pronta.
+Qual é o segredo do cabelo de vocês? => Qual é a rotina do cabelo de vocês? Quantos passos?
+E se o computador travar com a gente aqui dentro? => E se travar tudo com a gente aqui? Alguém anotou onde parou?
+Vocês notaram que tem alguém olhando a gente? => Tem alguém olhando a gente. Isso é pausa ou é fuga, hein?
+Se vocês pudessem repetir um dia, qual seria? => Se desse pra repetir um dia, qual seria? Eu tenho todos anotados.
+Foi você que pisou no meu pé! => Você pisou no meu pé. Às nove e doze. Tá anotado!
+Pisei, e piso de novo! => Pisei! E você tava fora da sua faixa, tá?
+Tá bom... empate? => Enfim, empate. E três minutos perdidos.
+Devolve isso aqui! => Devolve o meu planner! HOJE TÁ AÍ DENTRO!
+Só se me alcançar! => Só se me alcançar! Eu corro todo dia, tá?
+Cansei. Pode ficar. => Bom, fica. Eu tenho cópia.
+Quem chegar por último paga o lanche! => O último paga o lanche. Cinco, quatro, três...
+Já estou na frente! => Passei! Eu comecei antes, né?
+Ganhei! Quero batata grande. => Ganhei. Batata grande. Recompensa pode, tá?
+Puxa com vontade! => Puxa! Um pouco de cada vez!
+Estou puxando! => Tô puxando! Constância! CONSTÂNCIA!
+Quem trouxe essa corda velha? => Quem guardou essa corda sem etiqueta?
+Lembra do nosso toque secreto? => Lembra do nosso toque? São três passos.
+Claro! Agora gira! => Lembro. Página doze. Agora gira!
+Cada vez melhor! => Cada dia um por cento melhor, né?
+Quem comeu o meu lanche?! => Cadê o meu lanche?! Ele tinha NOME e HORÁRIO!
+Eu é que não fui! => Não fui eu! O meu é só às quatro!
+Nem eu... => Nem eu. Tô de fone desde cedo.
+Ih. Eu que comi. => Ih. Fui eu. Tá anotado aqui: "comi".
+Torre humana! Subam! => Torre humana. Primeiro a base, tá? Sobe!
+Que vista! => Daqui eu vejo a semana inteira!
+Por que eu fui parar no topo? => Por que quem planejou foi parar no topo?
+Quase encostamos no teto! => Quase no teto. Amanhã a gente ganha mais um centímetro.
+Trenzinho! Todo mundo atrás! => Trenzinho! Sai no horário, tá? Quem perdeu, perdeu!
+Piuí! => Piuí! Nove e meia em ponto!
+Mais uma volta! => Mais uma volta! É a última. Eu disse isso na outra, né?
+Próxima estação: a geladeira. => Próxima parada: geladeira. Dois minutos, hein?
+Me dá essa bola! => Dá essa bola! Eu parei uma tarefa por isso!
+Pega! Quase! => Pega! Ih. Faltou foco, né?
+Que persistência! => Não desistiu ainda. Olha aí, gente: constância.
+Agora outra pessoa fica no meio! => Bom, troca quem tá no meio. Dez minutos cada, tá?
+Alguém aí tem bom equilíbrio? => Quem aqui tem equilíbrio? Vida e trabalho não conta.
+Opa, opa, opa! => Opa, opa! Isso não tava no plano!
+Quem foi?! => Quem foi?! Eu tô fazendo a ata!
+Foi o vento. => Foi o vento. Vou pôr na ata: vento.
+Clique em mim! Para estudar: botão direito, Começar foco. => Clica em mim, tá? Botão direito, Começar foco. É um passo só.
+Para, que vergonha! => Para, vai! Eu tava séria até agora!
+Hora de descansar! => Bom, pausa. Levanta, bebe água e nada de tela, tá?
+Bora estudar! => Então. Celular longe e uma tarefa só. Vamos?
+Acabou a pausa. Bora voltar! => Acabou a pausa. Não espera a vontade, ela atrasa.
+Acabou a pausa. Quando quiser, começa de novo! => A pausa acabou. Começa quando quiser. Mas hoje, tá?
+Acabou! Agora descanse um pouco. => Acabou! Risca da lista. Essa é a melhor parte, né?
+Ciclo completo! Descanse {0} minutos. => Ciclo completo! {0} minutos de pausa. Você passou uns 99%, tá?
+Acabou! Descanse {0} minutos. => Acabou! {0} minutos longe da tela. De TODAS as telas.

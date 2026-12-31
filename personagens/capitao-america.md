@@ -63,6 +63,7 @@ Feição firme, não fofa: olho menor em abertura inclinada, sobrancelha como vi
 - **Sam:** os dois acordaram no dia errado. Com ela, treina a dança que ficou devendo.
 - **Olivia Rodrigo:** ouve cada drama como se fosse relatório de missão e responde com carinho.
 - **1155 do ET:** ouviu que é dos anos 40 e roda liso, e agradeceu. Não deixa ninguém chamar máquina velha de lixo.
+- **Ana Jords:** acha que ela acorda tarde, às cinco. Gosta da disciplina e entregou o celular agradecendo.
 - **Em trio.** Com o Homem de Ferro e o Thor: quase ergue o martelo e fala disso com modéstia.
 - **Em trio.** Com o Leon e o Johnny: três soldados que se entendem. Uma aranha pequena derruba a pose.
 

@@ -85,7 +85,7 @@ Nos **trios**, os grupos com ele se formam sozinhos, desde que existam:
 
 Se ele combina muito com dois personagens, vale uma cena exclusiva desse trio.
 
-**Tamanho do trabalho.** Sendo N os personagens que já existem: 10 × N interações escritas, mais 10 com ele mesmo, 4 × N reações em trio e 4 × N reações aos bordões. O Tony conta como dois, por causa das duas formas. Com 15, são 160 interações e 120 reações.
+**Tamanho do trabalho.** Sendo N os personagens que já existem: 10 × N interações escritas, mais 10 com ele mesmo, 4 × N reações em trio e 4 × N reações aos bordões. O Tony conta como dois, por causa das duas formas. Com 16, são 170 interações e 128 reações.
 
 ## 6. Limites
 
@@ -99,7 +99,7 @@ Se ele combina muito com dois personagens, vale uma cena exclusiva desse trio.
 ## 7. Só está pronto quando
 
 - [ ] `codigo/compilar.ps1` não acusa nada faltando
-- [ ] os testes da ferramenta de fotos passam: `conferir`, `puxar`, `jogar`, `bater`, `trios`, `dia`, `rolar` e `vivo` com ele na tela
+- [ ] os testes da ferramenta de fotos passam: `conferir`, `puxar`, `jogar`, `bater`, `trios`, `dia` e `vivo`. O `rolar` aparece na tela: só se a rolagem mudou, e combinando antes
 - [ ] ele aparece no menu e em Meus trios, e o menu continua cabendo na tela
 - [ ] `ferramentas/documentos.ps1` não acusa nada: PROJETO, README, AVISO, REGRA, `personagens.png` e as tabelas, as contas e o histórico do guia estão atualizados
 - [ ] o CHANGELOG anuncia o personagem, e o README diz o jeito dele em uma linha

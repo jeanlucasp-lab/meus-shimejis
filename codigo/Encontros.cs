@@ -547,13 +547,13 @@ public static partial class Roteiro
         { "fone", (t, s) => { t.Linha("M-13,4 C-14,-18 14,-18 13,4", "#17131A", 5); t.Linha("M-13,4 C-14,-18 14,-18 13,4", "#7ED63C", 2.4); t.Forma("M-18,0 L-10,0 L-10,13 L-18,13 Z M10,0 L18,0 L18,13 L10,13 Z", "#2B2730", 1.8); } },
         { "maca", (t, s) => { t.Forma("M0,-6 C-8,-13 -16,-4 -11,6 C-8,13 -3,12 0,10 C3,12 8,13 11,6 C16,-4 8,-13 0,-6 Z", "#D8343F", 2); t.Linha("M0,-6 C0,-10 2,-13 4,-14", "#5E3E2A", 2); t.Lisa("M2,-10 C6,-15 12,-13 12,-11 C8,-8 4,-8 2,-10 Z", "#6DBB52"); } },
         { "manopla", (t, s) => { t.Forma("M22,-9 L-2,-8 L-2,8 L22,9 Z", "#C8202B"); t.Forma("M6,-9 L-1,-9 L-1,9 L6,9 Z", "#F0B93A", 1.6); t.Forma("M-2,-8 C-10,-10 -14,-7 -22,-7 C-25,-6 -25,-3 -22,-2.6 C-26,0 -25,3 -22,3 C-23,6 -21,7.6 -18,7 C-12,9 -6,9 -2,8 Z", "#C8202B"); t.Bola(-10, 0, 4, "#E9FDFF", 1.4); } },
-        { "lampiao", Personagem.Lampiao }, { "megafone", Personagem.Megafone }, { "placa", Personagem.PlacaDeVideo }, { "memoria", Personagem.Memoria },
+        { "lampiao", Personagem.Lampiao }, { "megafone", Personagem.Megafone }, { "placa", Personagem.PlacaDeVideo }, { "memoria", Personagem.Memoria }, { "planner", Personagem.Planner },
         { "lanterna", (t, s) => { t.Lisa("M-16,-7 L-54,-20 L-54,20 L-16,7 Z", "#60FFF0A0"); t.Forma("M-7,-4.5 L14,-4.5 L14,4.5 L-7,4.5 Z", "#4A4F5C", 1.9); t.Forma("M-16,-8 L-7,-5 L-7,5 L-16,8 Z", "#7E8798", 1.9); t.Lisa("M-16,-6 L-14,-5.4 L-14,5.4 L-16,6 Z", "#FFF6C8"); t.Linha("M2,-4.4 L6,-4.4", "#E8506A", 2.4); } },
         { "lata", (t, s) => { t.Forma("M-8,-13 L8,-13 L9,-10 L9,10 L8,13 L-8,13 L-9,10 L-9,-10 Z", "#C8202B", 1.9); t.Lisa("M-9,-3 L9,-7 L9,-1 L-9,3 Z", "#FFFFFF"); t.Linha("M-6,-10.6 L6,-10.6", "#F2A0A6", 1.4); } },
         { "aranha", (t, s) => { t.Linha("M-6,-4 C-14,-12 -18,-6 -19,2 M-7,0 C-14,-4 -17,4 -16,9 M6,-4 C14,-12 18,-6 19,2 M7,0 C14,-4 17,4 16,9", "#2B2028", 2); t.Bola(0, 0, 9, "#4A4452", 2); t.Bola(-3.4, 1, 3, "#FFFFFF", 1); t.Bola(3.4, 1, 3, "#FFFFFF", 1); t.Oval(-3, 1.5, 1.3, 1.6, Tela.Cor("#2B2028")); t.Oval(3, 1.5, 1.3, 1.6, Tela.Cor("#2B2028")); } }
     };
 
-    static readonly string[] ServeParaTrio = { "portal", "sincronia", "holograma", "oficina", "manopla", "explosao", "contra", "infinito", "monstro", "show", "levita", "gelatina", "brinde", "abraco", "espelho", "danca", "selfie", "berro", "adesivos", "sucata", "ventoinha" };
+    static readonly string[] ServeParaTrio = { "portal", "sincronia", "holograma", "oficina", "manopla", "explosao", "contra", "infinito", "monstro", "show", "levita", "gelatina", "brinde", "abraco", "espelho", "danca", "selfie", "berro", "adesivos", "sucata", "ventoinha", "caverna", "castigo" };
     static readonly string[] Jeitos = { "forte", "aperta", "calma", "zumbi", "robo", "maldicao", "fantasma", "armadura" }; // no lugar do objeto, o jeito da cena
 
     static Papel Faz(string gesto, int cara, double x = double.NaN, string coisa = null) { return new Papel { Pose = Estado.Mania, Gesto = gesto, Cara = cara, X = x, Objeto = coisa == null ? null : gesto == "ergue" && (coisa == "varinha" || coisa == "guitarra" || coisa == "caneca") ? (t, s) => t.Em(new Matrix(-1, 0, 0, 1, 0, 0), () => Coisas[coisa](t, s)) : Coisas[coisa] }; } // na mão de trás, o que é comprido aponta para fora, e não para o rosto
@@ -814,6 +814,25 @@ public static partial class Roteiro
             c.Ato(0.8, Juntos(liga(2), Estouro(-v * 50, -190, "VRUUUM!")), i => i == 0 ? Faz("bone", Encantado) : Voa(casa[i] + v * 112, 96, v * 540)),
             c.Ato(1.2, Juntos(liga(0), Zonzo(c, 1, 2)), i => i == 0 ? Fica(Estado.Vergonha, Surpreso) : Tomba()),
             c.Ato(0.7, null, i => i == 0 ? Fica(Estado.Acenando, Feliz) : Corre(casa[i], Surpreso)) }; } },
+
+        // ---------- da Ana Jords ----------
+
+        // A caverna desce em cima de todo mundo. Lá dentro, só os olhos e os dias passando; na saída, ela terminou a lista e os outros não aguentam mais.
+        { "caverna", c => { Func<double, Action<Tela, double>> pedra = sobe => (t, s) => { double q = Math.Min(1, s / 0.55); Caverna(t, 0, -(sobe < 0 ? Desce(s) : q * q * sobe), c.Trio ? 292 : 206, 262, c.Relogio, c.Onde.Select(o => o.X).ToArray()); }; return new[] {
+            c.Ato(0.8, pedra(-1), i => Fica(Parado, i == 0 ? Fechado : Surpreso, c.Casa(i))),
+            c.Com(c.Ato(1.5, Juntos(pedra(0), Estouro(0, -262, "BUM!")), i => Fica(Parado, Normal)), 1),
+            c.Ato(1.9, Juntos(pedra(0), (t, s) => Letreiro(t, 0, -46, "DIA " + new[] { 1, 30, 90, 180 }[Math.Min(3, (int)(s / 0.45))], 34, "#FFB65C")), i => Fica(Parado, Normal)),
+            c.Ato(0.7, pedra(480), i => i == 0 ? Faz("ergue", Feliz, double.NaN, "planner") : Fica(Caiu, Tonto)),
+            c.Ato(1.2, Zonzo(c, 1, 2), i => i == 0 ? Faz("ergue", Encantado, double.NaN, "planner") : Fica(Estado.Sentado, Tonto)) }; } },
+
+        // Os celulares voam para a caixa com cadeado. Os outros tentam abrir, caem para trás e acabam lendo.
+        { "castigo", c => { double meio = c.Trio ? 84 : 0, ela = meio + 108; double[] casa = { ela, meio - 108, meio - 226 }; Func<Papel, Papel> dir = p => { p.Olha = 1; return p; }; Func<double, double, Action<Tela, double>> caixa = (treme, aberta) => (t, s) => Castigo(t, meio, Math.Sin(s * 40) * treme, aberta); return new[] {
+            c.Ato(1.1, caixa(0, 1), i => i == 0 ? Faz("aponta", Normal, casa[0]) : dir(Faz("brinda", Feliz, casa[i], "celular"))),
+            c.Com(c.Ato(1.2, (t, s) => { Castigo(t, meio, 0, 1 - Math.Min(1, Math.Max(0, s - 0.8) * 5)); for (int i = 1; i < c.Quem.Length; i++) { double q = Math.Min(1, s / 0.7), x = casa[i] + 40; if (q < 1) Em(t, x + (meio - x) * q, -84 + q * 34 - Math.Sin(q * Math.PI) * 110, q * 720, 1, () => Coisas["celular"](t, s)); } }, i => i == 0 ? Faz("ergue", Feliz) : dir(Faz("assusta", Susto))), 1),
+            c.Ato(1.3, caixa(2.4, 0), i => i == 0 ? Fica(Parado, Normal) : dir(Faz("puxa", Bravo, meio - (i == 1 ? 66 : 150)))),
+            c.Ato(0.6, Juntos(caixa(0, 0), Estouro(meio, -110, "CLAC!")), i => i == 0 ? Fica(Parado, Sapeca) : dir(Voa(casa[i], 40, 0))),
+            c.Ato(0.9, Juntos(caixa(0, 0), Zonzo(c, 1, 2)), i => i == 0 ? Fica(Parado, Feliz) : dir(Tomba())),
+            c.Ato(1.7, caixa(0, 0), i => i == 0 ? Fica(Estado.Acenando, Feliz) : dir(Fica(Estado.Lendo, i == 1 ? Normal : Surpreso))) }; } },
 
         // ---------- de um com ele mesmo ----------
 

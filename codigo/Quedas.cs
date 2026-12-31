@@ -102,6 +102,12 @@ public static partial class Roteiro
                 new Passo { Pose = Estado.Caiu, Cara = Tonto, Palco = Estrelinhas, Dura = 1.2 },
                 new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Encantado, Objeto = Personagem.PlacaDeVideo, Dura = 3 } },
             Falas = new[] { "Deu gap. Mas a placa tá girando! TÁ GIRANDO!", "Caí de costas pra salvar a placa. Faria de novo.", "Teste de queda feito. Perdi uns quarenta FPS." } } },
+        { "Ana Jords", new Queda { Quiques = 1, // cai lendo, sem pressa, e risca a queda da lista
+            NoAr = new Passo { Pose = Estado.Mania, Gesto = "abraco", Cara = Surpreso, Objeto = PlannerNoPeito },
+            Chao = new[] {
+                new Passo { Pose = Estado.Caiu, Cara = Tonto, Palco = Estrelinhas, Dura = 1.2 },
+                new Passo { Pose = Estado.Mania, Gesto = "toque", Cara = Normal, Palco = NaLista(3), Dura = 3 } },
+            Falas = new[] { "Eu cansei disso. Vou riscar da lista: cair.", "Caí, levantei, anotei. Três passos, tá?", "Não é sobre não cair, é sobre cair menos amanhã." } } },
     };
 
     // O escudo deitado, embaixo dos pés.

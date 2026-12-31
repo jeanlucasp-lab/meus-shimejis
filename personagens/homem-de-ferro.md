@@ -60,6 +60,7 @@ O que mais faz sozinho: voar (32%), as cenas dele (18%), andar (14%), o gesto de
 - **Tony Stark:** é ele mesmo sem a armadura. Um chama o outro de embalagem, e é o Tony quem conserta a junta que faz barulho.
 - **Olivia Rodrigo:** pediu uma armadura roxa. Ele disse não e já tem três desenhos prontos.
 - **1155 do ET:** tem pena do computador dele e respeito pelo que ele faz com um clipe. As peças que somem da armadura aparecem no lote dele.
+- **Ana Jords:** fez a primeira armadura numa caverna, e ela trata isso como exemplo de foco. Responde que não foi escolha.
 - **Em trio.** Com o Capitão e o Thor: quer erguer o martelo com jatos e culpa o protótipo.
 
 ## Como reage

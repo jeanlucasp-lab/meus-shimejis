@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Linq;
 using System.Windows;
 using System.Windows.Media;
 using Tela = Personagem.Tela;
@@ -264,9 +265,84 @@ public static partial class Roteiro
                 new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Servidor, me vê um café.", Palco = NaBancada(1), Dura = 2.6 },
                 new Passo { Pose = Estado.Parado, Cara = Fechado, Fala = "...", Palco = NaBancada(2), Dura = 1.8 },
                 new Passo { Pose = Estado.Vergonha, Cara = Sapeca, Fala = "Faz de tudo. Menos servir.", Palco = NaBancada(2), Dura = 3.2 } } } },
+
+        { "Ana Jords", new[] {
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "fala", Cara = Normal, Fala = "Então. Vou entrar no modo caverna.", Dura = 2.8 },
+                new Passo { Pose = Estado.Parado, Cara = Fechado, Palco = NaCaverna(true), Dura = 1.6 },
+                new Passo { Pose = Estado.Parado, Cara = Fechado, Fala = "Seis meses. Sem distração nenhuma.", Palco = NaCaverna(false), Dura = 3 },
+                new Passo { Pose = Estado.Parado, Cara = Fechado, Fala = "...Esqueci de carregar o fone.", Palco = NaCaverna(false), Dura = 3 } },
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "brinda", Cara = Normal, Fala = "Celular no outro cômodo. Simples, tá?", Objeto = Personagem.CelularLonge, Dura = 2.8 },
+                new Passo { Pose = Estado.Mania, Gesto = "joga", Cara = Feliz, Palco = Foge, Dura = 1.3 },
+                new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Bom... qual cômodo?", Dura = 2.4 },
+                new Passo { Pose = Estado.Engatinhando, Cara = Surpreso, Fala = "Alguém me liga? Tá no silencioso.", Dura = 3.2 } },
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Feliz, Fala = "Esse é o meu segundo cérebro.", Objeto = Personagem.Planner, Dura = 2.8 },
+                new Passo { Pose = Estado.Lendo, Cara = Normal, Fala = "Ele lembra de tudo por mim.", Dura = 2.6 },
+                new Passo { Pose = Estado.Vergonha, Cara = Surpreso, Fala = "O primeiro só precisa lembrar de abrir.", Dura = 3.2 } },
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Normal, Fala = "Três itens no dia. Só três, tá?", Palco = NaLista(0), Dura = 2.8 },
+                new Passo { Pose = Estado.Mania, Gesto = "toque", Cara = Feliz, Fala = "Acordar. Feito.", Palco = NaLista(1), Dura = 2.2 },
+                new Passo { Pose = Estado.Mania, Gesto = "toque", Cara = Feliz, Fala = "Escrever a lista. Feito.", Palco = NaLista(2), Dura = 2.4 },
+                new Passo { Pose = Estado.Acenando, Cara = Sapeca, Fala = "Dois terços do dia, e nem tomei café.", Palco = NaLista(2), Dura = 3.2 } },
+            new[] {
+                new Passo { Pose = Estado.Sentado, Cara = Fechado, Fala = "Uma hora em silêncio. Valendo.", Dura = 3 },
+                new Passo { Pose = Estado.Sentado, Cara = Fechado, Fala = "...", Dura = 2 },
+                new Passo { Pose = Estado.Sentado, Cara = Sapeca, Fala = "Já foi uma hora, né?", Dura = 2.2 },
+                new Passo { Pose = Estado.Vergonha, Cara = Surpreso, Fala = "Doze segundos. Anotado. Amanhã, treze.", Dura = 3.4 } } } },
     };
 
     // ---------- coisas de cena ----------
+
+    static Action<Tela, double> NaCaverna(bool chega) { return (t, s) => Caverna(t, 122, 289 - (chega ? Desce(s) : 0), 112, 246, s, 116); }
+    static void PlannerNoPeito(Tela t, double s) { t.Em(6, 32, -16, 0.92, () => Personagem.Planner(t, s)); } // embaixo do queixo, para não tapar o rosto
+    static Action<Tela, double> NaLista(int feitos) { return (t, s) => Lista(t, 6, 289, s, feitos); }
+    static double Desce(double s) { double q = Math.Min(1, Math.Max(0, s - 0.35) / 0.4); return 460 * (1 - q * q); } // quanto falta para a pedra chegar ao chão
+    static void Foge(Tela t, double s) { double q = Math.Max(0, s - 0.25) / 0.6; if (s > 0.25 && q < 1) Em(t, 74 - q * 150, 208 - Math.Sin(q * Math.PI * 0.8) * 110, -q * 700, 1, () => Personagem.CelularLonge(t, s)); }
+
+    // A caverna da Ana Jords, com o meio da entrada em x e o chão em y. Lá dentro só aparecem os olhos, um par em cada x de olhos.
+    static void Caverna(Tela t, double x, double y, double meia, double alto, double s, params double[] olhos)
+    {
+        Func<string, double[], string> forma = (molde, n) => G(molde, n.Select((v, i) => (object)(i % 2 == 0 ? x + v * meia : y - v * alto)).ToArray());
+        string pedra = forma("M{0:0.#},{1:0.#} C{2:0.#},{3:0.#} {4:0.#},{5:0.#} {6:0.#},{7:0.#} C{8:0.#},{9:0.#} {10:0.#},{11:0.#} {12:0.#},{13:0.#} C{14:0.#},{15:0.#} {16:0.#},{17:0.#} {18:0.#},{19:0.#} C{20:0.#},{21:0.#} {22:0.#},{23:0.#} {24:0.#},{25:0.#} Z",
+            new[] { -1, 0, -1.04, 0.36, -0.98, 0.6, -0.8, 0.72, -0.7, 0.96, -0.3, 1.02, -0.06, 0.95, 0.3, 1.06, 0.68, 0.94, 0.78, 0.72, 0.98, 0.62, 1.04, 0.3, 1, 0 });
+        string boca = forma("M{0:0.#},{1:0.#} C{2:0.#},{3:0.#} {4:0.#},{5:0.#} {6:0.#},{7:0.#} C{8:0.#},{9:0.#} {10:0.#},{11:0.#} {12:0.#},{13:0.#} Z", new[] { -0.82, 0, -0.86, 0.5, -0.5, 0.83, 0, 0.83, 0.5, 0.83, 0.86, 0.5, 0.82, 0 });
+        t.Forma(pedra, "#77707E", 3);
+        t.Dentro(pedra, d => { d.Pincel(forma("M{0:0.#},{1:0.#} C{2:0.#},{3:0.#} {4:0.#},{5:0.#} {6:0.#},{7:0.#}", new[] { -0.86, 0.7, -0.66, 0.92, -0.3, 0.97, -0.06, 0.91 }), "#A19AA8", 7); d.Pincel(forma("M{0:0.#},{1:0.#} C{2:0.#},{3:0.#} {4:0.#},{5:0.#} {6:0.#},{7:0.#}", new[] { 0.7, 0.88, 0.86, 0.64, 0.98, 0.4, 0.98, 0 }), "#57515E", 9); });
+        t.Linha(forma("M{0:0.#},{1:0.#} L{2:0.#},{3:0.#} L{4:0.#},{5:0.#} M{6:0.#},{7:0.#} L{8:0.#},{9:0.#}", new[] { -0.6, 0.86, -0.52, 0.8, -0.56, 0.75, 0.46, 0.93, 0.52, 0.86 }), "#4A4550", 2.4);
+        t.Forma(boca, "#15141D", 2.6);
+        t.Dentro(boca, d => { foreach (double k in new[] { -0.4, -0.16, 0.12, 0.38 }) d.Lisa(G("M{0:0.#},{2:0.#} L{1:0.#},{3:0.#} L{4:0.#},{2:0.#} Z", x + (k - 0.07) * meia, x + k * meia, y - alto * 0.86, y - alto * (Math.Abs(k) > 0.3 ? 0.62 : 0.72), x + (k + 0.07) * meia), "#57515E"); });
+        for (int i = 0; i < olhos.Length; i++)
+        {
+            double pisca = (s + i * 0.7) % 2.1 < 0.14 ? 0.12 : 1;
+            foreach (int l in new[] { -1, 1 }) { t.Oval(olhos[i] + l * 15, y - 132, 10, 12 * pisca, Tela.Cor("#FFFFFF")); if (pisca == 1) t.Oval(olhos[i] + l * 15 + Math.Sin(s * 2 + i) * 3, y - 131, 4.6, 6, Tela.Cor("#15141D")); }
+        }
+    }
+
+    // A lista de três itens, em pé no chão. feitos: quantos já têm o visto; o último é riscado na hora.
+    static void Lista(Tela t, double x, double y, double s, int feitos)
+    {
+        t.Linha(G("M{0:0.#},{1:0.#} L{2:0.#},{3:0.#} M{4:0.#},{1:0.#} L{5:0.#},{3:0.#}", x - 18, y - 30, x - 28, y, x + 18, x + 28), "#8A5A3A", 5);
+        t.Forma(G("M{0:0.#},{1:0.#} L{2:0.#},{1:0.#} L{2:0.#},{3:0.#} L{0:0.#},{3:0.#} Z", x - 42, y - 128, x + 42, y - 22), "#30313A", 2.6); t.Lisa(G("M{0:0.#},{1:0.#} L{2:0.#},{1:0.#} L{2:0.#},{3:0.#} L{0:0.#},{3:0.#} Z", x - 36, y - 120, x + 36, y - 28), "#FBF6EA");
+        for (int i = 0; i < 3; i++)
+        {
+            double linha = y - 104 + i * 30, q = i < feitos - 1 ? 1 : i == feitos - 1 ? Math.Min(1, Math.Max(0, s - 0.4) * 5) : 0;
+            t.Bola(x - 22, linha, 8.4, q > 0 ? "#F0913F" : "#FFFFFF", 1.8); t.Linha(G("M{0:0.#},{1:0.#} L{2:0.#},{1:0.#}", x - 6, linha, x + (i == 1 ? 28 : 20)), q > 0 ? "#C9C0AE" : "#6B6470", 4);
+            if (q > 0) Em(t, x - 22, linha, 0, q * (1 + 0.5 * (1 - q)), () => t.Linha("M-4.4,0.2 L-1.2,3.8 L5,-4", "#FFFFFF", 2.8));
+        }
+    }
+
+    // A caixa em que os celulares ficam de castigo. aberta: de 0 a 1.
+    static void Castigo(Tela t, double x, double treme, double aberta)
+    {
+        Em(t, x + treme, 0, treme, 1, () =>
+        {
+            t.Forma("M-40,-50 L40,-50 L38,0 L-38,0 Z", "#D98A45", 2.6); t.Lisa("M-38.6,-12 L38.6,-12 L37,-1.4 L-37,-1.4 Z", "#B56C30"); t.Linha("M-24,-49 L-23,-2 M24,-49 L23,-2", "#8A4E22", 3);
+            Em(t, 42, -50, aberta * 105, 1, () => { t.Forma("M-85,-13 L1,-13 L1,1 L-85,1 Z", "#F0A860", 2.6); });
+            if (aberta < 0.1) { t.Linha("M-7,-42 C-7,-54 7,-54 7,-42", "#5E6678", 4); t.Forma("M-12,-43 L12,-43 L12,-24 L-12,-24 Z", "#F2C53D", 2); t.Bola(0, -35, 2.8, "#4A3A20", 0.5); }
+        });
+    }
 
     static Action<Tela, double> NaBancada(int estado) { return (t, s) => Sucata(t, 12, 289, s, estado); }
 
