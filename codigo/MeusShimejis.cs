@@ -118,12 +118,33 @@ public class MeusShimejis : Window
         if (Instalar.Garantir()) return; // cópia baixada solta: instala sem janela e abre a instalada
         bool meu;
         var trava = new Mutex(true, "MeusShimejis", out meu);
-        if (!meu && a.Length > 0 && a[0] == "--trocar") meu = trava.WaitOne(TimeSpan.FromSeconds(15)); // troca de versão: espera a anterior fechar e assume o lugar dela
-        if (!meu) return; // já há um aberto
+        if (a.Length > 0 && a[0] == "--trocar") herdado = a.Skip(1).ToArray();
+        if (!meu && herdado == null) return; // já há um aberto
         // Janela pequena e transparente gasta menos sem a placa de vídeo.
         RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;
-        new Application().Run(new MeusShimejis());
-        trava.ReleaseMutex();
+        var janela = new MeusShimejis();
+        // Troca de versão: a antiga só fecha depois que esta já está desenhada no lugar dela.
+        if (herdado != null) janela.ContentRendered += delegate
+        {
+            janela.Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() =>
+            {
+                Troca.Set();
+                try { meu = meu || trava.WaitOne(TimeSpan.FromSeconds(15)); } catch (AbandonedMutexException) { meu = true; }
+                if (!meu) Application.Current.Shutdown(); // a antiga desistiu de esperar e continuou
+            }));
+        };
+        new Application().Run(janela);
+        if (meu) trava.ReleaseMutex();
+    }
+
+    static string[] herdado; // na troca de versão: esquerda, alto e lado de cada um que estava na tela
+    static readonly EventWaitHandle Troca = new EventWaitHandle(false, EventResetMode.AutoReset, "MeusShimejisTroca"); // a nova avisa que já apareceu
+
+    void Herdar(int vez)
+    {
+        int x, y, l;
+        if (herdado == null || vez * 3 + 2 >= herdado.Length || !int.TryParse(herdado[vez * 3], out x) || !int.TryParse(herdado[vez * 3 + 1], out y) || !int.TryParse(herdado[vez * 3 + 2], out l)) return;
+        Left = x; Top = y; lado = l < 0 ? -1 : 1;
     }
 
     // Companhia: até dois bonecos que só passeiam. Relógio, sites e preferências ficam com o principal, que é o dono deles.
@@ -189,6 +210,7 @@ public class MeusShimejis : Window
         resta = TimeSpan.FromMinutes(minutos);
         Vestir(personagem);
         if (double.IsNaN(Left)) { Left = SystemParameters.WorkArea.Right - Width - 12; Top = SystemParameters.WorkArea.Bottom - Height; }
+        Herdar(dono == null ? 0 : dono.amigos.Length + 1);
 
         MouseLeftButtonDown += delegate
         {
@@ -220,8 +242,9 @@ public class MeusShimejis : Window
             new Thread(LerPedacos) { IsBackground = true }.Start();
             new Thread(seguidor.Rodar) { IsBackground = true }.Start();
             new Thread(() => Atualizacao.Vigiar(() => atualizar)) { IsBackground = true }.Start();
-            Falar("Clique em mim! Para estudar: botão direito, Começar foco.", 9);
+            if (herdado == null) Falar("Clique em mim! Para estudar: botão direito, Começar foco.", 9);
             foreach (Personagem salvo in Achar(string.Join(";", nomesSalvos)).ToArray()) Acompanhar(salvo);
+            herdado = new string[0]; // quem entrar depois aparece no lugar de sempre
         };
         Closed += delegate
         {
@@ -276,6 +299,7 @@ public class MeusShimejis : Window
     void Quadro()
     {
         DateTime agora = DateTime.Now;
+        if (renascer) { if (dono == null) PassarAVez(agora); return; } // parados, para a nova aparecer no mesmo lugar
         double passou = Math.Min(0.1, (agora - quadroAntes).TotalSeconds), t = agora.TimeOfDay.TotalSeconds;
         quadroAntes = agora;
 
@@ -1321,13 +1345,22 @@ public class MeusShimejis : Window
     // Abrir de novo zera o pomodoro e corta a cena: só vale sem foco nem pausa no meio, sem ninguém interagindo e sem menu aberto ou personagem na mão.
     bool PodeRenascer { get { return dono == null && fim == null && !descanso && feitas == 0 && resta == TimeSpan.FromMinutes(minutos) && encontro == null && Mouse.Captured == null; } }
 
+    static readonly Estado[] TrocaCalma = { Estado.Parado, Estado.Mesa, Estado.Andando, Estado.Correndo, Estado.Sentado }; // no ar, escalando ou dormindo, a troca daria na vista
+    static DateTime desiste, tenta;
+    void PassarAVez(DateTime agora)
+    {
+        if (Troca.WaitOne(0)) Close();
+        else if (agora > desiste) { renascer = false; tenta = agora.AddHours(1); } // a nova não apareceu: sigo com esta
+    }
+
     void AtualizarRelogio(DateTime agora)
     {
-        if (Atualizacao.Pronta && !renascer && PodeRenascer)
+        if (Atualizacao.Pronta && agora > tenta && PodeRenascer && Turma.All(q => TrocaCalma.Contains(q.estado)))
         {
-            try { Process.Start(new ProcessStartInfo(Assembly.GetExecutingAssembly().Location, "--trocar")); } // a nova espera esta fechar e aparece no mesmo lugar
-            catch { return; } // não consegui abrir a nova: fico com a atual e tento no próximo quadro
-            renascer = true; Salvar(); Dispatcher.BeginInvoke(new Action(Close));
+            Salvar(); Troca.Reset();
+            try { Process.Start(new ProcessStartInfo(Assembly.GetExecutingAssembly().Location, "--trocar " + string.Join(" ", Turma.Select(q => (int)q.Left + " " + (int)q.Top + " " + q.lado)))); }
+            catch (System.ComponentModel.Win32Exception) { tenta = agora.AddHours(1); return; } // não abriu: fico com esta
+            renascer = true; desiste = agora.AddSeconds(20);
         }
         if (fim != null && agora >= fim) { AcabarEtapa(agora); SystemSounds.Exclamation.Play(); }
         Comemorar(agora);
