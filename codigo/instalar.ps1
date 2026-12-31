@@ -1,12 +1,12 @@
 ﻿# Instala ou atualiza o Meus Shimejis neste usuário do Windows, sem pedir administrador. Com -Remover, desinstala; com -SemAbrir, não abre no fim.
-param([switch]$Remover, [switch]$SemAbrir)
+param([switch]$Remover, [switch]$SemAbrir, [string]$Origem = "$(Split-Path $PSScriptRoot)\MeusShimejis.exe")
 $ErrorActionPreference = 'Stop'
 $destino = "$env:LOCALAPPDATA\Programs\Meus Shimejis"
 $exe = "$destino\MeusShimejis.exe"
 $atalho = "$([Environment]::GetFolderPath('Programs'))\Meus Shimejis.lnk"
 $registro = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\MeusShimejis'
 
-Get-Process MeusShimejis -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process $_; [void]$_.WaitForExit(5000) }
+Get-Process MeusShimejis -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe } | ForEach-Object { Stop-Process $_; [void]$_.WaitForExit(5000) }
 
 if ($Remover) {
     'MeusShimejis.exe', 'MeusShimejis.exe.antigo', 'MeusShimejis.exe.novo', 'atualizacao.txt', 'preferencias.txt', 'sites.txt', 'vistas.txt', 'instalar.ps1' | ForEach-Object { "$destino\$_" } | Where-Object { Test-Path $_ } | Remove-Item
@@ -19,7 +19,8 @@ if ($Remover) {
 
 $projeto = Split-Path $PSScriptRoot
 [void](New-Item -ItemType Directory -Force $destino)
-Copy-Item "$projeto\MeusShimejis.exe", "$PSScriptRoot\instalar.ps1" $destino -Force
+Copy-Item $Origem $exe -Force
+Copy-Item "$PSScriptRoot\instalar.ps1" $destino -Force
 foreach ($ajuste in 'preferencias.txt', 'sites.txt') { # numa atualização, valem os ajustes de quem já usa
     if ((Test-Path "$projeto\$ajuste") -and -not (Test-Path "$destino\$ajuste")) { Copy-Item "$projeto\$ajuste" $destino }
 }
