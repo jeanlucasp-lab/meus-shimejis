@@ -32,7 +32,7 @@ Leia antes o [PROJETO](PROJETO.md), que tem as regras e as decisões, e a [REGRA
 | Resposta às perguntas dos trios | abaixo de cada linha `?` | 15 |
 | Voz nas falas que todos usam | bloco `= voz Nome` | 59 |
 
-São 13 pessoas, e uma delas tem duas formas. A próxima pede 15 duplas novas, contando ela com ela mesma (150 interações), e 56 reações: 28 às cenas comandadas e 28 aos bordões. É a parte mais longa, e é ela que dá vida a ele.
+São 14 pessoas, e uma delas tem duas formas. A próxima pede 16 duplas novas, contando ela com ela mesma (160 interações), e 60 reações: 30 às cenas comandadas e 30 aos bordões. É a parte mais longa, e é ela que dá vida a ele.
 
 ## Passo a passo
 
@@ -70,7 +70,7 @@ Copie a ficha de quem tem o corpo mais parecido e troque tudo o que identifica. 
 
 **Cabelo a partir de uma imagem.** Trace por cima dela, em vez de desenhar de olho: encaixe a imagem na medida da cabeça do jogo (olhos em 91,157 e 134,157), ponha uma grade por cima, anote cada ponta e cada vão e só então ligue os pontos. Poucos fios, saindo dos vãos entre as mechas; muitos fios paralelos deixam o cabelo estranho.
 
-**Cabelo em mechas soltas.** É o jeito mais realista, e o `Cabelo.cs` cuida do movimento. Usam: Thor, Johnny, Mahito, Sam, Billie, Ashley e Olivia. Personagem novo de cabelo comprido, no queixo ou preso já nasce assim. Cabelo curto ou espetado (Leon, Harry, Meliodas, Gojo e Tony) fica sem `Mechas`: a mecha precisa cair para se mexer bem. Para eles vale o **cabelo em pontas**, logo abaixo.
+**Cabelo em mechas soltas.** É o jeito mais realista, e o `Cabelo.cs` cuida do movimento. Usam: Thor, Johnny, Mahito, Sam, Billie, Ashley, Olivia e 1155 do ET, que tem boné (`Elmo`). Personagem novo de cabelo comprido, no queixo ou preso já nasce assim. Cabelo curto ou espetado (Leon, Harry, Meliodas, Gojo e Tony) fica sem `Mechas`: a mecha precisa cair para se mexer bem. Para eles vale o **cabelo em pontas**, logo abaixo.
 
 1. `Tras` fica só com a base parada, do tamanho da cabeça e **cobrindo os dois lados**: se um lado fica vazio, aparece fundo quando a mecha levanta. O comprimento são as mechas.
 2. `Mechas` tem uma linha por mecha: `Meio` são os pontos por onde passa o meio dela, da raiz à ponta e **sempre descendo**; `Largura` vai de 13 a 26; `Atras = true` passa por trás do corpo; `Peso` maior balança mais devagar.
@@ -139,6 +139,7 @@ Os que já existem:
 | Billie Eilish | arrasta o pé, ombro caído | 66 |
 | Ashley | passinho apressado, mãos perto do lenço, olhando em volta | 104 |
 | Olivia Rodrigo | bota pesada, cabeça marcando o ritmo | 98 |
+| 1155 do ET | solto e apressado, como quem esqueceu uma peça na outra mesa | 110 |
 
 A corrida usa os mesmos números, mais suaves.
 
@@ -165,6 +166,7 @@ Os olhos já seguem sozinhos quem fala, o caminho, o livro, quem passa perto e o
 | Billie Eilish | para baixo, no mundo dela |
 | Ashley | confere todos os cantos, depressa |
 | Olivia Rodrigo | para cima e para o lado, procurando a rima |
+| 1155 do ET | para baixo e para os lados, procurando parafuso |
 
 Quem tem olho próprio (`Olhar`) desenha em três camadas, conforme `t.Camada`: 0 é o fundo do olho e a boca, 1 é a íris, deslocada por `t.Mira`, e 2 são os cílios e o que fica por cima. Olho sem íris, como o do Homem de Ferro, é desenhado só na camada 0. Se esquecer, o olho sai desenhado três vezes.
 
@@ -188,6 +190,7 @@ Sozinho, cada um sorteia o próximo gesto com as próprias porcentagens (`Rotina
 | Tony Stark | 28 | 5 | 2 | 3 | 18 | 20 | 5 | 12 | 0 | 1 | 0 | 3 | 3 |
 | Ashley | 20 | 14 | 12 | 8 | 10 | 17 | 7 | 5 | 2 | 2 | 0 | 2 | 1 |
 | Olivia Rodrigo | 20 | 6 | 1 | 3 | 24 | 20 | 9 | 8 | 4 | 2 | 0 | 2 | 1 |
+| 1155 do ET | 18 | 7 | 6 | 4 | 22 | 20 | 9 | 3 | 3 | 2 | 0 | 4 | 2 |
 
 - A soma tem que dar 100. O `compilar.ps1` acusa quem não tem rotina, soma errada e quem voa sem poder voar.
 - A porcentagem é de **escolhas**, não de tempo: dormir dura de 15 a 30 segundos, e correr, uns 2.
@@ -260,6 +263,7 @@ No passo, `Esconde` é a altura abaixo da qual o corpo não aparece, para quem e
 | Billie Eilish | o moletom vira paraquedas |
 | Ashley | grita, cai e confere se o lampião quebrou |
 | Olivia Rodrigo | grita no megafone, abre um buraco no palco e termina o refrão |
+| 1155 do ET | abraça a placa de vídeo, cai e confere se ela ainda gira |
 
 ### Quando um cai em cima do outro
 
@@ -291,6 +295,7 @@ Fala com até 60 letras. Acrescente uma linha sobre isso também no `Para` dos p
 | Billie Eilish | não se mexe e dá nota 4 |
 | Ashley | corre de braços para cima, segura, e os dois acabam sentados |
 | Olivia Rodrigo | os dois caem, e ela cola um adesivo na testa de quem caiu |
+| 1155 do ET | estava testando um PC, que trava e pega fogo |
 
 ### Quando a página rola embaixo dele
 
@@ -322,6 +327,7 @@ Ele pode subir em caixas e painéis de uma janela. Se a página rola, ele perde 
 | Billie Eilish | senta |
 | Ashley | se agarra, gritando |
 | Olivia Rodrigo | canta no megafone |
+| 1155 do ET | segura o boné, contra o "vento" |
 
 ### Reações ao dia
 
@@ -351,6 +357,7 @@ A função `P(pose, rosto, segundos, gesto, objeto, frente, fundo)` monta cada p
 | Billie Eilish | deita ali mesmo | placa com nota 10 | estranha, calma |
 | Ashley | deixa o lampião aceso e fica de vigia | ergue o lampião, com confete | "até eu paro para respirar" |
 | Olivia Rodrigo | abre o diário | berra no megafone, com confete | promete uma música brava |
+| 1155 do ET | desliga o PC direito | ergue a placa de vídeo, com confete | "o chip é você" |
 
 ### 6. Cenas sozinho
 
@@ -402,6 +409,15 @@ O formato está no começo de `codigo/encontros.txt`. Leia o arquivo de personal
 |---|---|
 | `berro` | berra no megafone, o som empurra os outros, e no fim todos berram juntos |
 | `adesivos` | os adesivos voam da mão dela e ficam colados na testa e no peito de cada um até o fim |
+
+**Coreografias do 1155 do ET.** Servem para dupla e trio:
+
+| Coreografia | O que acontece |
+|---|---|
+| `sucata` | liga um PC velho: roda, trava, pega fogo e derruba todo mundo |
+| `ventoinha` | uma ventoinha de servidor, do tamanho de uma pessoa, sopra os outros para longe |
+
+O PC é `Sucata`, em `Cenas.cs`: 0 desligado, 1 rodando, 2 travado e 3 pegando fogo.
 
 `show megafone` é o show com o megafone no lugar do microfone. No trio, duas pessoas não podem comandar as mesmas coreografias: se a conferência mostrar `5-5-4-6`, troque uma.
 
@@ -473,9 +489,9 @@ Depois rode `ferramentas\fotos.exe` com um destes:
 | `cabelo pasta "Olivia Rodrigo" 1` | 342 fotos seguidas: anda, corre, freia, vira, cai e assenta |
 | `pegar` | desenha cada um pendurado pela peça dele, balançando e sacudido |
 | `puxar` | pega cada um com o mouse, nos três tamanhos e dos dois lados, e confere se a peça fica embaixo da seta e se as falas vêm na hora |
-| `jogar` | simula arremessos de todos e confere se a reação acaba |
+| `jogar` | simula arremessos de todos e confere se a reação acaba. Este, `trios` e `atualizar` gravam as preferências na pasta do `fotos.exe`: para rodar junto com outro, copie o `fotos.exe` para uma pasta só dele, senão aparece falha falsa |
 | `encontro batida "Thor+Leon" saida.png 8 0.5 8` | o segundo caindo em cima do primeiro; `batida:2` troca as falas |
-| `bater` | joga cada um em cima de todos, inclusive do igual, 2.128 vezes, e confere o fim; `bater 0`, `1`, `2` e `3` fazem um quarto cada e podem rodar juntos (1 minuto) |
+| `bater` | joga cada um em cima de todos, inclusive do igual, 2.445 vezes, e confere o fim; `bater 0`, `1`, `2` e `3` fazem um quarto cada e podem rodar juntos (4 minutos) |
 | `cena Thor noite saida.png 2 0.6 2 4.4` | o bocejo; com `festa`, a comemoração; com `rola`, o jeito de se firmar |
 | `rolar "Leon" saida.png` | abre uma página de teste no Edge, que rola sozinha, e confere se ele vai junto e cai no limite. Com `fixa`, usa uma caixa que não rola e arrasta a janela; com `fotos`, fotografa. Não mexa no mouse durante o teste (20 segundos) |
 | `maos saida.png 0.6 ergue:varinha aponta fala` | todos os personagens em cada gesto, com ou sem objeto, para achar braço torto |
@@ -486,7 +502,7 @@ Depois rode `ferramentas\fotos.exe` com um destes:
 | `atualizar` | um GitHub de mentira neste computador: confere que só troca o programa por versão mais nova e inteira, e que não abre de novo no meio do foco |
 | `conferir` | confere as falas, se alguém desliza parado numa cena, se os clarões cabem na janela e se o seguidor da rolagem acha quanto a caixa andou |
 | `cenas Mahito saida.png 0.6` | todos os passos de todas as cenas dele, mais a noite, a festa e a rolagem, em uma imagem só |
-| `cortes 0 4` | o que sai da janela em cada cena, virado para os dois lados; pular e quantos (1 minuto para os 14, em quatro partes). O desenho cabe de -60 a 320 na largura. Raio e fumaça que vêm de cima podem aparecer na lista |
+| `cortes 0 4` | o que sai da janela em cada cena, virado para os dois lados; pular e quantos (1 minuto para os 15, em quatro partes). O desenho cabe de -60 a 320 na largura. Raio e fumaça que vêm de cima podem aparecer na lista |
 | `baguncar 1 50` | mexe em tudo ao acaso por 50 segundos: pega, sacode, solta, cutuca e clica no menu, com o tempo acelerado. Acusa quem quebra, trava, fica pendurado ou sai da tela. O número é o sorteio: o mesmo número repete quase a mesma bagunça |
 | `custo` | quanto custa um quadro de cada um: contas, montagem e pintura |
 
@@ -506,6 +522,7 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
+- **31/12/2026: 1155 do ET na lista.** Cinco cenas, rotina, pegada, queda, batida, rolagem, dia, 150 interações, dois bordões e a reação dele às cenas e aos bordões de todos. Coreografias novas: `sucata` e `ventoinha`; poses e gestos novos: `examina` (parado), `aba` (pendurado pelo boné) e `bone` (segura o boné); objetos novos: `placa` e `memoria`. Boné com cabelo em mechas usa `Elmo`. O site não ganha personagem novo: o `documentos.ps1` confere só quem já está lá.
 - **31/12/2026: articulações.** Cada braço e cada perna passou a ter duas metades, desenhadas por `Parte`: a de cima, a mão ou o sapato, e a de baixo por cima. Por fora, a dobra faz ponta; por dentro, o contorno de baixo entra no de cima e vira vinco. Acima de 115 graus (`Fechada`), o antebraço passa na frente do braço. O ombro e o quadril que ficam sobre a roupa têm o contorno por baixo do tronco e só uma costura fina por cima (`nasce`). Com as duas mãos na frente, o braço de trás é desenhado primeiro. No gesto "come", os cotovelos apontam para baixo.
 - **31/12/2026: Elizabeth.** Três falas soltas e nove conversas do Meliodas citam a Elizabeth; a história dos dois está em `personagens/meliodas.md`.
 - **31/12/2026: caneca.** `Caneca` foi redesenhada: o ponto zero é a alça, na mão, e o corpo fica à frente (`CanecaAtras` para o gesto "ergue"). Gesto novo "bebe", em pé, que é a mania do Meliodas e vale na cena do Thor e no `brinde`, que com caneca abre mais espaço.

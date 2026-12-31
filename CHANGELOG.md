@@ -4,6 +4,7 @@ As mudanças que você percebe no programa, da mais nova para a mais antiga. O n
 
 ## 31 de dezembro de 2026
 
+- **Personagem novo: 1155 do ET.** O youtuber de hardware chegou com a placa de vídeo na mão. Ele liga PC de sucata, procura parafuso no chão, pergunta "rodou games?" de tudo e conversa com todos os outros. Está no menu, no grupo YouTube.
 - **Braços e pernas que dobram de verdade.** O cotovelo e o joelho agora têm ponta e vinco, e o ombro e o quadril saem do corpo, em todos os personagens. Quem come segura a comida sem esconder o rosto.
 - **Meliodas fala da Elizabeth.** Ela agora aparece nas falas soltas dele e em conversas com nove personagens, incluindo ele mesmo.
 - **Meliodas com a caneca.** Ela cobria o rosto dele. Agora é maior, ele segura pela alça e bebe em pé, com o rosto livre. O Thor e os brindes entre os personagens melhoraram junto.

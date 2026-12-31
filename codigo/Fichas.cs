@@ -646,7 +646,71 @@ public partial class Personagem
             NaCanela = (t, perto) => { t.Linha("M4,-7.4 L4,7.4", "#57505F", 1.6); t.Linha("M8,-4 L10,2 M10,-4 L8,2 M12,-4 L14,2 M14,-4 L12,2", "#E9C94A", 1); },
             Mania = "canta", Objeto = Megafone, CaraNaMania = Encantado, Efeito = Subindo(4, 168, 128, 62, (t, x, y) => Adesivo(t, x, y, 7, (int)(x + 900) / 7 % 4)),
             Arremesso = (t, s) => { for (int i = 0; i < 4; i++) Adesivo(t, -14 + i * 10, i % 2 * 10 - 4, 8, i); }, Humores = new[] { Normal, Sapeca, Encantado, Fechado },
-            Falas = new[] { "Bad idea, right? ...Vou fazer mesmo assim.", "Good 4 u! Sério. Mais ou menos.", "Déjà vu. Já fiquei parada aqui antes?", "Gente do céu, que vergonha. Pronto, rendeu música.", "Às vezes tem um buraco no palco. Acontece.", "FIZ BALIZA DE PRIMEIRA! Por favor, alguém filmou?!", "Esquece, esquece! Risca isso!", "Tem em roxo?", "Estou bem. Estou ótima. Cadê o meu caderno?", "Tô calma. Tô calmíssima. QUEM PEGOU MINHA CANETA?", "Tropecei. Tipo assim, com muita elegância.", "Eu tô passada. Não sei com o quê. Mas tô.", "Não é drama. Tá, é. Mas é um drama BOM.", "Escrevi três páginas sobre um pão de queijo." }, Bronca = "{0}?! Gente do céu. Bad idea, right? FECHA!" }
+            Falas = new[] { "Bad idea, right? ...Vou fazer mesmo assim.", "Good 4 u! Sério. Mais ou menos.", "Déjà vu. Já fiquei parada aqui antes?", "Gente do céu, que vergonha. Pronto, rendeu música.", "Às vezes tem um buraco no palco. Acontece.", "FIZ BALIZA DE PRIMEIRA! Por favor, alguém filmou?!", "Esquece, esquece! Risca isso!", "Tem em roxo?", "Estou bem. Estou ótima. Cadê o meu caderno?", "Tô calma. Tô calmíssima. QUEM PEGOU MINHA CANETA?", "Tropecei. Tipo assim, com muita elegância.", "Eu tô passada. Não sei com o quê. Mas tô.", "Não é drama. Tá, é. Mas é um drama BOM.", "Escrevi três páginas sobre um pão de queijo." }, Bronca = "{0}?! Gente do céu. Bad idea, right? FECHA!" },
+
+        new Personagem { Nome = "1155 do ET",
+            Andar = new Andar { Ritmo = 110, Passo = 17, Levanta = 9, Tronco = -4, Cabeca = -2, Sobe = 3.4, Ginga = 3, Aceno = 2.6, Bracos = 18, MaoAlta = 4 }, // solto e apressado: lembrou de uma peça na outra mesa
+            Olhada = new Rect(-0.9, 0.1, 1.8, 0.8), Demora = 2, // para baixo e para os lados, procurando o parafuso que caiu
+            Pose = "examina", SemOrelha = true, Largo = 1.08, Alto = 0.99, Perna = 0.95, Grosso = 1.06, FormaTronco = TroncoLargo, Olhao = 0.86, OlhoAlto = 0.94, Palpebra = 0.5, Testa = 2, Sobrancelha = 1.9, Labio = "firme", Corado = 0, Grupo = "YouTube", Pele = "#F4CFAF", Iris = "#6E4528", Cabelo = "#46332F", Pelo = "#33241F", Camisa = "#C9A56B", Manga = "#C9A56B", AteOndeManga = 0.5, BocaManga = 13, Calca = "#465A80", Sapato = "#ECE8E0", Sola = "#A9A39A", Destaque = "#5FD08A",
+            // Pelo canal: boné, cabelo ondulado até o queixo, barba cheia e óculos de metal fino. O chip e o número são desenho nosso, sem marca.
+            Tras = "M124,82 C164,80 188,108 188,142 C188,162 184,176 176,186 L72,186 C64,176 60,164 60,146 C60,110 84,84 124,82 Z",
+            Elmo = true, TopoDe = 92, TopoAte = 114, Mechas = new[]
+            {
+                new Mecha { Meio = "124,122 120,148 125,170 119,190", Largura = 24, Atras = true },
+                new Mecha { Meio = "106,122 100,148 104,172 95,194", Largura = 24, Atras = true },
+                new Mecha { Meio = "142,122 148,148 144,172 153,194", Largura = 24, Atras = true },
+                new Mecha { Meio = "88,118 74,146 77,172 65,196", Largura = 24, Atras = true },
+                new Mecha { Meio = "160,118 176,146 174,172 187,196", Largura = 24, Atras = true },
+                new Mecha { Meio = "172,106 188,130 184,152 191,172 183,190", Largura = 18 },
+                new Mecha { Meio = "164,106 179,130 175,152 182,174 173,196", Largura = 16 },
+                new Mecha { Meio = "154,106 168,128 166,148 172,168 164,186", Largura = 13 },
+                new Mecha { Meio = "76,106 62,130 65,152 58,172 65,190", Largura = 15 },
+                new Mecha { Meio = "84,106 70,128 71,148 65,166 71,182", Largura = 11 },
+            },
+            Franja = "M62,120 C60,138 60,156 64,172 C70,168 74,160 74,148 C74,138 76,130 82,124 C96,114 134,110 150,118 C160,128 164,142 164,158 C168,170 176,176 184,172 C188,154 189,136 187,118 C181,92 158,78 124,78 C90,78 67,94 62,120 Z",
+            Riscos = "M70,122 C66,136 66,150 68,162 M172,120 C178,134 180,150 178,164",
+            SobreFranja = t =>
+            {
+                t.Duro = true;
+                const string copa = "M62,121 C57,84 86,55 126,55 C167,55 193,84 190,124 C184,121 176,118 168,116 C134,107 92,108 62,121 Z", aba = "M66,113 C88,103 128,103 152,112 C153,117 150,120 145,120.6 C118,117 84,119 58,132 C48,137 37,138 34,133 C33,127 47,119 66,113 Z";
+                t.Lisa(copa, "#4A4C57");
+                t.Dentro(copa, d =>
+                {
+                    Borda(d, copa, "#33343E", -5, -5);
+                    d.Pincel("M74,92 C80,80 90,71 102,66", "#70737F", 6);
+                    d.Linha("M124,55 C133,72 137,90 137,108 M116,55 C94,68 82,86 78,114 M150,59 C166,72 175,92 177,118", "#2A2B34", 1.5);
+                });
+                t.Banho(Tela.Ler(copa), Luz("#4A4C57")); t.Contorno(Tela.Ler(copa), 3);
+                t.Forma("M119,55 C120,50 131,50 132,55 C130,58 121,58 119,55 Z", "#4A4C57", 2);
+                // o chip bordado: igual dos dois lados, para não sair ao contrário quando ele vira
+                t.Linha("M98,75 L98,70 M106,74 L106,69 M114,75 L114,70 M98,99 L98,103 M106,99 L106,103 M114,99 L114,103 M93,80 L89,80 M93,87 L89,87 M93,94 L89,94 M119,80 L123,80 M119,87 L123,87 M119,94 L123,94", "#E6C25A", 2);
+                t.Forma("M93,75 L119,75 L119,99 L93,99 Z", "#3E9A66", 1.8); t.Forma("M98.6,80.4 L113.4,80.4 L113.4,93.6 L98.6,93.6 Z", "#D5DBE4", 1.3); t.Linha("M101.6,84 L107,84", "#FFFFFF", 1.8);
+                t.Lisa(aba, "#565965"); t.Dentro(aba, d => { d.Lisa("M150,117 C118,113 84,115 56,128 C46,133 38,134 32,131 L32,144 L154,126 Z", "#33343E"); d.Linha("M70,115.4 C92,107.6 126,107.4 146,113.6", "#7B7E8B", 1.2); }); t.Contorno(Tela.Ler(aba), 2.8);
+            },
+            NaCabeca = t =>
+            {
+                const string barba = "M188,136 L160,142 C160,155 156,163 149,168 C141,172 133,171.6 126,170 C120,167.6 114,167.8 110,170.6 C105,167.8 99,168.6 94.6,171.6 C88,173.6 80,170 76,161 L56,160 L56,208 L190,208 Z";
+                t.Lisa(barba, "#3F2D29");
+                t.Dentro(barba, d => { Borda(d, barba, "#2E201D", -4, -4); d.Lisa("M95,179.6 C100,175.6 106,175.6 110.6,177.6 C115,175.6 122,176 127,179.4 C124,188.4 98,188.6 95,179.6 Z", "#E3AC8A"); });
+                t.Pincel("M81,176 L85,185 M89,186 L93,193 M99,192 L102,198 M109,192 L110,199 M119,192 L118,199 M128,190 L125,197 M137,184 L133,193 M145,177 L141,187 M153,168 L149,179 M103,170.8 L98,175 M118,170.8 L123,175", "#5D443D", 1.5);
+            },
+            Oculos = t =>
+            {
+                const string lentes = "M75,149 C81,145.6 98,145.8 104,149 C106,161 101,171 90,171.4 C79,171 74,161 75,149 Z M117,149 C124,145.4 146,145.4 153,149 C155,162 149,172 135,172.4 C121,172 115,161 117,149 Z";
+                t.Lisa(lentes, "#10DDF1FF"); t.Linha(lentes + " M104,153 C108,150 113,150 117,153 M153,152 L170,149", "#4A4650", 2.5); t.Linha(lentes, "#C6CBD6", 1);
+                t.Linha("M79,160 L83,151 M121,160 L126,150", "#90FFFFFF", 1.8);
+            },
+            Roupa = t =>
+            {
+                t.Lisa("M-10,-50 C-7,-41 6,-41 9,-50 Z", "#F4CFAF"); t.Linha("M-11,-49.6 C-8,-39.6 7,-39.6 10,-49.6", "#A38149", 3);
+                t.Em(new Matrix(Virado ? -0.84 : 0.84, 0, 0, 0.9, Virado ? 8 : -16, -31), () => t.Linha("M0,2.6 L3,0 L3,11 M7,2.6 L10,0 L10,11 M19.4,0 L14.4,0 L14,4.6 C17,3.4 20,4.6 20,7.4 C20,10.4 16.6,11.8 13.8,10 M28,0 L23,0 L22.6,4.6 C25.6,3.4 28.6,4.6 28.6,7.4 C28.6,10.4 25.2,11.8 22.4,10", "#3A2F2A", 2.3));
+                t.Linha("M-19,-12 C-14,-9 -8,-9 -4,-11 M19,-8 C14,-5 9,-5 5,-7", "#A38149", 1.5);
+            },
+            NoBraco = (t, perto) => { t.Linha("M4,5 C7,6.6 9,6.4 11,5", "#A38149", 1.3); },
+            NaCoxa = (t, perto) => { t.Linha("M4,6 C8,4 13,4 17,6 M9,-7 L14,-5", "#2F3F5E", 1.4); if (perto) t.Linha("M1,-3 C4,-1 5,3 3,7", "#7C90B6", 1.2); },
+            NaCanela = (t, perto) => { t.Linha("M11,-6 C13,-2 13,2 11,6", "#2F3F5E", 1.4); },
+            Mania = "ergue", Objeto = PlacaDeVideo, Arremesso = Memoria, Efeito = Subindo(3, 176, 118, 58, (t, x, y) => { t.Oval(x, y, 7, 6, Tela.Cor("#90D9DCE4")); t.Oval(x + 5, y - 4, 5, 4.6, Tela.Cor("#90EEF0F4")); }),
+            CaraNaMania = Feliz, Humores = new[] { Normal, Feliz, Surpreso, Sapeca }, Falas = new[] { "Rodou games?", "Liso, liso, liso. ...Travou.", "Seco, seco, seco.", "Isso aqui roda jogos E games.", "Respeita. Esse aí é o temido Pentium.", "Tem trinta anos e tá funcionando melhor que eu.", "Cheiro de queimado? Isso é cheiro de desempenho.", "Sobrou parafuso. Sobrou, então não precisava.", "Comprei um lote de sucata. Veio até um garfo.", "Ficou insalubre. Do jeito que eu gosto.", "Montei um servidor. Faz tudo, menos servir.", "Quem precisa de peça nova? Olha a poeira dessa aqui!" }, Bronca = "{0}? Processador em 100% e nem é jogo nem game!" }
     };
 
     // Desenhados, à espera da aprovação. Só a ferramenta de fotos enxerga; quando tiver cenas e interações, a ficha passa para Todos.

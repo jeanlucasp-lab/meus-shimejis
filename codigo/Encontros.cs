@@ -547,13 +547,13 @@ public static partial class Roteiro
         { "fone", (t, s) => { t.Linha("M-13,4 C-14,-18 14,-18 13,4", "#17131A", 5); t.Linha("M-13,4 C-14,-18 14,-18 13,4", "#7ED63C", 2.4); t.Forma("M-18,0 L-10,0 L-10,13 L-18,13 Z M10,0 L18,0 L18,13 L10,13 Z", "#2B2730", 1.8); } },
         { "maca", (t, s) => { t.Forma("M0,-6 C-8,-13 -16,-4 -11,6 C-8,13 -3,12 0,10 C3,12 8,13 11,6 C16,-4 8,-13 0,-6 Z", "#D8343F", 2); t.Linha("M0,-6 C0,-10 2,-13 4,-14", "#5E3E2A", 2); t.Lisa("M2,-10 C6,-15 12,-13 12,-11 C8,-8 4,-8 2,-10 Z", "#6DBB52"); } },
         { "manopla", (t, s) => { t.Forma("M22,-9 L-2,-8 L-2,8 L22,9 Z", "#C8202B"); t.Forma("M6,-9 L-1,-9 L-1,9 L6,9 Z", "#F0B93A", 1.6); t.Forma("M-2,-8 C-10,-10 -14,-7 -22,-7 C-25,-6 -25,-3 -22,-2.6 C-26,0 -25,3 -22,3 C-23,6 -21,7.6 -18,7 C-12,9 -6,9 -2,8 Z", "#C8202B"); t.Bola(-10, 0, 4, "#E9FDFF", 1.4); } },
-        { "lampiao", Personagem.Lampiao }, { "megafone", Personagem.Megafone },
+        { "lampiao", Personagem.Lampiao }, { "megafone", Personagem.Megafone }, { "placa", Personagem.PlacaDeVideo }, { "memoria", Personagem.Memoria },
         { "lanterna", (t, s) => { t.Lisa("M-16,-7 L-54,-20 L-54,20 L-16,7 Z", "#60FFF0A0"); t.Forma("M-7,-4.5 L14,-4.5 L14,4.5 L-7,4.5 Z", "#4A4F5C", 1.9); t.Forma("M-16,-8 L-7,-5 L-7,5 L-16,8 Z", "#7E8798", 1.9); t.Lisa("M-16,-6 L-14,-5.4 L-14,5.4 L-16,6 Z", "#FFF6C8"); t.Linha("M2,-4.4 L6,-4.4", "#E8506A", 2.4); } },
         { "lata", (t, s) => { t.Forma("M-8,-13 L8,-13 L9,-10 L9,10 L8,13 L-8,13 L-9,10 L-9,-10 Z", "#C8202B", 1.9); t.Lisa("M-9,-3 L9,-7 L9,-1 L-9,3 Z", "#FFFFFF"); t.Linha("M-6,-10.6 L6,-10.6", "#F2A0A6", 1.4); } },
         { "aranha", (t, s) => { t.Linha("M-6,-4 C-14,-12 -18,-6 -19,2 M-7,0 C-14,-4 -17,4 -16,9 M6,-4 C14,-12 18,-6 19,2 M7,0 C14,-4 17,4 16,9", "#2B2028", 2); t.Bola(0, 0, 9, "#4A4452", 2); t.Bola(-3.4, 1, 3, "#FFFFFF", 1); t.Bola(3.4, 1, 3, "#FFFFFF", 1); t.Oval(-3, 1.5, 1.3, 1.6, Tela.Cor("#2B2028")); t.Oval(3, 1.5, 1.3, 1.6, Tela.Cor("#2B2028")); } }
     };
 
-    static readonly string[] ServeParaTrio = { "portal", "sincronia", "holograma", "oficina", "manopla", "explosao", "contra", "infinito", "monstro", "show", "levita", "gelatina", "brinde", "abraco", "espelho", "danca", "selfie", "berro", "adesivos" };
+    static readonly string[] ServeParaTrio = { "portal", "sincronia", "holograma", "oficina", "manopla", "explosao", "contra", "infinito", "monstro", "show", "levita", "gelatina", "brinde", "abraco", "espelho", "danca", "selfie", "berro", "adesivos", "sucata", "ventoinha" };
     static readonly string[] Jeitos = { "forte", "aperta", "calma", "zumbi", "robo", "maldicao", "fantasma", "armadura" }; // no lugar do objeto, o jeito da cena
 
     static Papel Faz(string gesto, int cara, double x = double.NaN, string coisa = null) { return new Papel { Pose = Estado.Mania, Gesto = gesto, Cara = cara, X = x, Objeto = coisa == null ? null : gesto == "ergue" && (coisa == "varinha" || coisa == "guitarra" || coisa == "caneca") ? (t, s) => t.Em(new Matrix(-1, 0, 0, 1, 0, 0), () => Coisas[coisa](t, s)) : Coisas[coisa] }; } // na mão de trás, o que é comprido aponta para fora, e não para o rosto
@@ -793,6 +793,27 @@ public static partial class Roteiro
             c.Com(c.Ato(1.3, cola(0), i => i == 0 ? Faz("joga", Encantado) : Fica(Parado, Surpreso)), 1),
             c.Ato(1.2, cola(9), i => i == 0 ? Faz("aponta", Feliz) : Gira(Faz("danca", Feliz))),
             c.Ato(0.9, Juntos(cola(9), Estouro(0, -222, "LINDO!")), i => Fica(Estado.Acenando, Encantado)) }; } },
+
+        // ---------- do 1155 do ET ----------
+
+        // Liga o PC de sucata: roda, trava e pega fogo na cara de todo mundo.
+        { "sucata", c => { double meio = c.Trio ? 66 : 0; Func<int, Action<Tela, double>> pc = e => (t, s) => Sucata(t, meio, 0, s, e); double[] casa = { c.Trio ? -40 : 108, c.Trio ? 172 : -108, -150 }; return new[] {
+            c.Ato(1.3, pc(0), i => i == 0 ? Faz("toque", Sapeca, casa[0]) : Fica(Parado, Normal, casa[i])),
+            c.Com(c.Ato(1.4, pc(1), i => i == 0 ? Faz("levanta", Encantado) : Fica(Parado, Surpreso)), 1),
+            c.Ato(1, pc(2), i => i == 0 ? Faz("aponta", Fechado) : Fica(Parado, Normal)),
+            c.Ato(0.6, Juntos(pc(3), Estouro(meio, -196, "PUF!")), i => Voa(casa[i] + (casa[i] > meio ? 76 : -76), 64, 0)),
+            c.Ato(1.2, Juntos(pc(3), Zonzo(c, 0, 1, 2)), i => Tomba()),
+            c.Ato(0.8, (t, s) => { t.Dc.PushOpacity(Math.Max(0, 1 - s / 0.8)); Sucata(t, meio, 0, s, 3); t.Dc.Pop(); }, i => Fica(Parado, i == 0 ? Sapeca : Surpreso)) }; } },
+
+        // Uma ventoinha de servidor, do tamanho de uma pessoa: quem comanda segura o boné, e os outros vão embora no vento.
+        { "ventoinha", c => { int v = c.Trio ? 1 : -1; double[] casa = { -v * 128, v * 62, v * 168 }; Func<double, Action<Tela, double>> liga = forca => (t, s) => {
+                Em(t, -v * 50, 0, 0, 1, () => Ventoinha(t, c.Relogio * (120 + forca * 420)));
+                for (int k = 0; k < 6 && forca > 0; k++) { double q = (s * (1 + forca * 0.6) + k * 0.37) % 1, x = -v * 50 + v * (34 + q * 230), y = -20 - k * 21; t.Dc.PushOpacity((1 - q) * 0.9); t.Linha(G("M{0:0.#},{1:0.#} C{2:0.#},{3:0.#} {4:0.#},{5:0.#} {6:0.#},{1:0.#}", x, y, x + v * 14, y - 7, x + v * 28, y + 7, x + v * 44), "#9FDDF5", 3.4); t.Dc.Pop(); } }; return new[] {
+            c.Ato(1.2, liga(0), i => i == 0 ? Faz("toque", Sapeca, casa[0]) : Fica(Parado, Normal, casa[i])),
+            c.Com(c.Ato(1.4, liga(1), i => i == 0 ? Faz("bone", Feliz) : new Papel { Pose = Estado.Mania, Gesto = "firma", Cara = Susto, X = casa[i] + v * 22, Em = 1 }), 1),
+            c.Ato(0.8, Juntos(liga(2), Estouro(-v * 50, -190, "VRUUUM!")), i => i == 0 ? Faz("bone", Encantado) : Voa(casa[i] + v * 112, 96, v * 540)),
+            c.Ato(1.2, Juntos(liga(0), Zonzo(c, 1, 2)), i => i == 0 ? Fica(Estado.Vergonha, Surpreso) : Tomba()),
+            c.Ato(0.7, null, i => i == 0 ? Fica(Estado.Acenando, Feliz) : Corre(casa[i], Surpreso)) }; } },
 
         // ---------- de um com ele mesmo ----------
 
@@ -1057,6 +1078,18 @@ public static partial class Roteiro
     }
 
     static Action<Tela, double> Letra(double x, double y, string texto) { return (t, s) => Letreiro(t, x, y - Math.Abs(Math.Sin(s * 7)) * 8, texto, 40, "#F2584B"); }
+
+    // Ventoinha de gabinete em pé no chão, vista de lado. gira: graus.
+    static void Ventoinha(Tela t, double gira)
+    {
+        t.Em(new Matrix(0.46, 0, 0, 1, 0, -56), () =>
+        {
+            t.Forma("M-54,-46 C-54,-52 -52,-54 -46,-54 L46,-54 C52,-54 54,-52 54,-46 L54,46 C54,52 52,54 46,54 L-46,54 C-52,54 -54,52 -54,46 Z", "#3A3D49", 2.8); t.Bola(0, 0, 47, "#1F2129", 2);
+            for (int i = 0; i < 7; i++) t.Em(0, 0, gira + i * 360 / 7.0, 1, () => t.Lisa("M-3,-9 C10,-16 20,-32 14,-43 C2,-46 -10,-34 -9,-10 Z", "#8E96A8"));
+            t.Bola(0, 0, 12, "#C3CAD6", 1.8);
+            foreach (int x in new[] { -46, 46 }) foreach (int y in new[] { -46, 46 }) t.Bola(x, y, 3.4, "#C3CAD6", 1);
+        });
+    }
 
     // Estouro de gibi, com a palavra dentro.
     static Action<Tela, double> Estouro(double x, double y, string texto)

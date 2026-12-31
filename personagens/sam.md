@@ -58,6 +58,7 @@ Cabelo castanho preso baixo, com fios soltos. Vestido azul estampado, gola clara
 - **Meliodas:** percebe que o sorriso é para ninguém perguntar, e não pergunta.
 - **Satoru Gojo:** queria dar a ele mais um dia com o amigo. Sempre acha onde ele se esconde.
 - **Olivia Rodrigo:** cantou Deja Vu para ela. A Sam já sabia a música inteira.
+- **1155 do ET:** já viu o computador explodir várias vezes e avisa quantos passos dar para trás.
 - **Em trio.** Com o Johnny e a Billie: já sabe o que vão dizer e guarda uma rosa para o fim do show.
 
 ## Como reage

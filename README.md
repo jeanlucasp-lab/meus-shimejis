@@ -18,7 +18,7 @@ Grátis, sem anúncio e sem cadastro. Tem 1 MB, funciona no Windows 10 e 11 e n�
 
 ![Os personagens](personagens.png)
 
-São 13 personagens, até três ao mesmo tempo. Cada um fala, anda e reage como na história dele:
+São 14 personagens, até três ao mesmo tempo. Cada um fala, anda e reage como na história dele:
 
 | Personagem | De onde vem | O jeito dele |
 |---|---|---|
@@ -35,6 +35,7 @@ São 13 personagens, até três ao mesmo tempo. Cada um fala, anda e reage como 
 | **Sam** | Before I Fall | doce e atenta: já viveu este dia |
 | **Billie Eilish** | cantora | cara de sono e ironia |
 | **Olivia Rodrigo** | cantora | drama completo, e ri de si mesma |
+| **1155 do ET** | YouTube | ressuscita PC de sucata e pergunta se roda games |
 
 Falta alguém? [Sugira um personagem](../../issues/new?template=personagem.yml), sem precisar programar.
 
@@ -64,7 +65,7 @@ Falta alguém? [Sugira um personagem](../../issues/new?template=personagem.yml),
 > **Tony Stark:** Meu café não vai c... COMO VOCÊ SABIA?<br>
 > **Sam:** Terceira vez hoje.
 
-*Desktop pets (shimeji) for Windows with a built-in pomodoro timer: Iron Man, Captain America, Thor, Leon, Ashley, Johnny Silverhand, Harry Potter, Meliodas, Gojo, Mahito and more. They talk to each other in Brazilian Portuguese. Free, open source, unofficial fan project.*
+*Desktop pets (shimeji) for Windows with a built-in pomodoro timer: Iron Man, Captain America, Thor, Leon, Ashley, Johnny Silverhand, Harry Potter, Meliodas, Gojo, Mahito, the Brazilian YouTuber 1155 do ET and more. They talk to each other in Brazilian Portuguese. Free, open source, unofficial fan project.*
 
 ## É seguro?
 

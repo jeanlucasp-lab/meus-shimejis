@@ -93,6 +93,11 @@ public static partial class Roteiro
             Pegou = new[] { "A minha manga! Ela é FELPUDA! Tenha respeito!", "Ser carregada pela manga? Bad idea, right?", "Gente do céu, que mico. Pega meu lado bom, pelo menos!" },
             Sacudiu = new[] { "Isso não tava no ensaio! NÃO TAVA NO ENSAIO!", "Fiquei tonta por sua causa! Good 4 u!" },
             Demorou = new[] { "Tô aqui pendurada. Tipo assim, que metáfora.", "Alguém me joga o caderno? Tá vindo uma ideia!" } } },
+
+        { "1155 do ET", new Pegada { Jeito = "aba", Onde = new Point(44, 125), Torto = 22, Objeto = Personagem.PlacaDeVideo, Cara = Susto, CaraSacode = Tonto, CaraDemora = Sapeca,
+            Pegou = new[] { "A aba não! Segura no gabinete! No GABINETE!", "Calma, calma! A placa! Cuidado com a PLACA!", "Me pegou pelo boné. Isso é insalubre, cara." },
+            Sacudiu = new[] { "Para! Vai soltar a memória! A MINHA!", "Assim desencaixa tudo! Já caiu um parafuso!" },
+            Demorou = new[] { "Tá testando o quê? A costura do boné?", "Pendurado liso, liso, liso. Zero gap. Quase." } } },
     };
 
     // A peça esticada, do corpo até a seta.

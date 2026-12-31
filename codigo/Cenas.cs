@@ -238,9 +238,79 @@ public static partial class Roteiro
                 new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Gente do céu, que tela sem graça.", Dura = 2.2 },
                 new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Encantado, Fala = "Adesivo aqui. E aqui. E mais um.", Fundo = Colados, Dura = 3.2 },
                 new Passo { Pose = Estado.Acenando, Cara = Feliz, Fala = "Agora sim. Tem personalidade.", Fundo = (t, s) => Colados(t, s + 3.2), Dura = 3 } } } },
+
+        { "1155 do ET", new[] {
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "toque", Cara = Normal, Fala = "Achei na rua. Vamos ver se liga.", Palco = NaBancada(0), Dura = 2.8 },
+                new Passo { Pose = Estado.Mania, Gesto = "levanta", Cara = Encantado, Fala = "LIGOU! E RODOU GAMES!", Palco = NaBancada(1), Dura = 2.6 },
+                new Passo { Pose = Estado.Parado, Cara = Sapeca, Fala = "Liso, liso, liso... pera.", Palco = NaBancada(2), Dura = 2.8 },
+                new Passo { Pose = Estado.Mania, Gesto = "assusta", Cara = Susto, Fala = "É normal sair FOGO?!", Palco = NaBancada(3), Dura = 2.4 },
+                new Passo { Pose = Estado.Acenando, Cara = Feliz, Fala = "Se explodiu, rendeu vídeo.", Palco = NaBancada(3), Dura = 3 } },
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Normal, Fala = "Montado! Sobrou um parafuso.", Objeto = Parafuso, Palco = NaBancada(1), Dura = 2.8 },
+                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Sapeca, Fala = "Se sobrou, não precisava.", Objeto = Parafuso, Palco = NaBancada(1), Dura = 2.6 },
+                new Passo { Pose = Estado.Parado, Cara = Susto, Fala = "*CLANC*", Palco = (t, s) => { Sucata(t, 12, 289, s, 0, Math.Min(1, s * 4)); Em(t, -44, 145, 0, 0.5, () => Poeira(t, s)); }, Dura = 1.6 },
+                new Passo { Pose = Estado.Vergonha, Cara = Tonto, Fala = "...Precisava.", Palco = (t, s) => Sucata(t, 12, 289, s, 0, 1), Dura = 3 } },
+            new[] {
+                new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Noventa graus! E acabou a pasta térmica!", Palco = NaBancada(3), Dura = 3 },
+                new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Sapeca, Fala = "Vai pasta de dente. Confia.", Objeto = PastaDeDente, Palco = NaBancada(3), Dura = 2.8 },
+                new Passo { Pose = Estado.Acenando, Cara = Encantado, Fala = "Quarenta graus! E hálito fresco!", Palco = NaBancada(1), Dura = 3.2 } },
+            new[] {
+                new Passo { Pose = Estado.Parado, Cara = Surpreso, Fala = "Tela preta. Calma. Ninguém respira.", Palco = NaBancada(0), Dura = 2.6 },
+                new Passo { Pose = Estado.Mania, Gesto = "come", Cara = Fechado, Fala = "Assopra o pente de memória. Fuuu.", Objeto = Personagem.Memoria, Palco = NaBancada(0), Dura = 3 },
+                new Passo { Pose = Estado.Mania, Gesto = "levanta", Cara = Encantado, Fala = "VOLTOU! Eu nunca duvidei!", Palco = NaBancada(1), Dura = 3 } },
+            new[] {
+                new Passo { Pose = Estado.Mania, Gesto = "aponta", Cara = Feliz, Fala = "Esse é o meu servidor caseiro.", Palco = NaBancada(1), Dura = 2.6 },
+                new Passo { Pose = Estado.Parado, Cara = Normal, Fala = "Servidor, me vê um café.", Palco = NaBancada(1), Dura = 2.6 },
+                new Passo { Pose = Estado.Parado, Cara = Fechado, Fala = "...", Palco = NaBancada(2), Dura = 1.8 },
+                new Passo { Pose = Estado.Vergonha, Cara = Sapeca, Fala = "Faz de tudo. Menos servir.", Palco = NaBancada(2), Dura = 3.2 } } } },
     };
 
     // ---------- coisas de cena ----------
+
+    static Action<Tela, double> NaBancada(int estado) { return (t, s) => Sucata(t, 12, 289, s, estado); }
+
+    // O PC de sucata do 1155 do ET, com o meio dos pés em x, y. estado: 0 desligado, 1 rodando, 2 travado, 3 pegando fogo; caiu: quanto o monitor afundou no gabinete.
+    static void Sucata(Tela t, double x, double y, double s, int estado, double caiu = 0)
+    {
+        double treme = estado == 1 || estado == 3 ? Math.Sin(s * 46) * 0.8 : 0;
+        Em(t, x + treme, y, 0, 1, () =>
+        {
+            Em(t, 0, 16 * caiu, 11 * caiu, 1, () =>
+            {
+                const string vidro = "M-29,-87 C-10,-89 10,-89 29,-87 L29,-45 C10,-43 -10,-43 -29,-45 Z";
+                t.Forma("M-15,-24 L-19,-34 L19,-34 L15,-24 Z", "#B9AD90", 2);
+                t.Forma("M-37,-94 C-20,-97 20,-97 37,-94 L39,-36 C20,-33 -20,-33 -39,-36 Z", "#E2D8BD", 2.4); t.Lisa("M-37,-42 L37,-42 L37.6,-37 C20,-34.4 -20,-34.4 -37.6,-37 Z", "#C4B898");
+                t.Lisa(vidro, estado == 0 || estado == 3 ? "#2B3038" : "#8FD0FF");
+                if (estado == 1 || estado == 2) t.Dentro(vidro, d =>
+                {
+                    double q = estado == 1 ? s : 0.42; // travado: o jogo para no meio do pulo
+                    d.Lisa("M-32,-56 L32,-56 L32,-40 L-32,-40 Z", "#6DBB52"); d.Linha("M-32,-56 L32,-56", "#3F8A3A", 2);
+                    for (int i = 0; i < 2; i++) { double c = 34 - (q * 42 + i * 38) % 76; d.Lisa(G("M{0:0.#},-56 L{0:0.#},-66 L{1:0.#},-66 L{1:0.#},-56 Z", c, c + 7), "#C8653A"); }
+                    double h = Math.Abs(Math.Sin(q * 4)) * 17; d.Lisa(G("M-16,{0:0.#} L-8,{0:0.#} L-8,{1:0.#} L-16,{1:0.#} Z", -56 - h, -65 - h), "#E8506A");
+                    if (estado == 2) for (int i = 0; i < 8; i++) { double a = i * Math.PI / 4 + Math.Floor(s * 8) * Math.PI / 4; d.Dc.PushOpacity(0.2 + i * 0.1); d.Oval(12 + Math.Cos(a) * 9, -72 + Math.Sin(a) * 9, 2.2, 2.2, Tela.Cor("#FFFFFF")); d.Dc.Pop(); }
+                });
+                t.Linha(vidro, "#6B6048", 2); t.Linha("M-23,-81 L-23,-68", "#80FFFFFF", 2.4);
+            });
+            t.Forma("M-45,-25 L45,-25 L45,-1 L-45,-1 Z", "#DACFB2", 2.4); t.Lisa("M-43.6,-7 L43.6,-7 L43.6,-2.4 L-43.6,-2.4 Z", "#BFB393");
+            t.Linha("M8,-19 L38,-19 M8,-13 L38,-13", "#857A5E", 2.4); t.Forma("M-30,-26 L-17,-26 L-21,0 L-34,0 Z", "#9AA0AC", 1.5); // a fita que segura tudo
+            t.Bola(-7, -13, 3, estado == 0 ? "#7A6F58" : estado == 3 ? "#F0434C" : "#5FD08A", 1.2);
+            if (estado == 3) foreach (double f in new[] { -20.0, 3, 24 }) Em(t, f, -90, 0, 0.75 + 0.22 * Math.Sin(s * 12 + f), () => { t.Forma("M-11,0 C-18,-16 -6,-22 -8,-38 C2,-32 3,-24 5,-20 C8,-24 8,-28 7,-31 C16,-20 16,-8 10,0 Z", "#F0434C", 2); t.Lisa("M-6,-1 C-9,-10 -2,-13 -2,-22 C5,-15 8,-8 5,-1 Z", "#FFC23D"); });
+            if (estado == 1 || estado == 3) for (int i = 0; i < 3; i++) { double q = (s * 0.55 + i / 3.0) % 1; t.Dc.PushOpacity(0.75 * (1 - q)); t.Oval(26 + Math.Sin(q * 6 + i) * 6, -98 - q * 46 - (estado == 3 ? 24 : 0), 6 + q * 9, 5 + q * 8, Tela.Cor("#C6CAD3")); t.Dc.Pop(); }
+        });
+    }
+
+    static void Parafuso(Tela t, double s)
+    {
+        t.Em(0, -20, 12, 1, () => { t.Forma("M-4,-4 L4,-4 L3.4,12 L0,17 L-3.4,12 Z", "#AEB6C4", 1.7); t.Linha("M-3.6,1 L3.6,-1 M-3.4,6 L3.4,4 M-3,11 L3,9", "#5E6678", 1.4); t.Forma("M-9,-5 C-8,-12 8,-12 9,-5 Z", "#D5DBE4", 1.8); });
+        Personagem.Estrela(t, 11, -33, 5 + Math.Sin(s * 6) * 2, "#FFFFFF");
+    }
+
+    static void PastaDeDente(Tela t, double s)
+    {
+        t.Forma("M15,-9 L-13,-6 L-13,6 L15,9 Z", "#FFFFFF", 2); t.Lisa("M14,-3 L-12,-1.6 L-12,3 L14,5 Z", "#4FB6D8"); t.Forma("M-13,-4.4 L-20,-3.6 L-20,3.6 L-13,4.4 Z", "#E8506A", 1.6);
+        double q = Math.Min(1, s * 1.4); t.Bola(-22 - q * 4, 0, 2 + q * 3, "#BFF3E6", 1.3);
+    }
 
     // A carteira de motorista, na mão.
     static void Carteira(Tela t, double s)

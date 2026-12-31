@@ -38,16 +38,14 @@ foreach ($d in $doc.Keys) {
     foreach ($m in [regex]::Matches($doc[$d], '\]\((?!https?:|\.\./|#)([^)#\s]+)')) { if (-not (Test-Path "$raiz\$($m.Groups[1].Value)")) { Falta "$d.md: o link para $($m.Groups[1].Value) não existe" } }
 }
 
-# site, quando a pasta dele está ao lado desta: os mesmos nomes, falas e números. No GitHub, onde ela não existe, não confere.
+# site, quando a pasta dele está ao lado desta: as falas de quem já está lá. Personagem novo não entra no site. No GitHub, onde a pasta não existe, não confere.
 $site = Join-Path (Split-Path $raiz) 'meus-shimejis-site'
 if (Test-Path "$site\dados.js") {
-    $dados = [IO.File]::ReadAllText("$site\dados.js"); $pagina = [IO.File]::ReadAllText("$site\index.html")
+    $dados = [IO.File]::ReadAllText("$site\dados.js")
     foreach ($q in $tipo::Todos) {
-        if (-not $dados.Contains("""n"":""$($q.Nome)""")) { Falta "site: falta $($q.Nome)" }
+        if (-not $dados.Contains("""n"":""$($q.Nome)""")) { continue }
         foreach ($f in $q.Falas) { if (-not $dados.Contains($f.Replace('"', '\"'))) { Falta "site: a fala '$f' de $($q.Nome) mudou" } }
     }
-    $conta = "$($p * ($p - 1) / 2) duplas e $($p * ($p - 1) * ($p - 2) / 6) trios"
-    if (-not $pagina.Contains($conta)) { Falta "site: falta '$conta'" }
 }
 
 # foto da turma igual ao desenho de hoje

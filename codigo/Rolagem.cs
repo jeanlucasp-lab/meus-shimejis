@@ -252,5 +252,7 @@ public static partial class Roteiro
             Falas = new[] { "LEEEON! O CHÃO TÁ ANDANDO!", "Não solto! Pode rolar! NÃO SOLTO!" } } },
         { "Olivia Rodrigo", new Rolagem { Abala = Bal(Personagem.Susto), Segue = new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Personagem.Encantado, Objeto = Personagem.Megafone },
             Falas = new[] { "Ninguém me falou que o palco ANDAVA!", "Tô ótima! Faz parte do show! NÃO FAZ!" } } },
+        { "1155 do ET", new Rolagem { Abala = Bal(Personagem.Susto), Segue = Bal(Personagem.Surpreso, "bone"),
+            Falas = new[] { "Deu gap no chão! DEU GAP NO CHÃO!", "Rolagem a quinze FPS. Eu senti cada um deles." } } },
     };
 }
