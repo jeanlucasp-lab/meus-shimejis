@@ -54,6 +54,7 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - Jogado em cima de outro, os dois fazem uma cena curta: cada um recebe do seu jeito.
 - O Tony veste e tira a armadura: fica de 18 a 28 minutos como Tony e de 12 a 20 como Homem de Ferro, ou troca na hora pelo menu.
 - O Gojo alterna entre três visuais: com a venda, sem nada e de óculos.
+- Atualização automática: o programa instalado busca a versão nova de hora em hora e abre de novo quando ninguém está no foco, na pausa nem em cena. Dá para desligar no menu.
 - Balão de fala escuro e meio transparente, acima da cabeça, com uma linha por vez.
 - Símbolos de emoção na cabeça: veia de raiva, galo com estrelas, gota, risquinhos de surpresa e brilhos.
 - Cada um anda e corre do seu jeito, com velocidade própria (`Andar`, na ficha).
@@ -73,7 +74,8 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - Nenhuma imagem, som ou logotipo de fora entra no repositório. Tudo é desenhado no código.
 - Nada de letra de música, romance ou conteúdo sexual. A Billie e a Olivia são pessoas reais: só tom amigável, sem inventar fato da vida delas.
 - Por enquanto, interação nova é só entre os personagens. A única com quem usa o programa é a reação ao ser pego com o mouse, pedida em 31/12/2026. As outras ideias de interação com quem usa o programa ficam em [PENDENCIAS](PENDENCIAS.md), para depois.
-- O programa não usa internet e não guarda o que é digitado.
+- O programa não guarda o que é digitado. A internet serve só para buscar versão nova no GitHub, pedido de 31/12/2026: nada é enviado.
+- **O que entra na `main` e muda o programa chega sozinho a todo mundo que instalou.** Só mescle o que passou em todos os testes, e leia inteiro o código de quem contribui antes de aceitar.
 - Para acompanhar a rolagem, ele compara a imagem da caixa em que o personagem está, só na memória e só nesse momento. Nada é guardado, e nenhum texto é lido.
 
 ## Documentar sempre
@@ -95,6 +97,7 @@ Toda mudança atualiza o [GUIA-DE-PERSONAGENS](GUIA-DE-PERSONAGENS.md) no mesmo 
 - `codigo/Encontros.cs`: movimentos das interações.
 - `codigo/Boneco.cs`: poses, peso, sombra e desenho.
 - `codigo/Cabelo.cs`: cabelo em mechas soltas, de quem tem o cabelo comprido, no queixo ou preso, e o movimento das pontas de quem tem o cabelo curto.
+- `codigo/Atualizacao.cs`: busca e troca de versão. Quem publica é o `.github/workflows/publicar.yml`.
 - `codigo/MeusShimejis.cs`: janela, passeio, física, menu e pomodoro.
 
 Depois de mudar:

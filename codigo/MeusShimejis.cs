@@ -5,6 +5,7 @@ using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Media;
+using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
@@ -19,7 +20,7 @@ using System.Windows.Shapes;
 using System.Windows.Threading;
 
 // Nome que o Windows mostra no Gerenciador de Tarefas e nas propriedades.
-[assembly: System.Reflection.AssemblyTitle("Meus Shimejis"), System.Reflection.AssemblyProduct("Meus Shimejis")]
+[assembly: AssemblyTitle("Meus Shimejis"), AssemblyProduct("Meus Shimejis")]
 
 public class MeusShimejis : Window
 {
@@ -53,6 +54,8 @@ public class MeusShimejis : Window
     TimeSpan resta;
     DateTime? fim;
     volatile bool focando;
+    volatile bool atualizar = true; // no menu: Atualizar sozinho
+    static bool renascer;
 
     readonly bool[] apertadas = new bool[256];
     readonly Random sorte = new Random();
@@ -120,6 +123,7 @@ public class MeusShimejis : Window
                 RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;
                 new Application().Run(new MeusShimejis());
             }
+        if (renascer) Process.Start(Assembly.GetExecutingAssembly().Location); // já é a versão nova, e a trava desta já saiu
     }
 
     // Companhia: até dois bonecos que só passeiam. Relógio, sites e preferências ficam com o principal, que é o dono deles.
@@ -215,6 +219,7 @@ public class MeusShimejis : Window
             new Thread(Vigiar) { IsBackground = true }.Start();
             new Thread(LerPedacos) { IsBackground = true }.Start();
             new Thread(seguidor.Rodar) { IsBackground = true }.Start();
+            new Thread(() => Atualizacao.Vigiar(() => atualizar)) { IsBackground = true }.Start();
             Falar("Clique em mim! Para estudar: botão direito, Começar foco.", 9);
             foreach (Personagem salvo in Achar(string.Join(";", nomesSalvos)).ToArray()) Acompanhar(salvo);
         };
@@ -1313,8 +1318,12 @@ public class MeusShimejis : Window
         Falar(string.Format(Roteiro.NaVozDe(personagem, feitas % rodadas == 0 ? "Ciclo completo! Descanse {0} minutos." : "Acabou! Descanse {0} minutos."), Duracao), 10);
     }
 
+    // Abrir de novo zera o pomodoro e corta a cena: só vale sem foco nem pausa no meio, sem ninguém interagindo e sem menu aberto ou personagem na mão.
+    bool PodeRenascer { get { return dono == null && fim == null && !descanso && feitas == 0 && resta == TimeSpan.FromMinutes(minutos) && encontro == null && Mouse.Captured == null; } }
+
     void AtualizarRelogio(DateTime agora)
     {
+        if (Atualizacao.Pronta && !renascer && PodeRenascer) { renascer = true; Salvar(); Dispatcher.BeginInvoke(new Action(Close)); } // fecha depois deste quadro
         if (fim != null && agora >= fim) { AcabarEtapa(agora); SystemSounds.Exclamation.Play(); }
         Comemorar(agora);
         TimeSpan falta = fim == null ? resta : fim.Value - agora;
@@ -1484,6 +1493,7 @@ public class MeusShimejis : Window
         menu.Items.Add(quanto);
         menu.Items.Add(new Separator());
         menu.Items.Add(Item("Sites bloqueados...", () => { LerSites(); Process.Start("notepad.exe", "\"" + ArquivoSites + "\""); }));
+        menu.Items.Add(Item("Atualizar sozinho", () => { atualizar = !atualizar; Salvar(); }, atualizar));
         menu.Items.Add(Item("Fechar", Close));
         // Sem ficar na frente, o menu não some ao clicar fora dele.
         SetForegroundWindow(new WindowInteropHelper(clicado).Handle);
@@ -1575,7 +1585,7 @@ public class MeusShimejis : Window
     void Salvar()
     {
         if (dono != null) return;
-        File.WriteAllText(ArquivoPreferencias, string.Join("|", ((int)Left).ToString(), ((int)Top).ToString(), minutos.ToString(), personagem.Nome, tamanho, passear ? "passeia" : "quieto", pausa.ToString(), longa.ToString(), rodadas.ToString(), emendar ? "emenda" : "espera", string.Join(";", amigos.Select(q => q.personagem.Nome)), dia.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + ";" + focosHoje, string.Join(",", trios)), Encoding.UTF8);
+        File.WriteAllText(ArquivoPreferencias, string.Join("|", ((int)Left).ToString(), ((int)Top).ToString(), minutos.ToString(), personagem.Nome, tamanho, passear ? "passeia" : "quieto", pausa.ToString(), longa.ToString(), rodadas.ToString(), emendar ? "emenda" : "espera", string.Join(";", amigos.Select(q => q.personagem.Nome)), dia.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + ";" + focosHoje, string.Join(",", trios), atualizar ? "atualiza" : "fica"), Encoding.UTF8);
     }
 
     void LerPreferencias()
@@ -1597,6 +1607,7 @@ public class MeusShimejis : Window
         string[] f = p.Length > 11 ? p[11].Trim().Split(';') : new string[0];
         if (f.Length == 2 && DateTime.TryParseExact(f[0], "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out dia)) int.TryParse(f[1], out focosHoje);
         if (p.Length > 12) trios = p[12].Trim().Split(',').Select(t => NomeDoTrio(Achar(t))).Where(t => t.Split(';').Length == 3).Distinct().Take(MaximoDeTrios).ToList();
+        atualizar = p.Length < 14 || p[13].Trim() != "fica";
         // Se o monitor onde ele estava foi desligado, fica na posição padrão.
         var telas = new Rect(SystemParameters.VirtualScreenLeft, SystemParameters.VirtualScreenTop, SystemParameters.VirtualScreenWidth, SystemParameters.VirtualScreenHeight);
         if (telas.Contains(new Point(x + 100, y + 120))) { Left = x; Top = y; }

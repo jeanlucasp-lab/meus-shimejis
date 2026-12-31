@@ -9,7 +9,7 @@ $registro = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\MeusShime
 Get-Process MeusShimejis -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process $_; [void]$_.WaitForExit(5000) }
 
 if ($Remover) {
-    'MeusShimejis.exe', 'preferencias.txt', 'sites.txt', 'vistas.txt', 'instalar.ps1' | ForEach-Object { "$destino\$_" } | Where-Object { Test-Path $_ } | Remove-Item
+    'MeusShimejis.exe', 'MeusShimejis.exe.antigo', 'MeusShimejis.exe.novo', 'preferencias.txt', 'sites.txt', 'vistas.txt', 'instalar.ps1' | ForEach-Object { "$destino\$_" } | Where-Object { Test-Path $_ } | Remove-Item
     if (Test-Path $atalho) { Remove-Item $atalho }
     if (Test-Path $registro) { Remove-Item $registro }
     if (-not (Get-ChildItem $destino -ErrorAction SilentlyContinue)) { Remove-Item $destino -ErrorAction SilentlyContinue }

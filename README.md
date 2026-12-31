@@ -9,7 +9,8 @@ Seus personagens favoritos vivem na tela: andam, voam, escalam e fazem cenas. No
 - 13 personagens, até três na tela, cada um com o seu jeito de andar, falar e reagir
 - mais de mil conversas e cenas entre eles
 - pomodoro com pausas e bloqueio de sites que distraem
-- sem internet, sem anúncio e sem guardar nada do que você digita
+- sem anúncio e sem guardar nada do que você digita; a internet serve só para buscar versão nova
+- depois de instalado, atualiza sozinho
 
 ## Como instalar
 
@@ -29,7 +30,13 @@ powershell -ExecutionPolicy Bypass -File codigo\compilar.ps1
 powershell -ExecutionPolicy Bypass -File codigo\instalar.ps1
 ```
 
-Ele abre sozinho e passa a aparecer no Menu Iniciar. Para atualizar, repita os passos.
+Ele abre sozinho e passa a aparecer no Menu Iniciar.
+
+### Atualização automática
+
+Instalou uma vez, não precisa voltar aqui. De hora em hora ele procura versão nova nas [publicações](../../releases) deste projeto, baixa, confere se o arquivo chegou inteiro e abre de novo já atualizado. Nunca faz isso no meio de um foco, de uma pausa ou de uma cena: espera acabar. Os seus ajustes continuam iguais.
+
+Para desligar, clique com o botão direito e desmarque **Atualizar sozinho**. **Desligue também se você mudou as falas ou o código:** a versão nova apagaria a sua mudança. A versão anterior fica guardada na pasta do programa, como `MeusShimejis.exe.antigo`.
 
 ## Como usar
 
@@ -52,6 +59,7 @@ Ele abre sozinho e passa a aparecer no Menu Iniciar. Para atualizar, repita os p
 | Deixar quieto na mesinha | Botão direito > Passear pela tela |
 | Fazer carinho | Clico no personagem e seguro |
 | Escolher os sites | Botão direito > Sites bloqueados, um por linha, e salvo |
+| Parar de atualizar sozinho | Botão direito > Atualizar sozinho |
 | Fechar | Botão direito > Fechar |
 | Desinstalar | Configurações do Windows > Aplicativos > Meus Shimejis (apaga também os ajustes) |
 
@@ -93,14 +101,14 @@ O principal só participa com "Passear pela tela" ligado. Arrastar alguém, come
 
 Você também pode jogar um em cima do outro: solte acima de alguém que esteja no chão da tela, e os dois reagem.
 
-Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica como), rode o `compilar.ps1` e depois o `instalar.ps1`.
+Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica como), rode o `compilar.ps1` e depois o `instalar.ps1`. Antes, desligue **Atualizar sozinho**, senão a próxima versão apaga a sua mudança.
 
 ## O que tem na pasta
 
 - `MeusShimejis.exe`: o programa montado. O instalado é uma cópia dele, em `%LOCALAPPDATA%\Programs\Meus Shimejis`.
-- `sites.txt` e `preferencias.txt`: criados pelo programa, ao lado dele. Guardam os sites, o seu personagem, tamanho e lugar, quantos focos você fez no dia e os seus trios.
+- `sites.txt` e `preferencias.txt`: criados pelo programa, ao lado dele. Guardam os sites, o seu personagem, tamanho e lugar, quantos focos você fez no dia e os seus trios e se ele atualiza sozinho.
 - `vistas.txt`: as cenas que já passaram. Pode apagar para começar de novo.
-- `codigo/`: `MeusShimejis.cs` (funcionamento), `Fichas.cs` (cada personagem: cores, corpo, pose e rosto), `Cenas.cs` (cenas e falas de um só), `Pegadas.cs` (reação de cada um ao ser pego com o mouse), `Quedas.cs` (ao ser jogado), `Batidas.cs` (quando cai em cima de outro), `Dias.cs` (sono, comemoração e pausa pulada), `Encontros.cs` (movimentos das interações), `encontros.txt` (falas das interações), `Objetos.cs` (armas e objetos), `Personagens.cs` (rosto e cabelo), `Boneco.cs` (poses e movimento), `compilar.ps1`, que monta o programa de novo, e `instalar.ps1`, que instala ou atualiza neste PC (rode depois do `compilar.ps1`).
+- `codigo/`: `MeusShimejis.cs` (funcionamento), `Fichas.cs` (cada personagem: cores, corpo, pose e rosto), `Cenas.cs` (cenas e falas de um só), `Pegadas.cs` (reação de cada um ao ser pego com o mouse), `Quedas.cs` (ao ser jogado), `Batidas.cs` (quando cai em cima de outro), `Dias.cs` (sono, comemoração e pausa pulada), `Encontros.cs` (movimentos das interações), `encontros.txt` (falas das interações), `Atualizacao.cs` (busca de versão nova), `Objetos.cs` (armas e objetos), `Personagens.cs` (rosto e cabelo), `Boneco.cs` (poses e movimento), `compilar.ps1`, que monta o programa de novo, e `instalar.ps1`, que instala ou atualiza neste PC (rode depois do `compilar.ps1`).
 - `GUIA-DE-PERSONAGENS.md`: como criar um personagem do zero e o histórico das mudanças. `ferramentas/` tira fotos do programa para conferir o desenho.
 - `PROJETO.md`: o arquivo base, com as regras e decisões do projeto. `personagens/` tem a personalidade de cada um, `PENDENCIAS.md` tem as ideias para depois e `CLAUDE.md` faz o Claude ler o arquivo base sozinho.
 - `CONTRIBUTING.md`: como contribuir. `AVISO.md`: de quem são os personagens. `LICENSE`: a licença. `.github/`: a conferência automática do GitHub.
@@ -116,7 +124,8 @@ Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica 
 - O Gojo puxa a venda para o pescoço quando fica sério ou encantado, e depois põe de volta.
 - A Ashley e o Leon aparecem nas cenas um do outro. Se os dois já estiverem na tela, essas cenas esperam.
 - Num vídeo ou jogo em tela cheia, ele some e volta depois.
-- Ele percebe que uma tecla foi apertada para mexer a mão. Não guarda nem envia o que você digita, e não usa internet.
+- Ele percebe que uma tecla foi apertada para mexer a mão. Não guarda nem envia o que você digita.
+- A internet é usada só para procurar e baixar versão nova do GitHub. O programa não manda nada sobre você; o GitHub vê o que qualquer site vê, como o seu endereço de internet.
 
 ## Contribuir
 
