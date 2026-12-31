@@ -64,6 +64,7 @@ Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as 
 
 ## Já feito
 
+- Atualização automática de quem já instalou.
 - Repositório pronto para código aberto: licença, aviso sobre os personagens, instalação, como contribuir e conferência automática.
 - Revisão geral: objetos cortados na borda, cabelo serrilhado do Mahito derretendo, capa do Thor de bruços, programa mais leve e um teste que mexe em tudo ao acaso.
 - Balão de fala discreto: escuro, meio transparente e com uma linha por vez.

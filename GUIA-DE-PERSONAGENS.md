@@ -481,13 +481,14 @@ Depois rode `ferramentas\fotos.exe` com um destes:
 | `cruzar` | dois correm um para o outro 120 vezes: confere que às vezes fazem cena, às vezes só passam, e que ninguém é arrastado |
 | `balao saida.png` | mostra o balão de cada um em fundo claro e escuro, e confere se todas as falas cabem nele |
 | `dia` | simula um dia de focos, pausas puladas e a virada das 5 da manhã |
+| `atualizar` | um GitHub de mentira neste computador: confere que só troca o programa por versão mais nova e inteira, e que não abre de novo no meio do foco |
 | `conferir` | confere as falas, se alguém desliza parado numa cena, se os clarões cabem na janela e se o seguidor da rolagem acha quanto a caixa andou |
 | `cenas Mahito saida.png 0.6` | todos os passos de todas as cenas dele, mais a noite, a festa e a rolagem, em uma imagem só |
 | `cortes 0 4` | o que sai da janela em cada cena, virado para os dois lados; pular e quantos (1 minuto para os 14, em quatro partes). O desenho cabe de -60 a 320 na largura. Raio e fumaça que vêm de cima podem aparecer na lista |
 | `baguncar 1 50` | mexe em tudo ao acaso por 50 segundos: pega, sacode, solta, cutuca e clica no menu, com o tempo acelerado. Acusa quem quebra, trava, fica pendurado ou sai da tela. O número é o sorteio: o mesmo número repete quase a mesma bagunça |
 | `custo` | quanto custa um quadro de cada um: contas, montagem e pintura |
 
-`ferramentas\medir.ps1` mede o uso do processador e da memória. Referência: 3 personagens no Pequeno gastam uns 9 segundos de processador em 40 segundos e cerca de 95 MB; se os três têm o cabelo em mechas, uns 15 segundos e 105 MB. Com um filme em tela cheia, eles somem e gastam menos de um terço.
+`ferramentas\medir.ps1` mede o uso do processador e da memória. Referência: 3 personagens no Pequeno gastam uns 9 segundos de processador em 40 segundos e cerca de 95 MB; se os três têm o cabelo em mechas, uns 15 segundos e 105 MB. Com um filme em tela cheia, eles somem e gastam menos de um terço. No Grande, três com mechas gastam uns 15 segundos em 26. Mudou muito? Atualize os requisitos no README.
 
 O que mais pesa é pintar bordas suaves: cada mecha nova custa em todo quadro. Três cuidados mantêm o programa leve:
 
@@ -503,6 +504,7 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
+- **31/12/2026: atualização automática.** O programa instalado busca versão nova no GitHub de hora em hora, confere a soma do arquivo, troca e abre de novo quando está livre (`Atualizacao.cs`; opção **Atualizar sozinho** no menu). O número da versão é a hora em que foi montada (`compilar.ps1`). Cada mudança em `codigo/` ou `icone/` na `main` publica uma versão (`publicar.yml`), depois de montar, testar e abrir o programa. `conferir` e `atualizar` agora avisam o GitHub quando falham.
 - **31/12/2026: código aberto.** Licença MIT, `README.md` (era `LEIA-ME.md`) com o passo a passo de instalação, `CONTRIBUTING.md`, `AVISO.md` com os donos dos personagens e conferência automática no GitHub. A camiseta do Johnny trocou o logotipo do jogo por uma estampa nossa (`Estampa`, em `Objetos.cs`), e o programa não usa mais nenhuma imagem de fora.
 - **31/12/2026: revisão geral.** Todas as cenas, poses, gestos e coreografias dos 14 fotografados e conferidos. O derretimento do Mahito perdeu a serrilha no cabelo; o carro da Olivia, o armário e o ratinho da Ashley, o Dum-E do Tony, o Hawk do Meliodas e outros objetos não são mais cortados pela borda da janela no tamanho Grande (`Folga`, em `Boneco.cs`); de bruços, a capa do Thor cai sobre as costas. O programa ficou mais leve, e quase para quando há filme em tela cheia. Comandos novos: `cenas`, `cortes`, `baguncar` e `custo`.
 - **31/12/2026: menu completo em todos.** Qualquer personagem abre o mesmo menu, montado pelo principal em `MontarMenu(clicado)`. Item novo que muda só um personagem usa `clicado`; o que vale para o programa fica no principal. O teste está em `trios`.

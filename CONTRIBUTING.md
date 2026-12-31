@@ -14,7 +14,7 @@ Correções, ideias e personagens novos são bem-vindos. O programa e os textos 
 2. Depois de mexer, rode o `compilar.ps1`. Ele monta o programa e acusa fala, voz ou arquivo que faltar.
 3. Mexeu em desenho ou movimento? Monte a [ferramenta de fotos](GUIA-DE-PERSONAGENS.md#ferramenta-de-fotos), rode os testes da parte que mudou e ponha uma foto de antes e outra de depois no pull request.
 4. Atualize o [guia](GUIA-DE-PERSONAGENS.md): a parte que mudou e uma linha no histórico.
-5. Abra o pull request. O GitHub roda o `compilar.ps1` sozinho.
+5. Abra o pull request. O GitHub roda o `compilar.ps1` sozinho. Mudança aceita que mexe no programa vira versão nova e chega a quem já instalou.
 
 ## Personagem novo
 
@@ -25,7 +25,7 @@ Siga a [REGRA](REGRA.md) na ordem. Ele precisa de desenho, personalidade própri
 - Imagem, som, fonte ou logotipo de outra pessoa ou empresa. Todo desenho é feito no código deste projeto.
 - Letra de música, romance ou conteúdo sexual.
 - Fato inventado sobre pessoa real.
-- Uso de internet, ou qualquer coisa que guarde o que a pessoa digita ou lê.
+- Uso de internet fora da busca de versão nova, ou qualquer coisa que guarde o que a pessoa digita ou lê.
 - Biblioteca para instalar.
 
 Ao enviar uma mudança, você concorda que ela seja publicada com a [licença MIT](LICENSE).

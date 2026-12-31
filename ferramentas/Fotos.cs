@@ -378,12 +378,13 @@ public static class Fotos
     [STAThread]
     static void Main(string[] a)
     {
-        if (a[0] == "conferir") { var e = Roteiro.Conferir().Concat(Cortados()).Concat(Seguindo()).ToArray(); foreach (string x in e) Console.WriteLine(x); Console.WriteLine(e.Length + " erros"); return; }
+        if (a[0] == "conferir") { var e = Roteiro.Conferir().Concat(Cortados()).Concat(Seguindo()).ToArray(); foreach (string x in e) Console.WriteLine(x); Console.WriteLine(e.Length + " erros"); Environment.ExitCode = Math.Min(1, e.Length); return; }
         if (a[0] == "encontro") { Encontrar(a); return; }
         if (a[0] == "filme") { Vivo.Filme(a); return; }
         if (a[0] == "rolar") { Vivo.Rolar(a); return; }
         if (a[0] == "baguncar") { Vivo.Baguncar(int.Parse(a[1]), double.Parse(a[2])); return; }
         if (a[0] == "dia") { Vivo.Dia(); return; }
+        if (a[0] == "atualizar") { Vivo.Atualizar(); return; }
         if (a[0] == "balao") { Vivo.Balao(a[1]); return; }
         if (a[0] == "puxar") { Vivo.Puxar(); return; }
         if (a[0] == "bater") { Vivo.Bater(a.Length > 1 ? int.Parse(a[1]) : -1); return; }
@@ -670,6 +671,56 @@ static class Vivo
     }
 
     // Um dia de estudo sem esperar o relógio: conta os focos, comemora, reclama da pausa pulada, guarda no arquivo e vira às 5 da manhã.
+    // Um GitHub de mentira, neste computador: só troca o programa quando a versão é mais nova e o arquivo chegou inteiro.
+    public static void Atualizar()
+    {
+        string pasta = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "atualizar-shimejis-" + System.Diagnostics.Process.GetCurrentProcess().Id), exe = System.IO.Path.Combine(pasta, "MeusShimejis.exe");
+        Directory.CreateDirectory(pasta);
+        var paginas = new Dictionary<string, byte[]>(); var pedidos = new List<string>(); int porta = 20000 + System.Diagnostics.Process.GetCurrentProcess().Id % 20000;
+        var servidor = new System.Net.HttpListener(); servidor.Prefixes.Add("http://localhost:" + porta + "/"); servidor.Start();
+        new System.Threading.Thread(() =>
+        {
+            try { while (true) { var c = servidor.GetContext(); byte[] b; lock (paginas) { pedidos.Add(c.Request.Url.AbsolutePath); if (!paginas.TryGetValue(c.Request.Url.AbsolutePath, out b)) { c.Response.StatusCode = 404; b = new byte[0]; } } c.Response.OutputStream.Write(b, 0, b.Length); c.Response.Close(); } }
+            catch (System.Net.HttpListenerException) { } catch (ObjectDisposedException) { }
+        }) { IsBackground = true }.Start();
+        byte[] velho = { 1, 2, 3 }, novo = { 9, 8, 7, 6 }; string soma; using (var s = System.Security.Cryptography.SHA256.Create()) soma = BitConverter.ToString(s.ComputeHash(novo)).Replace("-", "");
+        var minha = new Version(2026, 1231, 1000, 0);
+        Action<string, string, bool, byte[]> caso = (nome, aviso, troca, programa) =>
+        {
+            foreach (string f in Directory.GetFiles(pasta)) File.Delete(f);
+            File.WriteAllBytes(exe, velho); lock (paginas) { paginas.Clear(); pedidos.Clear(); if (aviso != null) paginas["/latest/download/versao.txt"] = System.Text.Encoding.ASCII.GetBytes(aviso); if (programa != null) paginas["/download/v2027.101.5.0/MeusShimejis.exe"] = programa; }
+            bool trocou = false; string erro = "";
+            using (File.Open(exe, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete)) // como o Windows segura um programa aberto
+                try { trocou = (bool)typeof(Atualizacao).GetMethod("Buscar", Tudo).Invoke(null, new object[] { "http://localhost:" + porta, exe, minha }); }
+                catch (System.Reflection.TargetInvocationException x) { erro = x.InnerException.GetType().Name; }
+            bool certo = trocou == troca && File.ReadAllBytes(exe).SequenceEqual(troca ? novo : velho) && (erro == "" || erro == "WebException") && (!troca || File.ReadAllBytes(exe + ".antigo").SequenceEqual(velho)) && !File.Exists(exe + ".novo");
+            Confere(certo, nome + (erro != "" ? " (" + erro + ")" : ""));
+        };
+        caso("versão mais nova: troca e guarda a antiga", "2027.101.5.0 " + soma + "\r\n", true, novo);
+        caso("a mesma versão: não mexe", minha + " " + soma, false, novo);
+        caso("versão mais velha: não mexe", "2026.1230.2359.59 " + soma, false, novo);
+        caso("arquivo que chegou pela metade: não mexe", "2027.101.5.0 " + soma, false, new byte[] { 9, 8 });
+        caso("aviso estragado: não mexe", "<html>erro</html>", false, novo);
+        caso("caminho no lugar da versão: não mexe", "../../outro " + soma, false, novo);
+        caso("aviso sem o programa: não mexe", "2027.101.5.0 " + soma, false, null);
+        caso("nada publicado: não mexe", null, false, null);
+        servidor.Close(); caso("sem internet: não mexe", null, false, null);
+        Directory.Delete(pasta, true);
+        Confere(!(bool)typeof(Atualizacao).GetMethod("Instalado", Tudo).Invoke(null, new object[] { typeof(Atualizacao).Assembly.Location }), "fora da pasta de instalação, não procura");
+
+        string arquivo = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferencias.txt");
+        File.WriteAllText(arquivo, "700|500|50|Thor|Pequeno|passeia|5|15|4|emenda|", System.Text.Encoding.UTF8);
+        var m = new MeusShimejis(); m.Show(); ((System.Windows.Threading.DispatcherTimer)Le(m, "quadros")).Stop();
+        Confere((bool)Le(m, "atualizar"), "ajuste antigo abre com a atualização ligada");
+        Confere((bool)Le(m, "PodeRenascer"), "parado: pode abrir de novo");
+        Faz(m, "Alternar"); Confere(!(bool)Le(m, "PodeRenascer"), "no foco: espera");
+        Poe(m, "fim", (DateTime?)DateTime.Now.AddMinutes(20)); Faz(m, "Alternar"); Confere(!(bool)Le(m, "PodeRenascer"), "foco parado no meio: espera");
+        Faz(m, "Etapa", true, true, DateTime.Now); Confere(!(bool)Le(m, "PodeRenascer"), "na pausa: espera");
+        Faz(m, "Recomecar"); Confere((bool)Le(m, "PodeRenascer"), "acabou: pode de novo");
+        Poe(m, "atualizar", false); Faz(m, "Salvar"); var outra = new MeusShimejis(); Confere(!(bool)Le(outra, "atualizar"), "desligada no menu, continua desligada depois de fechar");
+        Console.WriteLine(falhas + " falhas"); Environment.ExitCode = Math.Min(1, falhas);
+    }
+
     public static void Dia()
     {
         string arquivo = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferencias.txt");
