@@ -141,7 +141,7 @@ Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica 
 - `vistas.txt`: as cenas que já passaram. Pode apagar para começar de novo.
 - `codigo/`: `MeusShimejis.cs` (funcionamento), `Fichas.cs` (cada personagem: cores, corpo, pose e rosto), `Cenas.cs` (cenas e falas de um só), `Pegadas.cs` (reação de cada um ao ser pego com o mouse), `Quedas.cs` (ao ser jogado), `Batidas.cs` (quando cai em cima de outro), `Dias.cs` (sono, comemoração e pausa pulada), `Encontros.cs` (movimentos das interações), `encontros.txt` (falas das interações), `Atualizacao.cs` (busca de versão nova), `Instalar.cs` (instala no primeiro clique), `Objetos.cs` (armas e objetos), `Personagens.cs` (rosto e cabelo), `Boneco.cs` (poses e movimento), `compilar.ps1`, que monta o programa de novo, e `instalar.ps1`, que instala ou atualiza neste PC (rode depois do `compilar.ps1`).
 - `GUIA-DE-PERSONAGENS.md`: como criar um personagem do zero e o histórico das mudanças. `ferramentas/` tira fotos do programa para conferir o desenho.
-- `PROJETO.md`: o arquivo base, com as regras e decisões do projeto. `personagens/` tem a personalidade de cada um, `PENDENCIAS.md` tem as ideias para depois e `CLAUDE.md` faz o Claude ler o arquivo base sozinho.
+- `PROJETO.md`: o arquivo base, com as regras e decisões do projeto. `personagens/` tem a personalidade de cada um e `PENDENCIAS.md` tem as ideias para depois.
 - `CONTRIBUTING.md`: como contribuir. `AVISO.md`: de quem são os personagens. `LICENSE`: a licença. `.github/`: a conferência automática do GitHub.
 - `icone/`: o ícone.
 - `personagens.png`: foto de todos os personagens.
