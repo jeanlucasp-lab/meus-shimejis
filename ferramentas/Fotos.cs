@@ -693,7 +693,7 @@ static class Vivo
             using (File.Open(exe, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete)) // como o Windows segura um programa aberto
                 try { trocou = (bool)typeof(Atualizacao).GetMethod("Buscar", Tudo).Invoke(null, new object[] { "http://localhost:" + porta, exe, minha }); }
                 catch (System.Reflection.TargetInvocationException x) { erro = x.InnerException.GetType().Name; }
-            bool certo = trocou == troca && File.ReadAllBytes(exe).SequenceEqual(troca ? novo : velho) && (erro == "" || erro == "WebException") && (!troca || File.ReadAllBytes(exe + ".antigo").SequenceEqual(velho)) && !File.Exists(exe + ".novo");
+            bool certo = trocou == troca && File.ReadAllBytes(exe).SequenceEqual(troca ? novo : velho) && (erro == "" || erro == "WebException" || erro == "IOException") && (!troca || File.ReadAllBytes(exe + ".antigo").SequenceEqual(velho)) && !File.Exists(exe + ".novo");
             Confere(certo, nome + (erro != "" ? " (" + erro + ")" : ""));
         };
         caso("versão mais nova: troca e guarda a antiga", "2027.101.5.0 " + soma + "\r\n", true, novo);

@@ -23,11 +23,14 @@ public static class Atualizacao
         Thread.Sleep(20000); // deixa o Windows acabar de ligar
         while (!Pronta)
         {
+            int minutos = 60;
             try { Pronta = ligada() && Buscar(Origem, eu.Location, eu.GetName().Version); }
-            catch (WebException) { } // sem internet: tenta na próxima volta
-            catch (IOException) { }
-            catch (UnauthorizedAccessException) { }
-            Thread.Sleep(TimeSpan.FromHours(1));
+            catch (Exception e) // sem internet, disco cheio, arquivo pela metade: nada disso pode fechar o programa
+            {
+                minutos = 5;
+                try { File.WriteAllText(Path.Combine(Path.GetDirectoryName(eu.Location), "atualizacao.txt"), DateTime.Now + " não atualizou: " + e.Message); } catch (IOException) { } catch (UnauthorizedAccessException) { }
+            }
+            Thread.Sleep(TimeSpan.FromMinutes(minutos));
         }
     }
 
@@ -42,7 +45,7 @@ public static class Atualizacao
             if (p.Length != 2 || !Version.TryParse(p[0], out nova) || nova <= minha) return false;
             programa = web.DownloadData(origem + "/download/v" + nova + "/MeusShimejis.exe");
             using (var soma = SHA256.Create())
-                if (!string.Equals(BitConverter.ToString(soma.ComputeHash(programa)).Replace("-", ""), p[1], StringComparison.OrdinalIgnoreCase)) return false;
+                if (!string.Equals(BitConverter.ToString(soma.ComputeHash(programa)).Replace("-", ""), p[1], StringComparison.OrdinalIgnoreCase)) throw new IOException("o arquivo da versão " + nova + " não chegou inteiro");
         }
         File.WriteAllBytes(exe + ".novo", programa);
         File.Delete(exe + ".antigo");
