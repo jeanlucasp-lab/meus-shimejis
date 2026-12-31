@@ -1,0 +1,49 @@
+name: Relatar um problema
+description: Avise sobre algo que não funcionou no programa
+title: "[problema]: "
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Quanto mais detalhe, mais fácil de resolver. Não precisa preencher tudo.
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que deu errado e, se puder, o que você esperava que acontecesse.
+      placeholder: "Ex.: joguei o Thor para o alto e o programa fechou."
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como fazer acontecer de novo?
+      description: Os passos para o problema aparecer, se você souber.
+      placeholder: |
+        1. Abri o programa
+        2. Comecei o foco
+        3. ...
+  - type: input
+    id: quem
+    attributes:
+      label: Qual personagem estava na tela?
+      placeholder: "Ex.: Johnny Silverhand e Billie Eilish"
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Qual Windows?
+      options:
+        - Windows 11
+        - Windows 10
+        - Outro ou não sei
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do programa (se souber)
+      description: "Não é obrigatório. Aparece no nome do arquivo que você baixou, como v2026.1231.1232."
+  - type: textarea
+    id: extra
+    attributes:
+      label: Mais alguma coisa?
+      description: Se há um arquivo atualizacao.txt na pasta do programa, pode colar o conteúdo aqui. Um print também ajuda.
