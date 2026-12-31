@@ -134,6 +134,14 @@ Você também pode jogar um em cima do outro: solte acima de alguém que esteja 
 
 Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica como), rode o `compilar.ps1` e depois o `instalar.ps1`. Antes, desligue **Atualizar sozinho**, senão a próxima versão apaga a sua mudança.
 
+## Solução de problemas
+
+- **Na primeira vez, o Windows mostra uma tela azul ("não conhecemos este programa").** É o SmartScreen, porque o programa não é assinado. Clique em **Mais informações > Executar assim mesmo**. Acontece só nessa primeira vez; as atualizações não passam por isso.
+- **Dei dois cliques e não apareceu nada.** Ele se instala sem janela e abre sozinho. Se não aparecer, procure "Meus Shimejis" no Menu Iniciar. Só roda uma cópia por vez: se já estava aberto, não abre outra.
+- **O antivírus reclamou ou apagou o arquivo.** Por não ser assinado, alguns antivírus desconfiam. Libere o `MeusShimejis.exe` ou tire-o da quarentena. O código é aberto: dá para conferir tudo aqui ou montar você mesmo.
+- **Não está atualizando sozinho.** Precisa de internet. Veja se **Atualizar sozinho** está marcado (botão direito no personagem). O último erro fica em `atualizacao.txt`, na pasta do programa.
+- **Quero tirar do computador.** **Configurações do Windows > Aplicativos > Meus Shimejis**.
+
 ## O que tem na pasta
 
 - `MeusShimejis.exe`: o programa montado. O instalado é uma cópia dele, em `%LOCALAPPDATA%\Programs\Meus Shimejis`.
