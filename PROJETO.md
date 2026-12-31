@@ -73,7 +73,7 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - A luz vem da frente e de cima, igual para todos. A sombra é a própria cor, mais funda, e só o metal reflete em faixas (`Iluminar`, em `Personagens.cs`).
 - O código é aberto, com a licença MIT. Os personagens são desenhos de fã e ficam fora da licença: não vender. O [AVISO](AVISO.md) diz de quem é cada um; personagem novo entra nele.
 - Nenhuma imagem, som ou logotipo de fora entra no repositório. Tudo é desenhado no código.
-- Nada de letra de música, romance ou conteúdo sexual. A Billie e a Olivia são pessoas reais: só tom amigável, sem inventar fato da vida delas.
+- Nada de letra de música, romance ou conteúdo sexual. Citar com carinho o amor que o personagem já tem na história dele pode, como o Meliodas com a Elizabeth (pedido de 31/12/2026). A Billie e a Olivia são pessoas reais: só tom amigável, sem inventar fato da vida delas.
 - Por enquanto, interação nova é só entre os personagens. A única com quem usa o programa é a reação ao ser pego com o mouse, pedida em 31/12/2026. As outras ideias de interação com quem usa o programa ficam em [PENDENCIAS](PENDENCIAS.md), para depois.
 - O programa não guarda o que é digitado. A internet serve só para buscar versão nova no GitHub, pedido de 31/12/2026: nada é enviado.
 - **A comunidade participa pelos formulários em `.github/ISSUE_TEMPLATE` e pela aba Discussions.** Sugestão é ponto de partida: frase e fato são conferidos na fonte antes de virar fala, e o personagem segue a [REGRA](REGRA.md) inteira.

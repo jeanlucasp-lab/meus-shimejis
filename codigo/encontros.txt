@@ -85,7 +85,7 @@
 2f Meu bar anda nas costas de uma porca! | 1r E a vigilância sanitária? | 2p Nunca alcançou a gente! Hehe.
 1p Tá, essa espada tá quebrada, chefia. | 2f Eu sei! | 1n Quer que eu conserte? | 2s NÃO! Quer dizer... não, valeu. Hehe.
 2f Fiz sopa! Prova! | 1m Hum. Hum... | 1s Sexta-feira, chama a ambulância. | 2f Gostou, né?
-1n Seu negócio dá prejuízo há quantos anos? | 2f Uns dez! | 1t E você RI? | 2f A casa tá sempre cheia, ué.
+1p Você fala dessa Elizabeth a cada duas frases. | 2f Só duas? Hehe. | 1t Eu faço igual com a Pepper. | 2f Ih, freguês. Já era pra você!
 @contra 2 espada | 2p Pode bater, freguês. Bate com vontade! | 1s O MEU soco? Ele me deu o MEU soco?! | 2f Hehe. Com gorjeta.
 @carona | 2f Ô, lata! Me dá uma carona? | 2e Opa! Daqui dá pra ver a taverna! | 1t Como pesa! São três mil anos de sopa?!
 @brinde 2 caneca | 2fE A primeira é por conta da casa! | 1p A segunda eu pago. | 2f Então a terceira é por conta da casa também!
@@ -193,7 +193,7 @@
 2f Prova a minha sopa, capitão! | 1m Eu já comi bota cozida na guerra. | 2f E aí? | 1z Que saudade da bota.
 2p Ô, freguês, que "A" é esse na testa? | 1n De América. | 2f Ah! Achei que era a sua nota!
 1n Tenho um time difícil. Um some, um grita, um voa. | 2f Só isso? O meu tentou se matar entre si na terça!
-1z A gente fica pra trás, e eles vão embora. | 2z É. | 2f Mas hoje a mesa tá cheia, ó! Senta aí.
+1z A gente fica pra trás, e eles vão embora. | 2z A Elizabeth sempre vai. E eu acho ela de novo. | 1n E você não cansa? | 2f Ué, você cansaria? Senta aí.
 @contra 2 espada | 1b Lá vai meu melhor gancho, garoto! | 1s Mas esse gancho era MEU! | 2p Hehe. Tava sobrando, eu devolvi.
 @salto 2 | 2f Abaixa aí que eu pulo! | 1f Ora, você quica, garoto! | 2e Mais uma! Mais uma!
 @brinde caneca | 1n Eu não fico bêbado, sabia? | 2e Opa! O freguês perfeito! | 2n Pera. O freguês que mais dá prejuízo.
@@ -373,7 +373,7 @@
 1n Seu bar tá se mexendo. | 2f Tá! É a porca! Hehe. | 1n Beleza. Só queria ter certeza de que não era eu.
 2n Com quem você fala nesse radinho? | 1n Com uma moça. Ela me diz onde ir. | 2p E você obedece? | 1n Nem sempre. Por isso as cicatrizes.
 1n Essa marca no braço tá crescendo? | 2f É tatuagem! | 1n Eles sempre dizem isso.
-2z Já cuidou de alguém teimoso? | 1n Uma noite inteira. | 2f Eu, uns três mil anos! | 1n ...Te pago uma bebida.
+2z Já cuidou de alguém teimoso? | 1n Uma noite inteira. | 2f Eu, a Elizabeth. Três mil anos! | 1n ...Te pago uma bebida.
 @contra 2 espada | 2p Pode chutar, freguês! Eu deixo! | 1s Esse chute era MEU! | 2f Hehe. Toma o troco.
 @brinde 2 caneca | 2fE Opa! E vem com ensopado! | 1m Já senti cheiro de zumbi melhor. | 2p E olha você aí de novo, hehe.
 @salto | 1p Obstáculo baixinho. Tranquilo. | 2b Baixinho QUEM?! | 1f Você, chefe. Mas com respeito.
@@ -442,7 +442,7 @@
 
 = Johnny Silverhand + Meliodas
 2f Toca aqui na sexta! Pago em sopa! | 1b Eu já apanhei menos por mais. | 2p Em cerveja? | 1n Que horas?
-1n Três mil anos e tu ainda ri? | 2f Ué, chorar enche mais o copo, mas espanta freguês! Hehe.
+1n Três mil anos por causa de uma mulher? | 2f Da Elizabeth! Faria mais três. | 1z ...Eu tive uma dessas. Estraguei. | 2n Senta, freguês. Essa é da casa.
 2n Você fuma e não sai cheiro. | 1p Eu não existo, baixinho. | 2p A sua conta existe! Hehe.
 1p "Sete Pecados". Bom nome de banda. | 2f A gente é cavaleiro! | 1n Quem é o baixista? | 2t ...O Ban, acho.
 2n Já fez besteira grande, freguês? | 1n Uma cidade inteira. E você? | 2z Um reino. | 1t Tá. Duas. Bem cheias.
@@ -503,7 +503,7 @@
 = Harry Potter + Meliodas
 2f Bruxo! Eu tenho uma amiga bruxa! | 1n Como ela chama? | 2f Merlin! | 1s MERLIN É MULHER?!
 1n Sua espada tá quebrada. | 2f Eu sei! | 1n Eu sei um feitiço que... | 2s NÃO! Hehe. Deixa assim, freguês.
-1n Uma maldição de três mil anos? | 2n É. | 1t E eu reclamando da minha testa.
+1n Uma maldição de três mil anos? | 2n A Elizabeth esquece. Eu lembro. | 1t E eu reclamando da minha testa. | 2f Mas ela gosta de mim de novo toda vez! Hehe.
 1r Esse porco FALA! | 2f E o seu primo? | 1p Fala também. E ganhou só o rabo.
 2f Fiz torta! | 1m Caramba. Parece... meia? | 2f Quase! | 1s QUASE?!
 @contra 2 espada | 1b Desvia DESSA! | 1s Ele devolve FEITIÇO também?! | 2f Hehe. Feitiço é o mais fácil.
@@ -575,7 +575,7 @@
 = Meliodas + Mahito
 2e Tem um bicho dormindo em você! | 1n Tem. Deixa ele. | 2p E se eu cutucar? | 1b Não. | 2t ...Nossa. Tá bom.
 1f Gostei da costura, freguês! | 2f Gostei do dragão! Ele sai? | 1f Não! | 2p Quer que saia?
-2r Três mil anos! O que você FEZ esse tempo todo? | 1f Fila, principalmente. Hehe.
+2r Três mil anos! O que você FEZ esse tempo todo? | 1f Procurei a Elizabeth. | 2e Posso conhecer ela? | 1b Nem chega perto.
 1f Tem vaga de garçom! | 2e Posso mexer nos clientes? | 1t Não tem mais vaga.
 2e Prova eu! Virei sobremesa! | 1m Hum. | 1f Tá melhor que a minha! | 2b Isso é um INSULTO!
 @contra espada | 2e Vou te amassar todinho! | 2s UÉ! Quem amassou fui EU?! | 1f Hehe. Volta tudo, amigo.
@@ -585,7 +585,7 @@
 @guerra hamburguer | 2p Comida que VOA! | 1b Opa! Com comida não se brinca! | 1t Hum. Olha, até melhorou.
 
 = Meliodas + Sam
-2n Você já perdeu alguém? Tipo... mais de uma vez? | 1z Já. A mesma. | 2z ... | 2n Tá. Me dá um abraço.
+2n Você já perdeu alguém? Tipo... mais de uma vez? | 1z Já. A Elizabeth. Todas as vezes. | 2z ... | 2n Tá. Me dá um abraço.
 1f Mesa pra uma? | 2n Hoje não quero ficar sozinha. | 1f Opa! Mesa pra dois, então! O Hawk conta como meio.
 2p Você ia derrubar essa bandeja agora. | 1f Que band... opa! | 2f Avisei. | 1f Quer emprego?
 1n Se o dia volta, o que muda? | 2n Tipo, só eu. | 1f Boa! Eu tento mudar a sopa. Não muda.
@@ -1020,7 +1020,7 @@
 1f O palco é seu na sexta! | 2e Tem microfone? | 1p Tem uma colher de pau! | 2f Eu FAÇO DAR CERTO!
 2m Hum. Isso é... | 2t Gente do céu, eu tô chorando. | 1f De emoção? | 2t De pimenta.
 2b COMO você fica calmo o tempo todo?! | 1f Eu conto até dez! | 2n E funciona? | 1z Às vezes eu conto três mil anos. Hehe.
-2n Você nunca chora? | 1f Choro! Aí entra freguês. | 2z ...Isso foi muito triste. Posso anotar?
+2n Qual é a história de amor mais triste que você conhece? | 1f A minha com a Elizabeth! | 2t E por que você tá SORRINDO?! | 1f Porque eu achei ela de novo! Hehe.
 1f Meu palco também tem um buraco! | 2s ONDE?! | 1p Você tá quase nele. | 2s AAAH! | 1f Agora tá.
 @brinde tigela | 1f Opa! Ensopado novo: ROXO! | 2e ROXO! ...Pera, roxo não é sabor! | 1f Ela virou tudo. De raiva! Hehe.
 @show 2 microfone | 2f Boa noite, taverna! | 1e A PRIMEIRA RODADA É POR CONTA DELA! | 2s POR CONTA DE QUEM?!
@@ -1191,7 +1191,7 @@
 1m Hum. Isso tá horrível. | 2f Receita sua! | 1f Eu sei! Que orgulho! Hehe.
 1f Quem é mais velho? | 2p Três mil anos! | 1p Três mil e DOIS! | 2f Senta, vô! Hehe.
 1n Seu Hawk também come tudo? | 2f Comeu o cardápio. | 1f O meu comeu a placa!
-2n Ela tá bem, no seu mundo? | 1f Tá. E no seu? | 2z Tá. | 1f Então a rodada é por minha conta.
+2n A Elizabeth tá bem, no seu mundo? | 1f Tá. E no seu? | 2z Tá. | 1f Então a rodada é por minha conta.
 @portal | 1f Opa, uma porta no meio do nada! | 2p Será que tem freguês lá? | 1t Tem. Sou eu de novo. Hehe.
 @sincronia | 1f Vamos servir juntos! | 2f Duas bandejas, um passo! | 1t Xi. Lá se foram as canecas.
 @arremesso | 1p Vou te jogar de levinho. | 2s De levinho QUANTO?! | 1f Opa. Esqueci que você sou eu.

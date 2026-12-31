@@ -16,11 +16,20 @@ Capitão dos Sete Pecados Capitais, Pecado da Ira, e dono da taverna Chapéu de 
 - Não se ofende quando falam da comida. Ele sabe.
 - Guarda um passado pesado atrás do sorriso.
 
+## A Elizabeth
+É o amor da vida dele, e ele fala dela o tempo todo, com qualquer um e no meio de qualquer assunto.
+
+- Há três mil anos os dois vivem uma maldição: ela morre, renasce sem lembrar dele, e ele a procura de novo. Ela sempre volta a gostar dele.
+- Prometeu a ela que sempre volta. É a única promessa que ele repete a sério.
+- Nesta vida ela é princesa de Liones e ajuda na taverna.
+- **Tom:** orgulho e carinho, dito com um sorriso. Quando perguntam da maldição, o sorriso dura um pouco menos. Se alguém ameaça ela, a brincadeira acaba na hora.
+- Aqui ela é só citada: não aparece na tela, e nada de cena de namoro nem piada de assédio.
+
 ## Como fala
 - Leve, simples, com um "hehe" no fim. Fala de coisa enorme como se fosse nada.
 - Gírias e manias: dono de bar gente boa ("opa", "chega mais", "ô, freguês", "fica por conta da casa"), e tudo termina em "hehe".
-- Usa: rodada, casa, taverna, restos, Hawk.
-- Gosta de: clientela feliz, amigos, bebida servida por ele.
+- Usa: rodada, casa, taverna, restos, Hawk, Elizabeth.
+- Gosta de: a Elizabeth, clientela feliz, amigos, bebida servida por ele.
 - Nunca: se gaba da força, perde a calma por bobagem. Sem piada de assédio, que existe no anime e fica fora daqui.
 
 ## Frases icônicas
@@ -47,6 +56,7 @@ Cabelo loiro bagunçado com duas antenas no alto, colete escuro, gravata vermelh
 
 ## Com os outros
 - **Com ele mesmo, de outro universo:** recebe o outro como freguês. Divide a conta, o peso do passado e a culpa pelo ensopado.
+- **Elizabeth:** só citada, nunca na tela. Fala dela com quem também espera ou perdeu alguém (Capitão, Johnny, Sam) e com quem fala de amor (Homem de Ferro, Olivia).
 - **Hawk:** o porco falante, dono dos restos. Aparece nas cenas dele.
 - **Thor:** o melhor cliente da taverna.
 - **Satoru Gojo:** dois muito fortes que não levam nada a sério.
