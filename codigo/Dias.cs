@@ -89,7 +89,7 @@ public static partial class Roteiro
         { "Thor", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 2.2, "levanta", null, Trovao), P(Estado.Acenando, Feliz, 4) },
             Boa = new[] { "UAAAH! Perdão. Foi um bocejo. Derrubei alguma coisa?", "DORME, criatura! Até o trovão põe pijama!" },
-            Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.Caneca, Confete) },
+            Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.CanecaAtras, Confete) },
             Focos = new[] { "{0} BATALHAS! Matem um boi! ...Tá, peçam uma pizza!", "{0} FOCOS! Vou contar isso pro meu pai! Ele vai CHORAR!" },
             Pulou = new[] { "SENTA, cabeça de bigorna! O corpo não é de ferro!", "DE NOVO?! E o LANCHE?! Quem vive sem LANCHE?!" } } },
 
@@ -117,7 +117,7 @@ public static partial class Roteiro
         { "Meliodas", new Dia {
             Noite = new[] { P(Estado.Mania, Boceja, 1.8, "levanta"), P(Estado.Deitado, Feliz, 4) },
             Boa = new[] { "Fechou, freguês! Vai dormir que eu viro as cadeiras. Hehe.", "Ouviu o ronco? É o Hawk. Falta o seu. Hehe." },
-            Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.Caneca, Confete) },
+            Festa = new[] { P(Estado.Mania, Feliz, 4.6, "ergue", Personagem.CanecaAtras, Confete) },
             Focos = new[] { "{0}! Opa, desce uma rodada! De suco. Hehe.", "{0} hoje? Que fome, hein, freguês! Hehe." },
             Pulou = new[] { "Opa, e a aguinha? Nem um golinho? Hehe.", "De novo? O Hawk já tá de olho no teu lanche, hein." }, CaraPulou = Surpreso } },
 

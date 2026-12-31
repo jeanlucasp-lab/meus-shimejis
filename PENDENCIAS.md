@@ -29,6 +29,15 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    - [x] Billie Eilish: desenhado pela referência
    - [x] Olivia Rodrigo: desenhado pela referência
 
+2. **Arrumar as articulações de todos os personagens.** É o maior problema do desenho hoje, segundo a pessoa dona do projeto (31/12/2026). Ombro, cotovelo, punho, quadril, joelho e tornozelo precisam parecer dobras de um corpo, e não tubos emendados.
+
+   Como fazer:
+   1. Fotografar cada personagem em todas as poses e marcar onde a dobra fica ruim. Começar pelas que mais dobram: sentado, na beirada, escalando, na mesinha e pendurado.
+   2. Corrigir na base, que é uma só para todos: `Junta`, `Parte`, `Braco` e `NoOsso`, em `Boneco.cs`. Só depois ajustar o que for de um personagem.
+   3. Mostrar um personagem pronto, antes e depois, e esperar a aprovação antes de passar para os outros.
+
+   Cuidado já combinado: braço chibi é curto. Nada de braço comprido, tipo polvo; na dobra, basta aparecer um pouco do cotovelo.
+
 ## Para depois: interação com você
 
 Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as interações são só entre os personagens: **não comece nenhuma destas sem um pedido.** Nenhuma pode usar internet, ler o texto das janelas, guardar o que é digitado ou mexer no mouse de verdade.
