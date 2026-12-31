@@ -4,6 +4,7 @@ As mudanças que você percebe no programa, da mais nova para a mais antiga. O n
 
 ## 31 de dezembro de 2026
 
+- **Ícone novo.** O programa agora é um cogumelo laranja em fundo azul, o mesmo do [site](https://meus-shimejis.github.io).
 - **Falas com mais personalidade.** Todo mundo ganhou gírias e manias próprias, nas conversas, nas brigas, nas brincadeiras e nas cenas em trio: eles se interrompem, teimam e se zoam. O Tony pensa em voz alta e o Capitão fala como avô.
 - **Meliodas de mãos na nuca.** Agora dá para ver que as mãos estão atrás da cabeça, com o cotovelo aparecendo de cada lado do rosto.
 - **Atualização sem piscar.** O personagem sumia por um instante quando a versão nova entrava. Agora ela aparece no lugar da antiga antes de ela fechar, com a companhia onde estava.
