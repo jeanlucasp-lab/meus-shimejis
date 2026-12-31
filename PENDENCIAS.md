@@ -38,7 +38,30 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
 
    Cuidado já combinado: braço chibi é curto. Nada de braço comprido, tipo polvo; na dobra, basta aparecer um pouco do cotovelo.
 
-3. **Redesenhar o Hawk, o porco do Meliodas.** Ele está muito pequeno e com cara estranha. Antes de desenhar, procurar imagens dele no anime para usar de referência; nenhuma entra no repositório. Aumentar o tamanho ao lado do Meliodas e mostrar o desenho antes de instalar. O desenho fica em `Hawk`, chamado nas cenas do Meliodas (`Cenas.cs`).
+3. **Dar mais conteúdo a cada personagem: o mundo dele.** Pedido de 31/12/2026: eles ainda estão superficiais. Cada um deve falar da própria vida e das pessoas da história dele, e ter **muito mais falas** do que as 14 soltas de hoje.
+
+   Como fazer, um personagem por vez:
+   1. Pesquisar a obra e listar quem faz parte da vida dele: amigos, rivais, família, amor, lugares, acontecimentos e memes.
+   2. Escrever na ficha dele, em `personagens/`, uma parte "O mundo dele": quem é cada pessoa e **como ele fala dela**. O Tony não fala do Thor como fala do Capitão.
+   3. Criar as falas a partir dessa lista: soltas, nas conversas e nas reações. Quem é citado e também mora na tela ganha resposta.
+   4. Conferir cada fato e frase na fonte, montar, testar e atualizar o site.
+
+   Por onde começar:
+   - **Meliodas:** os Sete Pecados Capitais (Diane, King, Ban, Gowther, Merlin e Escanor), os Dez Mandamentos, o Hawk e a Elizabeth. O que já foi escrito sobre a Elizabeth veio de memória: conferir.
+   - **Tony Stark e Homem de Ferro:** cada um dos Vingadores, de um jeito diferente.
+   - **Os outros:** analisar um por um e ver quem faz parte do mundo de quem. Os que são da mesma obra (Tony, Capitão e Thor; Leon e Ashley; Gojo e Mahito) falam das mesmas pessoas, cada um do seu lado.
+   - **Billie Eilish e Olivia Rodrigo** são pessoas reais: só música, discos, shows e o que elas já disseram em público. Nada de vida amorosa, família ou fato inventado.
+
+4. **Atualizar o passo a passo de personagem novo, a [REGRA](REGRA.md).** Todo personagem deve nascer com esse conteúdo, sem precisar voltar depois.
+
+   O que acrescentar:
+   1. **Descobrir primeiro o que ele é:** de série, filme, anime, jogo ou livro, ou uma pessoa real, como um cantor. A resposta decide o que pesquisar.
+   2. **Pesquisar a obra inteira, não só ele:** história, outros personagens, relações, lugares, frases e memes. Se for cantor: músicas, discos, shows e entrevistas.
+   3. **Escrever a parte "O mundo dele"** na ficha, antes de qualquer fala.
+   4. **Definir uma quantidade mínima de falas,** bem maior que a de hoje, com uma parte só sobre as outras pessoas da história e outra sobre a vida dele.
+   5. Ligar com quem já mora na tela e é da mesma obra.
+
+5. **Redesenhar o Hawk, o porco do Meliodas.** Ele está muito pequeno e com cara estranha. Antes de desenhar, procurar imagens dele no anime para usar de referência; nenhuma entra no repositório. Aumentar o tamanho ao lado do Meliodas e mostrar o desenho antes de instalar. O desenho fica em `Hawk`, chamado nas cenas do Meliodas (`Cenas.cs`).
 
 ## Para depois: interação com você
 
