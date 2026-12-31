@@ -55,7 +55,7 @@ Ele abre sozinho e passa a aparecer no Menu Iniciar.
 
 ### Atualização automática
 
-Instalou uma vez, não precisa voltar aqui. De hora em hora ele procura versão nova nas [publicações](../../releases) deste projeto, baixa, confere se o arquivo chegou inteiro e abre de novo já atualizado. Nunca faz isso no meio de um foco, de uma pausa ou de uma cena: espera acabar. Os seus ajustes continuam iguais.
+Instalou uma vez, não precisa voltar aqui. Uns 20 segundos depois de abrir, e de hora em hora, ele procura versão nova nas [publicações](../../releases) deste projeto, baixa, confere se o arquivo chegou inteiro e abre de novo já atualizado. Nunca faz isso no meio de um foco, de uma pausa ou de uma cena: espera acabar. Os seus ajustes continuam iguais.
 
 Para desligar, clique com o botão direito e desmarque **Atualizar sozinho**. **Desligue também se você mudou as falas ou o código:** a versão nova apagaria a sua mudança. Sem internet, tudo continua funcionando: ele só tenta de novo a cada 5 minutos. O último erro fica em `atualizacao.txt`, na pasta do programa. A versão anterior fica guardada na pasta do programa, como `MeusShimejis.exe.antigo`.
 
