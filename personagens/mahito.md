@@ -55,6 +55,7 @@ O que mais faz sozinho: as cenas dele (18%), engatinhar (15%), andar (12%), o ge
 - **Johnny Silverhand:** duas almas no mesmo corpo é o melhor presente que já viu.
 - **Meliodas:** viu o demônio que ele guarda. É avisado para não acordar.
 - **Olivia Rodrigo:** quer achar o coração partido de que ela tanto fala. Fica confuso porque ele está inteiro.
+- **1155 do ET:** não entende por que consertar, se quebrar é mais rápido. A pergunta "e depois?" ficou na cabeça dele.
 - **Em trio.** Com o Harry e o Gojo: é o exemplo da aula, e adora.
 
 ## Como reage

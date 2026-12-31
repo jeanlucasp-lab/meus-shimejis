@@ -58,6 +58,7 @@ Cabelo loiro no queixo, com a franja caindo de lado, olhos verdes, blazer laranj
 - **Sam:** duas que passaram pelo pior dia da vida e saíram diferentes.
 - **Billie Eilish:** não entende como alguém gosta do escuro. Empresta o lampião assim mesmo.
 - **Olivia Rodrigo:** encontrou alguém que grita tão bem quanto ela, só que de raiva.
+- **1155 do ET:** ele liga a máquina, ela grita, e só depois sai a fumaça. Virou o alarme de incêndio dele.
 
 ## Como reage
 - **Ao ser jogada:** grita o caminho todo e, no chão, confere primeiro se o lampião quebrou.

@@ -96,6 +96,12 @@ public static partial class Roteiro
                 new Passo { Pose = Estado.Caiu, Cara = Tonto, Fundo = (t, s) => Buraco(t, s), Dura = 1 },
                 new Passo { Pose = Estado.Mania, Gesto = "canta", Cara = Encantado, Objeto = Personagem.Megafone, Palco = Berro, Dura = 3 } },
             Falas = new[] { "Buraco no palco de novo. A gente já é íntimo.", "Caí, mas foi no tempo da música, tá? Profissional.", "Gente do céu. Tô ótima. Tô ÓTIMA. Ninguém viu, né?" } } },
+        { "1155 do ET", new Queda { Quiques = 1, // abraça a placa, cai de costas e confere se ela ainda liga
+            NoAr = new Passo { Pose = Estado.Mania, Gesto = "abraco", Cara = Susto, Objeto = Personagem.PlacaDeVideo },
+            Chao = new[] {
+                new Passo { Pose = Estado.Caiu, Cara = Tonto, Palco = Estrelinhas, Dura = 1.2 },
+                new Passo { Pose = Estado.Mania, Gesto = "ergue", Cara = Encantado, Objeto = Personagem.PlacaDeVideo, Dura = 3 } },
+            Falas = new[] { "Deu gap. Mas a placa tá girando! TÁ GIRANDO!", "Caí de costas pra salvar a placa. Faria de novo.", "Teste de queda feito. Perdi uns quarenta FPS." } } },
     };
 
     // O escudo deitado, embaixo dos pés.

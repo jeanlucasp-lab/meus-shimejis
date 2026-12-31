@@ -41,6 +41,7 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    - **Meliodas:** os Sete Pecados Capitais (Diane, King, Ban, Gowther, Merlin e Escanor), os Dez Mandamentos, o Hawk e a Elizabeth. O que já foi escrito sobre a Elizabeth veio de memória: conferir.
    - **Tony Stark e Homem de Ferro:** cada um dos Vingadores, de um jeito diferente.
    - **Os outros:** analisar um por um e ver quem faz parte do mundo de quem. Os que são da mesma obra (Tony, Capitão e Thor; Leon e Ashley; Gojo e Mahito) falam das mesmas pessoas, cada um do seu lado.
+   - **1155 do ET** também é uma pessoa real: só hardware e o que aparece no canal.
    - **Billie Eilish e Olivia Rodrigo** são pessoas reais: só música, discos, shows e o que elas já disseram em público. Nada de vida amorosa, família ou fato inventado.
 
 3. **Atualizar o passo a passo de personagem novo, a [REGRA](REGRA.md).** Todo personagem deve nascer com esse conteúdo, sem precisar voltar depois.
@@ -101,6 +102,7 @@ Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as 
 - Cabelo em mechas soltas: Thor, Johnny, Mahito, Sam, Billie e Ashley, além da Olivia.
 - Rolagem: em cima de uma caixa de janela, ele vai junto com a página, se equilibra do seu jeito e cai quando a caixa some.
 - Clarão sem recorte reto: no estalo do Homem de Ferro, na troca de armadura e nas explosões das interações.
+- 1155 do ET, com PC de sucata, 150 interações e duas coreografias só dele.
 - Olivia Rodrigo, com cabelo em 18 mechas e fios soltos, 140 interações e duas coreografias só dela.
 - Tony Stark e Homem de Ferro em um personagem só, com duas formas, 100 interações novas e a cena da armadura.
 - Gojo com três visuais: com faixa, sem faixa e de óculos.

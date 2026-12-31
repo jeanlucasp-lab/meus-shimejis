@@ -1100,6 +1100,174 @@
 @esconde | 2p Vou me enfiar na caixa da bateria! | 1p Já morei em lugar pior. ACHEI! | 2r Gente. Você é PROFISSIONAL.
 @guerra almofada | 1p Eu tenho ótima mira com TIJOLO! | 2s COM O QUÊ?! | 1f Com almofada também! Relaxa!
 
+= Homem de Ferro + 1155 do ET
+2n Quantos FPS faz essa armadura? | 1p Todos. | 2r Em jogos E em games? | 1r ...Qual é a diferença?
+2n Quando foi a última troca de pasta térmica desse reator? | 1n Isso fica no meu PEITO, cara. | 2t Então nunca trocou.
+1r Você ligou isso com um CLIPE? | 2f Dois. Um é de reserva. | 1z Eu odeio que funcionou.
+1p Te dou um laboratório inteiro. Novinho. | 2t Novinho? E eu vou reviver o quê lá dentro? | 1z Tá. Leva o meu lixo. | 2e SÉRIO?!
+2f Comprei um lote de sucata! Veio esta luva! | 1s Isso é MEU! | 2p Quinze reais o quilo.
+@sucata 2 | 2f Achei uma bota sua no lixo. Virou gabinete! | 1s Pera. Essa bota tem MÍSSIL! | 2t Ah. Então era isso, o cheiro.
+@manopla 2 | 1n Só não aperta o botão do meio. | 2e Qual? ESSE?! | 2t Cem por cento de uso. Do meu ombro.
+@voo | 1p Sobe. Cinto é pra quem voa mal. | 2s SEGURA A PLACA! E ME SEGURA TAMBÉM! | 1f A placa chegou inteira. Você eu não conferi.
+@explosao 2 | 2f Overclock no reator! Só um tiquinho! | 1s Quanto é um tiquinho?! | 2t Era tudo. O tiquinho era tudo.
+@selfie 2 | 2f Foto pra capa do vídeo! Faz cara de espanto! | 1p Eu não me espanto. Eu espanto. | 2p Vou pôr um ponto de interrogação em você.
+
+= Capitão América + 1155 do ET
+2e O senhor é dos anos 40 e roda LISO! | 1f Obrigado, filho. Eu corro de manhã. | 2r E nunca travou? | 1z No frio, uma vez. Setenta anos.
+1n Isso aí é um rádio? | 2n É uma placa de vídeo. | 1f E pega o jogo de beisebol? | 2e Se eu soldar, pega!
+1s Rapaz, isso está pegando fogo! | 2f É só na ponta. | 1b Sai de perto! Eu seguro com o escudo! | 2r Esse escudo dissipa calor?!
+2n O senhor joga fora coisa velha? | 1n Filho, EU sou coisa velha. | 2z ...Vou escrever isso no gabinete.
+1n Isto aqui não é lixo. Tem conserto. | 2t O senhor acha mesmo? | 1f Ora, eu tive.
+@sucata 2 | 2n Esse é de 1995. O temido Pentium. | 1f 1995? É uma criança! | 2t Descansa, guerreiro. Você tentou.
+@treino escudo | 1bE Levante a placa feito escudo! Firme! | 2s Ela custou trinta reais, Capitão! COM FRETE! | 1f Protegeu o equipamento. Bom soldado.
+@ventoinha 2 | 2f Ventoinha nova! O senhor aguenta? | 1b EU POSSO... FAZER ISSO... O DIA TODO! | 2e Aguentou mais que o gabinete!
+@brinde caneca | 1f Um brinde a quem ainda funciona! | 2f Ao senhor e ao meu disquete! | 1n Em qual guerra ele lutou, esse Disquete?
+@contra escudo | 2p Vou dar só uma batidinha, pra ouvir o metal. | 2s DEVOLVEU! O ESCUDO DEVOLVEU! | 1n Ora, filho, todo mundo quer dar a batidinha.
+
+= Thor + 1155 do ET
+2n Quantos watts tem o senhor? | 1r O que é um uóte? | 2p É tipo um trovão bem pequenininho. | 1e ENTÃO TENHO TODOS!
+1b ESTA CAIXA ME DESAFIOU! | 2n Ela só pediu a senha. | 1b E EU NÃO ME CURVO A CAIXAS!
+1e DEI UM RAIO À TUA MÁQUINA! DE PRESENTE! | 2s DIRETO NA TOMADA?! | 1f Ela brilhou como uma estrela! | 2z Brilhou. Uma vez.
+2f Quer ser minha fonte de energia? Pago em lanche! | 1n Quantos lanches? | 2n Um por dia. | 1b ISSO É GUERRA! | 2s DOIS!
+1r Por que falas "jogos E games"? | 2f Porque são duas coisas! | 1e COMO BATALHA E PANCADARIA! | 2e EXATO!
+@sucata 2 | 2n Só um raiozinho, Thor. Pra dar partida. | 1e POR ASGAAARD! | 2t Era na tomada. Não era no teclado.
+@explosao martelo | 1b MAIS FORÇA, MÁQUINA! | 2s O ESTABILIZADOR NÃO FOI FEITO PRA ISSO! | 1f Morreu com honra! Vai ter funeral de barco!
+@brinde caneca | 1eE AO FERREIRO DAS CAIXAS MORTAS! | 2s LONGE DO TECLADO! LONGE DO TECLADO! | 1e OUTRA! E UMA PRO TECLADO!
+@abraco aperta | 1e ABRAÇO, HOMEM DO BONÉ! | 2s Tá... estalando... a placa-mãe... | 1f As tuas costas fazem um barulho engraçado!
+@ventoinha 2 | 2f Olha o vento que isso faz! | 1e A MINHA CAPA! ESTÁ GLORIOSA! | 2t Ele voou sorrindo. Nem ficou bravo.
+
+= Leon + 1155 do ET
+2e Olha essa maleta! Nem o meu gabinete é tão arrumado! | 1n É só uma maleta. | 2e A granada tá ALINHADA com o ovo! | 1p Levei uma hora.
+1n Isso sempre faz esse barulho? | 2f Só quando tá ligado. | 1n Desliga. Zumbi escuta.
+2n Troco esta placa pela sua erva verde. | 1n Pra quê? | 2p Passo no processador. Vai que cura. | 1n ...Já vi coisa pior dar certo.
+1n Eu salvo em máquina de escrever. | 2r Sem senha? Sem nuvem? | 1n Com fita. | 2e Esse homem é dos MEUS.
+2t Perdi um parafuso no escuro. | 1n *acende a lanterna* | 2e ACHOU! | 1n Achei três. De quem são os outros?
+@monstro zumbi | 1b Zumbi. Não faz barulho. | 2s A VENTOINHA NÃO TEM BOTÃO DE DESLIGAR! | 1p Limpo. Sério, ele ronca igual ao seu computador.
+@esconde | 1n Se esconde. Sem barulho. | 2p Desliguei até o meu cooler! | 1p Cara. O boné tá pra fora.
+@sucata 2 | 2n Achei esse no fundo de um castelo. | 1b Se tinha alavanca, você não puxou. | 2t Tinha. Eu puxei.
+@guerra 2 memoria | 2p Guerra de memória! Pente queimado vale dois! | 1n Boa mira. Pra quem mexe com isso. | 2r Acertei o cabelo. Ele nem se MEXEU.
+@toque | 1n Bate aqui. Rápido. | 2f Calma, tem atraso! | 1p Meio segundo. Eu contei.
+
+= Johnny Silverhand + 1155 do ET
+2r Peraí. Você roda num CHIP? | 1b Eu MORO num chip. | 2n Qual é o encaixe? | 1b Vou fingir que não ouvi.
+1b Isso aí tem logotipo de empresa. | 2n Tinha. Raspei com estilete. | 1e Moleque, tu é mais punk que metade da minha banda.
+2f Montei tudo com peça do lixo! Zero real! | 1e Nem um tostão pra corporação? | 2n O frete foi doze. | 1b Que saco. Quase.
+2n Você some e volta. É mau contato. | 1b É CHARME, mané. | 2n Quer que eu assopre? | 1b Encosta em mim pra ver.
+1p Se tu queimar uma empresa, conta como overclock? | 2t Conta como processo. | 1f Gostei da palavra.
+@show guitarra | 1b Liga essa caixa no teu computador! | 2s O DISCO TÁ DANÇANDO LÁ DENTRO! | 1e Fumaça no palco, e eu nem paguei!
+@explosao 2 placa | 2f Overclock na guitarra! Vai no onze! | 1e AGORA SIM, PÔ! | 2t Caiu a luz da rua. Isso é rock, né?
+@sucata 2 | 2p Vou te passar pra um PC. Relaxa. | 1b Se eu acordar num joguinho de fazenda, tu me paga. | 2t Deu tela azul. Combina com o óculos.
+@susto | 1p Vou falhar bem do lado dele. | 2s TÁ DANDO DEFEITO NA IMAGEM! | 1f O moleque tentou trocar o meu CABO!
+@braco | 1p Metal contra osso, moleque. | 2n Esse braço tá precisando de óleo, hein. | 1r ...Tá mesmo. Passa aí.
+
+= Harry Potter + 1155 do ET
+2n Essa varinha é de quantos núcleos? | 1n Um só. Pena de fênix. | 2e UM NÚCLEO! E AINDA SOLTA RAIO!
+1r Por que você conversa com o computador? | 2n Pra ele ligar. | 1n E funciona? | 2f Você fala "suba" pra uma vassoura, Harry.
+2e Existe um feitiço que CONSERTA? | 1n Reparo. É do primeiro ano. | 2t Eu tenho três caixas de ferramenta, cara.
+1f O pai do meu amigo coleciona tomada! | 2n E daí? | 1r Você não acha estranho? | 2t Quantas ele tem?
+1n O meu quarto era o armário da escada. | 2r Tinha ventilação? | 1t Tinha aranha. | 2z Pior airflow da história.
+@levita varinha | 1f Wingardium Levi-Ô-sa! | 2s EU TÔ SEM CABO DE FORÇA! | 1t Foi mal. Como você diz? Deu gap.
+@sucata 2 | 2n Aponta a varinha pro botão de ligar. | 1f Alohomora! | 2t Abriu o gabinete, a gaveta e a janela.
+@duelo | 1b Expelliarmus! | 2s A MINHA PLACA NÃO! | 1s Caramba, ela tá QUENTE! Toma de volta!
+@voo | 1f Sobe! Ela faz duzentos e quarenta por hora! | 2e REFRIGERAÇÃO MÁXIMA! | 1p Perdeu o boné lá atrás? Accio boné!
+@ventoinha 2 | 2p Segura o óculos! | 1e É MELHOR QUE A VASSOURA! | 2t Só que essa não faz curva.
+
+= Meliodas + 1155 do ET
+2r Três mil anos sem formatar?! | 1f Nem uma vez! | 2n E não trava? | 1z Só quando penso na Elizabeth. Hehe.
+1f Prova o ensopado! | 2n Hm. Gruda. Não escorre. Aguenta calor. | 1e Gostou?! | 2e É A MELHOR PASTA TÉRMICA DO REINO!
+2n A sua taverna anda em cima de um porco gigante? | 1f Anda! | 2e GABINETE COM PATA! | 1p E com rabinho.
+1t Quebrei a caneca, a mesa e a porta. | 2s Não joga fora! | 1f Opa! Você é o meu freguês preferido!
+1n O que essa caixinha faz? | 2f Roda jogos. E games. | 1p E serve bebida? | 2t O meu servidor também não serve.
+@sucata 2 | 2f Passei o seu ensopado no processador! | 1e Ficou crocante? | 2t Queimou. Mas deu uma fome.
+@contra espada | 1p Joga o gabinete em mim! Com força! | 2s VOLTOU COM O DOBRO! | 1f Full Counter! Hehe. Esse amassou, né?
+@brinde caneca | 1eE Rodada pra quem conserta as coisas! | 2s Longe da placa! Brinda de longe! | 1t Caiu um golinho. Ela gostou!
+@braco | 1p Queda de braço? Eu uso um dedo. | 2b Eu solto parafuso ENFERRUJADO na mão! | 1f Boa! Agora tenta com o mindinho.
+@ventoinha 2 | 2f Secador de caneca! Inventei agora! | 1e Hehe! Olha, tô voando! | 2s Ele foi embora. Com as CANECAS.
+
+= Satoru Gojo + 1155 do ET
+2r Nada encosta em você? Nem POEIRA? | 1p Nem poeira~ | 2z Você não sabe quanta poeira eu já comi.
+1p Eu sou o mais forte. | 2n Em qual teste? | 1r Como assim, em qual teste? | 2p Sem gráfico eu não acredito.
+1f Quanto custa o melhor que existe? | 2n Cinquenta conto, no lote. | 1r Eu tava falando de MIM. | 2n Eu também.
+2n Esses olhos enxergam quantos FPS? | 1f Todos~ | 2s Então você vê o meu PC travar em CÂMERA LENTA?! | 1t É muito triste.
+1e Comprei um computador novinho! | 2t Novo... zero? | 1p Enjoei em cinco minutos. | 2e EM QUAL LIXEIRA?!
+@infinito | 1p Encosta a mão em mim. Tenta~ | 2e NADA ENCOSTA! É O COOLER PERFEITO! | 1f Não tô à venda. Mas fala um preço.
+@voo | 1f Subindo! Que vista! | 2s DESCE! EU DEIXEI O PC LIGADO! | 1p A fumacinha dele fica linda daqui~
+@brinde mochi | 1e Mochi pro técnico! | 2f Borrachudo! Serve de pezinho de gabinete! | 1s NÃO COLA O MEU DOCE EM NADA!
+@sucata 2 | 2n Agora sem infinito, vai. Teste honesto. | 1p Eu lá preciso de proteção contra um... | 2p Cabelo branco, versão chamuscada. Edição limitada.
+@selfie | 1p Foto! Eu sou a capa, você é o rodapé~ | 2n Falta uma seta vermelha apontando. | 1e Põe três! Todas pra MIM!
+
+= Mahito + 1155 do ET
+1e Eu mexo na alma e a pessoa muda! | 2n Fez cópia antes? | 1r Cópia? | 2s VOCÊ MEXE SEM FAZER CÓPIA?!
+1r Essa caixa tem alma? | 2f Claro que tem! | 1n Ué, não tô vendo. | 2n Espera ligar.
+2n Você troca de peça sozinho? | 1f Braço, perna, cara! | 2e E tudo ENCAIXA?! | 1p Quase tudo.
+1f Posso te dar quatro mãos! | 2n Hm. Duas seguram, uma solda... | 1e E a outra? | 2s Pera. Eu ia ACEITAR.
+1n Por que consertar? Quebrar é mais rápido. | 2n E depois faz o quê? | 1r ... | 1n Ué. Nunca cheguei nessa parte.
+@gelatina | 1e Vou te deixar fininho! | 2s EU NÃO SOU NOTEBOOK! | 1r Ele voltou sozinho! Que alma com garantia!
+@sucata 2 | 2n Só não põe o dedo aí. | 1e Aqui? | 2t Ele pôs. Ele fez mais dedo e pôs TODOS.
+@susto | 1p Adivinha! Virei tela azul! | 2s NÃO! EU NÃO TINHA SALVADO! | 1e Esse grito veio lá do fundo! Faz outro!
+@espelho | 1f Eu copio tudo que você faz! | 2p Então copia: procurar parafuso no chão. | 1f Achei dois! Será que eram meus?
+@guerra memoria | 1p Guerra! Essa pecinha dói? | 2b ESSA AINDA FUNCIONA! JOGA A OUTRA! | 1f Engoli uma. Agora eu lembro de tudo!
+
+= Sam + 1155 do ET
+2r Você reinicia todo dia e volta? | 1z Tipo, sempre igual. | 2e Isso é que é ESTABILIDADE! | 1t Eu chamava de pesadelo.
+1p Não aperta esse botão. | 2n Por quê? | 1n Explode. | 2r Eu já apertei? | 1f Tipo, quatro vezes.
+2n Sobrou um parafuso. De onde é isso? | 1n Da fonte. Atrás. | 2r Como você sabe? | 1f A gente procurou junto. Tipo, hoje.
+1n Você nunca joga nada fora? | 2t Vai que serve. | 1z Eu pensava isso dos dias ruins. | 2n E aí? | 1f Serviram.
+2n Se desse pra voltar, eu comprava outra placa. | 1n Você compra a mesma. | 2t ...Eu compro a mesma.
+@sucata 2 | 2f Dessa vez liga! | 1p Dessa vez é a nona. Dá um passo pra trás. | 2r Ela sabia o TAMANHO do fogo.
+@abraco | 1n Larga a placa um pouquinho. Vem cá. | 2t Tá. Mas só porque ela tá esfriando. | 1f Viu? Nem travou.
+@danca | 1f Agora você erra o passo. | 2s Eu não erro nad... opa. | 1e Amo quando chega no "opa".
+@selfie 2 | 2f Foto com o PC ligado! É raro! | 1n Corre. Faltam onze segundos. | 2s FALA XIS! FALA XIS LOGO!
+@espelho calma | 1z Respira. Deixa a cabeça esfriar. | 2n Tô com quantos graus? | 1f Menos que ontem. E ontem foi hoje.
+
+= Billie Eilish + 1155 do ET
+1n Desliga isso. | 2n É só a ventoinha. | 1n Parece um avião. | 2f Obrigado!
+2n Você grava no quarto? | 1n Gravo. | 2e Pouco equipamento e som de milhão! É DISSO que eu falo! | 1p Duh.
+2p Fiz um PC silencioso pra você. | 1n Não ouvi nada. | 2e NÉ?! | 1n Ele tá desligado. | 2t ...Né.
+1r Que som é esse? | 2z O disco tá morrendo. | 1n É bonito. Grava.
+1n Por que tudo aí dentro é verde? | 2n Placa é verde. | 1f Tá. Gostei de você.
+@sucata 2 | 2f Prometo que esse é quietinho. | 1n Aham. | 2t Ele FOI quietinho. Até o fogo.
+@ventoinha 2 | 2p Vou ligar. Nem faz barulho. | 1z O meu moletom virou balão. | 2s Ela nem gritou. Ela só foi.
+@show microfone | 1n Shhh. Deixa o computador ligado. | 2e A MINHA VENTOINHA TÁ NA MÚSICA?! | 1p Segunda voz. Ela é afinada.
+@danca | 1p Dança igual a um PC travando. | 2f Essa eu sei de cor! | 1e Deu até pena. Dez.
+@guerra almofada | 1n Guerra. Baixinho. | 2p Eu nem ouvi ela che... AI! | 1f Modo silencioso.
+
+= Tony Stark + 1155 do ET
+1n Isso é um reator? | 2n É a fonte. | 1r E por que ela tá brilhando? | 2s Ela tá BRILHANDO?!
+1n A minha primeira eu montei numa caverna. Com sucata. | 2e QUE LOTE ERA ESSE?!
+2n Só mais um teste e eu vou dormir. | 1p Só mais um. | 2n Só mais um. | 1z Faço café pra quantos dias?
+2n Esse robô aí roda games? | 1p O Dum-E mal roda no chão. | 2e Dá ele pra mim! | 1b Não. Ele é da família.
+1n Tem peça caríssima naquela gaveta. | 2n E na lixeira, tem o quê? | 1r ... | 1f É. Você é dos meus.
+@oficina placa | 1n Me dá essa placa. É um minuto. | 2e TRINTA FPS A MAIS! E... ISSO É ESPUMA?! | 1t Dum-E. Dessa vez não tinha fogo.
+@holograma | 1p Projetei o PC perfeito pra você. | 2n Bonito. Falta a poeira. | 1z Ele pôs a mão. Claro que ele pôs a mão.
+@sucata 2 | 2f Juntei o meu lixo com o seu! | 1s Isso é um propulsor. VIRA PRA LÁ! | 2e Atravessou a parede LISO! LISO!
+@carona | 1p Sobe. Te levo até a tomada. | 2f Vira à direita no extintor! | 1t Qual deles? Tem onze.
+@brinde caneca | 1z Café. Preto. Grosso. Parece óleo. | 2f O meu também! Pera. O meu É óleo. | 1s NÃO BEBE!
+
+= Ashley + 1155 do ET
+1s AAAH! FUMAÇA! | 2n Onde? Não tem fuma... | 2r *puf* | 2e Ela grita ANTES!
+2f Quer ser meu alarme de incêndio? | 1r Isso é elogio? | 2f Pago em chocolate. | 1e É elogio!
+1n Já abri porta com emblema, manivela e cabeça de leão. | 2n E com chave? | 1t ...Ninguém nunca tentou.
+1t Esse negócio morde? | 2n Não. Só dá choque. | 1s SÓ?!
+2t Perdi o parafuso aí no escuro. | 1f Eu ilumino! Eu sou ÓTIMA nisso! | 2e Luz que nem precisa instalar!
+@lampiao | 1s APAGOU TUDO! | 2t Fui eu. Liguei o PC e a torradeira. | 1b Fica atrás da luz! E NÃO LIGA MAIS NADA!
+@sucata 2 | 2n No três eu ligo. Um, dois... | 1s AAAAAH! | 2e Um segundo antes do fogo! Que PRECISÃO!
+@socorro | 1s TEM UM BICHO NO GABINETE! | 2e É um mouse! DE VERDADE! | 1fV Ai. Ele mora aí? Deixa ele, tadinho.
+@esconde 2 | 2p Vou me esconder atrás do servidor! | 1p Desde quando servidor usa boné? | 2r Droga. Meu disfarce tava liso.
+@ventoinha 2 | 2f Vai ventar só um tiquinho! | 1s LEEEEEOOOON! | 2t Acho que ele ouviu. Em outro país.
+
+= Olivia Rodrigo + 1155 do ET
+1n Tem PC roxo? | 2n Tem fita isolante roxa. | 1e EMBRULHA TUDO!
+1s A MINHA LETRA SUMIU! | 2n Calma. Eu recupero. | 1t E coração, você recupera? | 2t Só trabalho com disco.
+1e Isso travou igual a mim na autoescola! | 2n E o que você fez? | 1t Chorei. | 2z Eu também choro. Depois reinicio.
+2n Quantas abas você tem abertas? | 1p Tipo... cento e doze. | 2s SOLTA ESSE NOTEBOOK! ELE TÁ SOFRENDO!
+1b ELE ME DEIXOU NO VÁCUO! | 2n Vácuo? E resfria bem? | 1r Gente. Eu tava DESABAFANDO.
+@adesivos | 1f Esse boné tá sério demais! | 2s NA SAÍDA DE AR NÃO! | 1e Superaqueceu. De tanta FOFURA!
+@berro | 1b GRITA O QUE TE TRAVA! | 2b PEÇA QUE CHEGA SEM O PARAFUSO! | 1t Nossa. Essa veio do fundo.
+@sucata 2 | 2n Esse toca a sua música. Talvez. | 1e AUMENTA! | 2t Explodiu no agudo. Morreu cantando.
+@show microfone | 1f Luz! Som! FUMAÇA! | 2s Essa fumaça não é do show! É MINHA! | 1e MELHOR EFEITO DA TURNÊ!
+@ventoinha 2 | 2f Vento de clipe! De graça! | 1e MEU CABELO! MEU MOMENTO! | 2t Foi o refrão e a cantora junto.
+
 # Multiverso: cada um com ele mesmo, de outro universo. O 1 é quem comanda.
 
 = Homem de Ferro + Homem de Ferro
@@ -1282,6 +1450,18 @@
 @guerra almofada | 1b DEVOLVE O MEU VERSO! | 2b ELE ERA MEU! | 1f PAUSA! Essa briga dá uma ponte ótima!
 @abraco | 1n Vai ficar tudo bem, né? | 2f Vai. Eu sou do disco que vem. | 1z Obrigada, eu. Tô passada.
 
+= 1155 do ET + 1155 do ET
+1n Eu sou o PC principal. | 2b EU sou o principal! | 1n Você tá sem a tampa. | 2p Principal é assim.
+1f Vendi um lote de sucata! | 2f Eu comprei um! | 1r De quem? | 2r ...De você. | 1t E veio o garfo?
+1n E aí, rodou games? | 2n Rodou. E o seu, rodou games? | 1n Rodou. | 2f Que papo bom.
+2n Perdi um parafuso. | 1f Sobrou um aqui! | 2e É esse! | 1s Pera. Então o meu tá faltando ONDE?!
+1p No meu universo, peça nova é barata. | 2b Mentira. | 1z Mentira. | 2z Doeu, né?
+@portal | 1e ABRIU UMA ENTRADA USB GIGANTE! | 2n Entrei ao contrário. Peraí, vou virar. | 1t Três tentativas. Como sempre.
+@sincronia | 1f Dois iguais! Liga em paralelo! | 2f Dobro de desempenho! | 1t Deu dez por cento a mais. E o dobro do calor.
+@sucata | 1f Juntei os nossos dois PCs ruins! | 2n E deu um bom? | 1t Deu um ruim bem maior.
+@guerra memoria | 1p Quem perder fica com a peça NOVA! | 2b NEM BRINCA COM ISSO! | 1f Empate. Ninguém merece esse castigo.
+@abraco | 1n Você também guarda tudo? | 2t Tudo. Vai que serve. | 1f Vem cá. Serviu.
+
 # Trios. Cada personagem comanda duas cenas: a linha com @ tem a fala de abertura e a do fim.
 # Embaixo, a reação de cada um dos outros, na segunda e na terceira fala.
 
@@ -1339,6 +1519,7 @@ Sam: t Tá, amanhã eu aviso todo mundo.
 Billie Eilish: n Nossa. Que grave bom.
 Ashley: s "Seguro"? Foi o que disseram da ponte!
 Olivia Rodrigo: s "Quase seguro" vai ser o nome do meu próximo disco!
+1155 do ET: f Queimou? Não joga fora! Eu aproveito!
 @selfie | 1f Foto do grupo! Eu no meio, claro. | 1p Vou cortar vocês e deixar só eu.
 Homem de Ferro: b O meio é meu! Quer dizer, nosso!
 Tony Stark: n Eu fico atrás. Segurando o café. Não me corta.
@@ -1354,6 +1535,7 @@ Sam: e Guarda essa pra sempre, por favor.
 Billie Eilish: p Ninguém sorri. Regra minha.
 Ashley: f Espera, o meu cabelo! Tá, pode ir!
 Olivia Rodrigo: b Corta ELE! Eu fiquei ótima nessa!
+1155 do ET: n Faltou a seta vermelha apontando pro nada.
 
 = comanda Capitão América
 @ricochete escudo | 1p Observem: é só calcular o ângulo. | 1f Física. E um pouco de sorte.
@@ -1371,6 +1553,7 @@ Billie Eilish: t Doeu. Mas foi afinado.
 Tony Stark: t A curva tava certa. A minha testa, não.
 Ashley: s ABAIXA! Por que ninguém abaixa?!
 Olivia Rodrigo: e Passou raspando! Faz de novo!
+1155 do ET: e Esse escudo tem zero de atraso! ZERO!
 @monstro robo | 1b Robô inimigo! Em formação! | 1f Vitória da equipe. Quem trouxe lanche?
 Capitão América: b O flanco esquerdo é meu, capitão!
 Homem de Ferro: b Eu juro que esse não é meu!
@@ -1386,6 +1569,7 @@ Billie Eilish: n Tá. Esse bipe dava uma música.
 Tony Stark: b Esse eu montei com sono! Desliga!
 Ashley: s Leva esse robô pra lá! PRA LÁ!
 Olivia Rodrigo: b UM ROBÔ! EU TENHO UM MEGAFONE E MUITA RAIVA!
+1155 do ET: s Não quebra a placa dele! Dá pra usar!
 
 = comanda Thor
 @malabares | 1e EM ASGARD, FAZEMOS MALABARES COM AMIGOS! | 1f Quem quer ir de novo?
@@ -1403,6 +1587,7 @@ Billie Eilish: t A minha jaqueta ainda tá lá em cima.
 Tony Stark: s Hoje eu não tenho motor! NÃO TENHO MOTOR!
 Ashley: s ME PÕE NO CHÃO! Por favor!
 Olivia Rodrigo: s EU NÃO SOU BOLINHA! EU SOU COMPOSITORA!
+1155 do ET: s A PLACA TÁ NO AR! E EU TAMBÉM!
 @brinde caneca | 1eE CANECAS AO ALTO! Suco pros jovens! | 1e OUTRA! OUTRA!
 Thor: e BEBES IGUAL A MIM! NA BARBA TODA!
 Homem de Ferro: p Um brinde a quem paga a conta. Eu. Sou eu.
@@ -1418,6 +1603,7 @@ Billie Eilish: f Ao silêncio. Tipo, agora.
 Tony Stark: p O meu é café. Conta como brinde.
 Ashley: f O meu é suco! Suco!
 Olivia Rodrigo: f O meu é suco de uva! Porque é roxo!
+1155 do ET: s Suco longe do gabinete! LONGE!
 
 = comanda Leon
 @esquiva | 1n Podem vir. Os dois ao mesmo tempo. | 1p Zumbi é mais rápido que vocês.
@@ -1435,6 +1621,7 @@ Billie Eilish: t Ai. Doeu devagarinho.
 Tony Stark: t Ai! Lá na oficina ninguém corre assim!
 Ashley: t Leon, você podia ter avisado!
 Olivia Rodrigo: t Ele desviou até da minha indireta!
+1155 do ET: t Levei três. O meu tempo de resposta é ruim.
 @monstro zumbi | 1b Zumbi! Mirem na cabeça! | 1p Agora sim ele descansa em paz.
 Leon: p Metade da bala é minha, hein.
 Homem de Ferro: s Alguém passa um perfume nele!
@@ -1450,6 +1637,7 @@ Billie Eilish: e Ele tropeça no ritmo!
 Tony Stark: s Alguém me passa uma chave inglesa!
 Ashley: s De novo, não! Eu fecho os olhos, você mira!
 Olivia Rodrigo: s Essa cara é a minha na segunda-feira!
+1155 do ET: n Esse aí travou e ninguém reiniciou.
 
 = comanda Johnny Silverhand
 @show guitarra | 1b LIGA O SOM! Isso é um protesto! | 1e Vocês foram um público decente.
@@ -1467,6 +1655,7 @@ Billie Eilish: e Arrepiei. Que bizarro.
 Tony Stark: e Aumenta! Eu troco os vidros depois!
 Ashley: b Tampei o ouvido, mas tô gostando!
 Olivia Rodrigo: e MAIS ALTO! MAIS ALTO!
+1155 do ET: e Esse volume soltou os meus parafusos!
 @mosh | 1e Me segurem, que eu vou pular! | 1f É disso que eu sentia falta.
 Johnny Silverhand: p Segurei. Você faria o mesmo. Acho.
 Homem de Ferro: t Quanto pesa esse braço?!
@@ -1482,6 +1671,7 @@ Billie Eilish: f Sem tênis na minha cara, por favor.
 Tony Stark: t Segurei! Com as costas! Erro meu.
 Ashley: s Eu não aguento você, não! Ai!
 Olivia Rodrigo: b Vem! E cuidado com os buracos!
+1155 do ET: s Segura por baixo! Tá escrito FRÁGIL!
 
 = comanda Harry Potter
 @levita varinha | 1f Prometo que hoje eu treinei esse feitiço. | 1fV Falta treinar a descida.
@@ -1499,6 +1689,7 @@ Billie Eilish: f Tô deitada no ar. Me acorda depois.
 Tony Stark: r Pera, sem cabo? Faz de novo. DE NOVO.
 Ashley: s Eu tô alta demais! ALTA DEMAIS!
 Olivia Rodrigo: e Eu quero isso na minha turnê!
+1155 do ET: e Tô flutuando! Ventilação por baixo!
 @pomo | 1p Soltei o pomo. Valendo cento e cinquenta! | 1e Peguei! O jogo acabou!
 Harry Potter: b Dois apanhadores não é justo!
 Homem de Ferro: b Eu construo um mais rápido!
@@ -1514,6 +1705,7 @@ Billie Eilish: n Tadinho. Eu soltava.
 Tony Stark: b Espera, que eu monto uma rede!
 Ashley: e Achei! Não... era o meu broche.
 Olivia Rodrigo: t Eu corro atrás e ele foge. Clássico.
+1155 do ET: r Essa bolinha roda a quantos hertz?
 
 = comanda Meliodas
 @contra espada | 1p Batam em mim. Com força, vai! | 1f Nunca bato primeiro. Só devolvo.
@@ -1531,6 +1723,7 @@ Billie Eilish: n Me dei um tapa. Que bizarro.
 Tony Stark: t Ai. Sem armadura. Que ideia, Tony.
 Ashley: t Na aula de defesa pessoal não era assim!
 Olivia Rodrigo: t Eu bati e doeu em MIM. Que metáfora.
+1155 do ET: t Devolveu em dobro. Que placa é essa?!
 @brinde caneca | 1eE Rodada da casa! Tem suco e tem coragem! | 1p Quem vai lavar isso tudo?
 Meliodas: f Eu sirvo e você lava, hehe.
 Homem de Ferro: f Vou comprar esta taverna.
@@ -1546,6 +1739,7 @@ Billie Eilish: n O meu sem barulho, por favor.
 Tony Stark: f Eu pago a louça, se ele não cozinhar.
 Ashley: f Não tem nada boiando no copo. Já amei!
 Olivia Rodrigo: f Coragem eu já tenho. Me vê o suco!
+1155 do ET: n O meu só com gelo. É pro processador.
 
 = comanda Satoru Gojo
 @infinito | 1f Podem vir os dois. Eu nem levanto. | 1p Alguém quer revanche? Ninguém?
@@ -1563,6 +1757,7 @@ Billie Eilish: n Eu vou sentar e esperar ele cansar.
 Tony Stark: b A distância encolhe e não acaba! Que raiva!
 Ashley: b Eu empurro, empurro e não chego!
 Olivia Rodrigo: b Eu não chego NUNCA! Isso dá um refrão!
+1155 do ET: e Nem a poeira chega! Eu quero um desses!
 @ima | 1e Aula de hoje: atração. Venham cá! | 1f Viram? Ninguém resiste a mim.
 Satoru Gojo: r Atraído por mim mesmo. Normal~
 Homem de Ferro: s A armadura foi sozinha!
@@ -1578,6 +1773,7 @@ Billie Eilish: t O meu cabelo chegou antes de mim.
 Tony Stark: s As minhas ferramentas foram junto!
 Ashley: s Tô escorregando! Alguém me segura!
 Olivia Rodrigo: s A minha bota tá indo sozinha!
+1155 do ET: s ÍMÃ NÃO! OLHA O MEU HD!
 
 = comanda Mahito
 @gelatina | 1e Hoje todo mundo vai ser massinha! | 1f Vocês endureceram. Que pena.
@@ -1595,6 +1791,7 @@ Billie Eilish: f Tô molinha. Amei.
 Tony Stark: s Os meus dedos! Eu preciso dos dedos!
 Ashley: s MEUS BRAÇOS! Devolve os meus braços!
 Olivia Rodrigo: s Não estica o meu cabelo! Levou uma hora!
+1155 do ET: t Virei pasta térmica. Literalmente.
 @roda | 1f Humanos rodam pra ficar felizes, né? | 1t O mundo ainda tá rodando?
 Mahito: e Uma roda dentro da roda!
 Homem de Ferro: t O giroscópio pediu as contas.
@@ -1610,6 +1807,7 @@ Billie Eilish: f Tá. Melhor que terapia.
 Tony Stark: t O café subiu. Literalmente.
 Ashley: t PARA ESSA RODA! EU QUERO DESCER!
 Olivia Rodrigo: t Agora eu entendi a palavra "refrão"!
+1155 do ET: n Essa rotação tá baixa. Dá pra subir.
 
 = comanda Sam
 @abraco | 1f Ninguém sai daqui sem abraço. | 1e Pronto. O dia já valeu.
@@ -1627,6 +1825,7 @@ Billie Eilish: f Tá. Só mais um pouquinho.
 Tony Stark: r Eu não tava... tá. Só um pouco.
 Ashley: z Era disso que eu precisava naquela noite.
 Olivia Rodrigo: z Eu não ia chorar. Agora eu vou.
+1155 do ET: f Esquenta mais que placa em teste. Gostei.
 @espelho calma | 1f Todo mundo parado. Yoga. Copiem! | 1p A intenção foi linda.
 Sam: z Eu já conheço essa pose.
 Homem de Ferro: b A armadura não alonga!
@@ -1642,6 +1841,7 @@ Billie Eilish: z Nasci pra ficar parada.
 Tony Stark: z Tô calmo. Projetando, mas calmo.
 Ashley: n Respirar eu sei. Faço muito, e rápido.
 Olivia Rodrigo: t Essa posição se chama VERGONHA?
+1155 do ET: t Travei nessa pose. Alguém me reinicia?
 
 = comanda Billie Eilish
 @show microfone | 1n Shhh. Essa começa bem baixinho. | 1e Vocês cantaram junto. Eu ouvi.
@@ -1659,6 +1859,7 @@ Sam: e Eu queria repetir só esta parte!
 Tony Stark: f Shh! Eu desliguei até o ventilador!
 Ashley: z Shhh. Pela primeira vez, nem eu grito.
 Olivia Rodrigo: z Shhh. Prometo que eu não grito.
+1155 do ET: n Desliguei a ventoinha. Só por você.
 @danca | 1p Dança esquisita. Quem parecer normal perde. | 1f Ninguém normal aqui. Que orgulho.
 Billie Eilish: p Esse passo é meu. Abusada.
 Homem de Ferro: f Passinho de robô: ativado!
@@ -1674,6 +1875,7 @@ Sam: e Melhor sexta da minha vida!
 Tony Stark: p Eu danço mal. Mas com MUITA confiança.
 Ashley: f Eu danço igual eu corro: apavorada!
 Olivia Rodrigo: e Normal? Eu nem ensaiei!
+1155 do ET: p Eu danço igual a cursor travado.
 
 = comanda Tony Stark
 @oficina celular | 1n Me empresta esse celular. É só um ajuste. | 1t Dum-E... larga o extintor.
@@ -1691,6 +1893,7 @@ Sam: f As minhas fotos! Voltaram!
 Billie Eilish: n Tá. Ficou bem melhor. Valeu.
 Ashley: r Tinha nove mensagens do meu pai!
 Olivia Rodrigo: s Não abre o bloco de notas! É TUDO VERSO!
+1155 do ET: n Se sobrar peça, guarda pra mim.
 @holograma | 1p Projeto novo! Pode olhar. Com o OLHO. | 1z Por isso eu trabalho de madrugada.
 Tony Stark: r Por que eu não pensei nisso? Ah, pensei.
 Homem de Ferro: f Opa, eu conheço esse capacete. Lindo.
@@ -1706,6 +1909,7 @@ Sam: e Parece um céu de bolso.
 Billie Eilish: e Eu quero isso no meu palco.
 Ashley: s Um capacete sem ninguém dentro?! DE NOVO?!
 Olivia Rodrigo: e Gira, gira! Agora em roxo!
+1155 do ET: r E isso roda games ou só gira?
 
 = comanda Ashley
 @lampiao | 1s Apagou tudo! Fiquem perto da minha luz! | 1f Ela trava quando a luz bate. Eu descobri correndo.
@@ -1723,6 +1927,7 @@ Sam: n Respira. A luz sempre volta.
 Billie Eilish: e Tá, isso é a minha estética.
 Tony Stark: r Quem deixou isso ligado? Ah. Não é meu.
 Olivia Rodrigo: s O PALCO APAGOU?! Alguém viu o buraco?!
+1155 do ET: f Luz sem tomada! Que tecnologia ANTIGA! Amei!
 @socorro | 1s SOCORRO! Tem uma coisa peluda ali! | 1fV É um ratinho. Oi. Desculpa o grito.
 Ashley: s SOBE EM ALGUMA COISA! Eu já subi!
 Homem de Ferro: p Pera, analisando... vinte gramas. De puro terror.
@@ -1738,6 +1943,7 @@ Sam: f Ele também tá com medo de você.
 Billie Eilish: f Own. Agora ele tá comigo.
 Tony Stark: n O Dum-E ia adorar um estagiário desse tamanho.
 Olivia Rodrigo: b EU GRITO JUNTO! AAAAH!
+1155 do ET: n É um mouse com fio? Ah. Com rabo.
 
 = comanda Olivia Rodrigo
 @berro | 1b TODO MUNDO COMIGO! O MAIS ALTO QUE DER! | 1e Que vergonha. Que maravilha.
@@ -1755,6 +1961,7 @@ Sam: b EU QUERO QUE SEJA AMANHÃ!
 Billie Eilish: n Aaah. Pronto. Gritei.
 Tony Stark: b QUEM ENCOSTOU NO MEU EQUALIZADOR?!
 Ashley: s AAAAAH! Eu sou MUITO boa nisto!
+1155 do ET: b O FRETE É MAIS CARO QUE A PEÇA!
 @adesivos | 1f Vocês tão sérios demais. Fiquem parados! | 1e Agora sim. Que turma linda.
 Olivia Rodrigo: f Na testa, não! ...Tá. Na testa.
 Homem de Ferro: b Na pintura NÃO! ...É roxo? Deixa.
@@ -1770,6 +1977,41 @@ Sam: n Eu já tinha deixado o lugar da borboleta.
 Billie Eilish: n No moletom. Do lado da aranha.
 Tony Stark: t Isso era um botão importante. Agora é uma flor.
 Ashley: f Cobriu o meu arranhão! Adorei!
+1155 do ET: n No boné pode. Na ventoinha, não.
+
+= comanda 1155 do ET
+@sucata | 1f Junta aqui, gente! Hoje a sucata liga! | 1t Ligou. Por uns quatro segundos. Eu contei.
+Homem de Ferro: p Quer um reator? Não, sério. Isso me dá pena.
+Capitão América: f Força, máquina! Você ainda luta!
+Thor: b ACORDA, CAIXA! É UMA ORDEM!
+Leon: n Eu vou ficar perto da porta.
+Johnny Silverhand: e Fumaça, barulho e lixo. Isso é um SHOW!
+Harry Potter: r Na minha escola isso explodiria com mais cor.
+Meliodas: f Dá pra esquentar o ensopado em cima?
+Satoru Gojo: p Que fofo. Ele acha que vai funcionar~
+Mahito: e Ela gemeu! A caixa GEMEU!
+Sam: p Três passos pra trás. Confia em mim.
+Billie Eilish: n Esse barulho. Alguém grava esse barulho.
+Tony Stark: n Dá licença. Esse fio tá me olhando torto.
+Ashley: s Por que isso tá fazendo TIC-TAC?!
+Olivia Rodrigo: e VAI! Eu acredito em você, lata velha!
+1155 do ET: s Esse cabo é MEU! Onde você achou?!
+@ventoinha | 1p Tá calor aqui, né? Achei uma ventoinha de servidor. | 1f Resfriou. Esta sala e a do vizinho.
+Homem de Ferro: p Gracinha. A minha bota faz mais vento.
+Capitão América: b Formação! Um segura o outro!
+Thor: e A TEMPESTADE VEIO ME CUMPRIMENTAR!
+Leon: b O meu... cabelo... NÃO!
+Johnny Silverhand: p Vento na jaqueta. Agora sim, clipe de rock.
+Harry Potter: s Isso bate mais que o Salgueiro Lutador!
+Meliodas: f Opa! Lá se vai o cardápio! Hehe!
+Satoru Gojo: p Desliguei o infinito só pra sentir a brisa~
+Mahito: e Tô esticando! Olha! TÔ ESTICANDO!
+Sam: n Dessa vez eu segurei a flor. Aprendi.
+Billie Eilish: z Me leva pra longe. Obrigada.
+Tony Stark: s OS PROJETOS! Segura os PROJETOS!
+Ashley: s EU SOU LEVE! ALGUÉM SEGURA O MEU PÉ!
+Olivia Rodrigo: e CABELO DE DIVA! ...AI! A MINHA FRANJA!
+1155 do ET: e DÁ PRA IR MAIS! BOTA NO MÁXIMO!
 
 # Bordões: as frases que todo mundo conhece. Quem diz é o dono da frase; cada um dos outros reage, e o dono fecha.
 # Servem para dupla e para trio. São curtas ou adaptadas, nunca letra de música.
@@ -1790,6 +2032,7 @@ Sam: f Filha, amiga, atrasada... de novo.
 Billie Eilish: z Cansada. Cansada. Cansada. Duh.
 Ashley: f Estudante. Resgatada. Barulhenta. Viva.
 Olivia Rodrigo: p Dramática. Barulhenta. Roxa. Arrependida.
+1155 do ET: n Barato. Usado. Testado. Funcionando.
 1n Tem um lugar de shawarma aqui perto. Não sei o que é, mas eu quero. | 1m Shh. Ninguém fala. Só mastiga.
 Homem de Ferro: f Você também salvou o mundo hoje? Eu pago.
 Tony Stark: m Esse é de ontem. Continua ótimo.
@@ -1805,6 +2048,7 @@ Sam: f Vamos. Comida com amigo nunca é igual.
 Billie Eilish: n Falafel pra mim. Sem carne.
 Ashley: e Depois da comida da vila? Eu topo qualquer coisa!
 Olivia Rodrigo: m ...Isso merecia uma música.
+1155 do ET: f Bora! Mas o molho fica longe da placa.
 
 = bordão Capitão América
 1n Eu posso fazer isso o dia todo. | 1t Ora... talvez depois de um lanche.
@@ -1822,6 +2066,7 @@ Sam: n Eu já fiz. O mesmo dia, sete vezes.
 Billie Eilish: z Eu cochilo o dia todo. Mesma coisa.
 Ashley: t Eu consigo por uns cinco minutos. Correndo.
 Olivia Rodrigo: f Eu também! Sofrer e cantar, o dia todo.
+1155 do ET: e Vinte e quatro horas ligado! Igual ao meu servidor!
 1n Então... você foi parar na detenção. | 1z Gravei uns doze vídeos assim. Eu me arrependo.
 Homem de Ferro: p Detenção? Eu comprei a escola.
 Tony Stark: n Eu me formei cedo demais pra dar tempo.
@@ -1837,6 +2082,7 @@ Sam: n Sexta também. E na outra sexta.
 Billie Eilish: p Eu estudei em casa.
 Ashley: r Detenção? Eu fui SEQUESTRADA! Conta?
 Olivia Rodrigo: p Eu iria só pra ter assunto.
+1155 do ET: r Detenção com vídeo? Quantos inscritos?
 
 = bordão Thor
 1b Quem falou mal do meu irmão?! ...O Loki fez o quê? Ah. Ele é adotado. | 1f Mas continua sendo meu irmão!
@@ -1854,6 +2100,7 @@ Sam: f Dá pra ver que você gosta dele.
 Billie Eilish: f O meu irmão é bem legal, na verdade.
 Ashley: t Toda família tem um que some e volta estranho.
 Olivia Rodrigo: f Briga de irmão? Isso dá disco duplo!
+1155 do ET: n Peça de outra marca também encaixa na família.
 1bE Noobmaster! Sai do jogo ou eu vou até a tua casa! | 1f Ele saiu. A honra tá restaurada!
 Homem de Ferro: p Eu acho o endereço em três segundos.
 Tony Stark: n O nome dele termina em número. É criança.
@@ -1869,6 +2116,7 @@ Sam: t Ele volta em cinco minutos. Eu sei.
 Billie Eilish: p Põe no mudo. Sempre funciona.
 Ashley: s Não fui eu! Eu só jogo no fácil!
 Olivia Rodrigo: b Deixa que EU dou o recado! Cadê o megafone?!
+1155 do ET: s Calma! Pode ser só a internet dele!
 
 = bordão Leon
 1n Pra onde foi todo mundo? Bingo? | 1z Eu sempre chego depois do sino.
@@ -1886,6 +2134,7 @@ Sam: n Calma, eles voltam. Eu já vi.
 Billie Eilish: f Cidade vazia? Até que enfim.
 Ashley: b Eu ouvi isso, Leon! E aquele sino não era de bingo!
 Olivia Rodrigo: n Foram embora sem mim? Já tenho a faixa três.
+1155 do ET: n Caiu o servidor. Some todo mundo.
 1p "Vai comprar o quê, forasteiro?" Um mercador vive me perguntando isso. | 1n Ele guarda tudo dentro do casaco. Eu não pergunto.
 Homem de Ferro: f A loja. Embrulha pra presente.
 Tony Stark: n Sucata! Quanto pior, melhor! Pera, tem fio?
@@ -1901,6 +2150,7 @@ Sam: f Uma rosa só. É pra alguém.
 Billie Eilish: n Tem aranha?
 Ashley: p Uma armadura do meu tamanho. Ele tinha!
 Olivia Rodrigo: e Ele tem adesivo? Tem caderno roxo?
+1155 do ET: e Ele tem processador aí dentro? Pergunta!
 
 = bordão Johnny Silverhand
 1bE Acorda, samurai! Temos uma cidade pra queimar! | 1z Nesta cidade ninguém acorda cedo.
@@ -1918,6 +2168,7 @@ Sam: z Só mais cinco minutos. Eu tenho tempo.
 Billie Eilish: z Antes do meio-dia, não.
 Ashley: s Queimar?! Não dá pra começar com um café?
 Olivia Rodrigo: b EU ACORDEI! Queimar o quê? O diário, não!
+1155 do ET: n Já queimei uma fonte. Conta como bairro?
 1p Eu queimei meia cidade pra provar que tinha razão. | 1n E tinha.
 Homem de Ferro: t Eu conserto meia cidade toda semana.
 Tony Stark: p Eu mostro um gráfico. Suja bem menos.
@@ -1933,6 +2184,7 @@ Sam: n E alguém te ouviu, pelo menos?
 Billie Eilish: n Eu só escrevo sobre isso.
 Ashley: n Um bilhete também resolvia, sabia?
 Olivia Rodrigo: p Eu escrevi um disco inteiro pelo mesmo motivo.
+1155 do ET: t E nem era overclock?
 
 = bordão Harry Potter
 1bE Eu NÃO pus o meu nome no Cálice de Fogo! | 1t Por que ninguém nunca acredita?
@@ -1950,6 +2202,7 @@ Sam: f Eu sei. Você me contou ontem. Que foi hoje.
 Billie Eilish: p É o que um culpado diria.
 Ashley: f Eu acredito! Eu também não me inscrevi em nada!
 Olivia Rodrigo: f Eu acredito! E faço o refrão da sua defesa!
+1155 do ET: n Então alguém usou a sua senha.
 1p O Snape exigiu um "senhor". Eu disse que ele não precisava me chamar assim. | 1t Valeu a detenção.
 Homem de Ferro: f Cinco pontos pro garoto dos óculos!
 Tony Stark: p Tá contratado. Começa hoje.
@@ -1965,6 +2218,7 @@ Sam: p Eu ri antes de você terminar.
 Billie Eilish: f Tá. Isso foi icônico.
 Ashley: e Que coragem! Eu só gritaria.
 Olivia Rodrigo: e Que resposta! A minha só vem no banho, três dias depois.
+1155 do ET: p Resposta com zero de atraso. Respeito.
 
 = bordão Meliodas
 1f Eu sou o Pecado da Ira! E vocês, qual é o pecado de vocês? | 1f Cabe todo mundo na taverna!
@@ -1982,6 +2236,7 @@ Sam: n Eu demorei pra reparar nas pessoas. Tipo, muito.
 Billie Eilish: z Preguiça. Não me acorda.
 Ashley: p Gritar no ouvido dos outros. É pecado?
 Olivia Rodrigo: p Reler mensagem antiga à meia-noite.
+1155 do ET: t Gula. De peça usada.
 1p Quem não aprecia uma boa bebida não merece beber! O que vai ser? | 1f A bebida é boa. A comida é por sua conta e risco.
 Homem de Ferro: n Suco verde. Não pergunta.
 Tony Stark: n Café. Se acabar, eu construo mais.
@@ -1997,6 +2252,7 @@ Sam: f Chocolate quente. Hoje, com chantili.
 Billie Eilish: n Água. Gelo. Muito gelo.
 Ashley: n Água. Com a tampa lacrada, por favor.
 Olivia Rodrigo: f Chá com mel! A garganta agradece.
+1155 do ET: n Água destilada. É pro radiador.
 
 = bordão Satoru Gojo
 1p Perguntaram se eu perderia. Nah. Eu venceria. | 1r ...Por que vocês tão rindo?
@@ -2014,6 +2270,7 @@ Sam: n Toda sexta você diz isso.
 Billie Eilish: p Você sabe que isso virou meme, né?
 Ashley: p Em filme de terror, quem diz isso é o primeiro!
 Olivia Rodrigo: p Good 4 u!
+1155 do ET: n No papel, todo processador vence.
 1n Entre o céu e a terra, só eu sou o honrado. | 1p Podem aplaudir. Eu espero.
 Homem de Ferro: p No céu tem vaga? Eu estaciono lá.
 Tony Stark: n Modéstia? Não conserto. Falta peça.
@@ -2029,6 +2286,7 @@ Sam: f Desce um pouco. Aqui tem lanche.
 Billie Eilish: z Legal. Dá pra ser honrado em silêncio?
 Ashley: p Honrado, segura o lampião um minutinho?
 Olivia Rodrigo: n Espera, pega o megafone. Assim fica mais humilde.
+1155 do ET: r E o temido Pentium fica onde?
 
 = bordão Mahito
 1p O que vem primeiro: a alma ou o corpo? | 1f A alma! É sempre a alma!
@@ -2046,6 +2304,7 @@ Sam: n O corpo acorda. A alma já sabe, tá?
 Billie Eilish: n Isso é pergunta das três da manhã.
 Ashley: r A alma. O corpo vem correndo atrás.
 Olivia Rodrigo: p O refrão. O resto vem atrás.
+1155 do ET: n O gabinete. Depois a gente acha o resto.
 1e Eu nasci da raiva que as pessoas sentem umas das outras. E vocês? | 1f Que sem graça. O meu é melhor!
 Homem de Ferro: p De uma caverna e uma caixa de sucata.
 Tony Stark: n De um pai ocupado e uma caixa de ferramentas.
@@ -2061,6 +2320,7 @@ Sam: p Eu? Acho que foi numa sexta.
 Billie Eilish: z De um cochilo. Acho.
 Ashley: n De um pai e uma mãe. Sem raiva nenhuma, eu juro.
 Olivia Rodrigo: f De um caderno, às duas da manhã.
+1155 do ET: t O meu nome nasceu de um soquete. Juro.
 
 = bordão Sam
 1n Talvez pra você exista um amanhã. | 1f Então, tipo, usa bem o de hoje, tá?
@@ -2078,6 +2338,7 @@ Sam: f Para nós duas, desta vez.
 Billie Eilish: n Nossa. Essa me pegou.
 Ashley: z Já pensei nisso uma noite inteira. Hoje eu ligo mais pra casa.
 Olivia Rodrigo: z Ai. Me dá um minuto. E um lápis.
+1155 do ET: n Por isso eu salvo a cada cinco minutos.
 1p "Quem tenta o absurdo alcança o impossível." Tava na parede do banheiro. | 1f Viu? Alguém escreveu isso pra nós.
 Homem de Ferro: f É o lema da minha empresa! Desde agora.
 Tony Stark: n Desenhei algo assim num guardanapo. Voou.
@@ -2093,6 +2354,7 @@ Sam: r Você também parou pra ler?
 Billie Eilish: f Parede de banheiro entende a gente.
 Ashley: f Eu só achei bilhete assustador. Prefiro o seu!
 Olivia Rodrigo: e Poesia de porta de banheiro é a melhor que existe!
+1155 do ET: e Era sobre rodar games num Pentium. Certeza!
 
 = bordão Billie Eilish
 1p I'm the bad guy. | 1n Duh.
@@ -2110,6 +2372,7 @@ Sam: f Ontem você dividiu o lanche comigo.
 Billie Eilish: p Não. I'M the bad guy.
 Ashley: r Você?! Eu conheci os de verdade. Você é um doce.
 Olivia Rodrigo: f Duh! ...Eu sempre quis fazer isso.
+1155 do ET: p Eu sou o cara da fonte genérica. Pior.
 1n Mesma entrevista, um ano depois. O que mudou em você? | 1p Legal. Ano que vem, mesma hora.
 Homem de Ferro: f A armadura! Umas nove vezes!
 Tony Stark: n Durmo mais. ...Mentira.
@@ -2125,6 +2388,7 @@ Sam: n Eu respondo diferente toda vez. É a graça.
 Billie Eilish: z O cabelo. De novo.
 Ashley: f Um ano atrás eu tinha medo. Agora eu tenho medo e um lampião.
 Olivia Rodrigo: t Eu leio o meu diário do ano passado e me escondo.
+1155 do ET: n Mesmo PC. Mais poeira.
 
 = bordão Tony Stark
 1b Quem jogou borra de café na pia?! | 1t Isso aqui é oficina ou pensão de motoqueiro?
@@ -2142,6 +2406,7 @@ Sam: n Foi você. Daqui a uma hora você lembra.
 Billie Eilish: p Eu não. Acabei de chegar.
 Ashley: s NÃO FUI EU! Ah, é só café. Então... fui eu.
 Olivia Rodrigo: b Não fui eu! Eu sou do time do chá!
+1155 do ET: t Era café? Jurei que era pasta térmica.
 1p Cai fora, Lula Molusco! | 1n Não era com você. Força do hábito.
 Tony Stark: b Lula Molusco é você! Olha esse nariz!
 Homem de Ferro: f Essa é das nossas melhores, hein!
@@ -2157,6 +2422,7 @@ Sam: f Tadinho. Ele só queria sossego.
 Billie Eilish: z O Lula Molusco sou eu.
 Ashley: b Chega de tentáculo! Nem brinca com isso!
 Olivia Rodrigo: r Eu até conferi o meu nariz.
+1155 do ET: r Eu?! Ah. Achei que era pela barba.
 
 = bordão Ashley
 1s LEOOON! SOCORRO! | 1f Passou! Era só uma sombra. Obrigada!
@@ -2174,6 +2440,7 @@ Mahito: r Mas eu ainda nem fiz careta!
 Sam: n Ela sempre grita a esta hora.
 Billie Eilish: n Bela nota. Posso usar numa música?
 Olivia Rodrigo: b LEOOON! ...Eu não preciso. Só quis participar.
+1155 do ET: n Alarme testado. Funcionando MUITO bem.
 1b Na internet me desenharam de ratinha. De RATINHA! | 1e ...Tá, eu guardei o desenho. Ficou fofo.
 Ashley: f A minha tinha um lacinho!
 Homem de Ferro: p Faço orelhinhas com radar. Quer?
@@ -2189,6 +2456,7 @@ Mahito: e Quer que eu faça de verdade? Brincadeirinha!
 Sam: f Eu achei a sua cara. No bom sentido.
 Billie Eilish: f Que fofo. Quero num moletom.
 Olivia Rodrigo: e Fica parada: vou colar uma borboleta em você.
+1155 do ET: f Podia ser pior. Podia ser mouse sem fio.
 
 = bordão Olivia Rodrigo
 1p Vou cortar a minha franja sozinha. Bad idea, right? | 1f Que alívio. A gente é péssimo junto.
@@ -2206,6 +2474,7 @@ Mahito: e Fui brincar com um menino forte demais!
 Sam: n Já testei todas num dia só. Ninguém lembra.
 Billie Eilish: n Deixei a aranha escolher o filme. Durou nove horas.
 Ashley: t Eu abri a porta porque bateram com educação!
+1155 do ET: t Eu tiro pen drive sem ejetar. Todo dia.
 1n Às vezes tem um buraco no palco. Acontece. | 1f Aí a gente levanta, acena e segue a música.
 Olivia Rodrigo: f Eu acenei lá de DENTRO!
 Homem de Ferro: t Caí do espaço uma vez. Acordei com o Hulk gritando.
@@ -2221,6 +2490,41 @@ Mahito: f Eu caí e virei poça! Recomendo!
 Sam: n Já tropecei em cada degrau desta rua. Hoje eu desvio de todos.
 Billie Eilish: n Se eu cair, me deixa lá. Deve ser tão quieto.
 Ashley: t Eu caí num alçapão de castelo. E SEM PLATEIA!
+1155 do ET: n Isso é um gap. Um gap com profundidade.
+
+= bordão 1155 do ET
+1p Tá, tá. Mas rodou games? | 1f Pra mim, tudo isso aí rodou.
+Homem de Ferro: p A armadura? Roda tudo. Até a conta da luz.
+Capitão América: r O escudo roda, filho. Bem longe, até.
+Thor: e O MARTELO RODA! E DEPOIS VOA!
+Leon: n A lanterna? Liga e desliga. Tá ótimo.
+Johnny Silverhand: b Eu rodo na cabeça de um mané. Serve?
+Harry Potter: n A vassoura roda. Quando alguém azara ela.
+Meliodas: f O barril roda! Ladeira abaixo!
+Satoru Gojo: p O mundo roda em volta de mim. Serve?
+Mahito: e Minha cabeça roda! Quer ver?
+Sam: t O meu dia roda. Roda e volta pro começo.
+Billie Eilish: n O meu fone roda música triste. Sem parar.
+Tony Stark: n O Dum-E tentou. Perdeu pro tutorial.
+Ashley: t O lampião roda no gancho. Dá medo.
+Olivia Rodrigo: f Eu rodei na baliza! DUAS vezes!
+1155 do ET: e Rodou! A quatro FPS! Mas RODOU!
+1p Olha isso: liso, liso, liso. ...Pera. | 1t Tava carregando. O liso vem depois.
+Homem de Ferro: p Campeão, isso aí é uma foto.
+Capitão América: f Paciência, filho. Eu demorei setenta anos.
+Thor: b POR QUE O HOMENZINHO PAROU? COVARDE!
+Leon: n Já vi zumbi mais rápido.
+Johnny Silverhand: p Até eu falho menos que isso.
+Harry Potter: r Ué, foto de trouxa não fica parada mesmo?
+Meliodas: f Dá tempo de abrir um barril e voltar!
+Satoru Gojo: p Ele parou pra me admirar. Acontece~
+Mahito: f Ele morreu? Posso cutucar?
+Sam: n Volta em nove segundos. Oito. Sete...
+Billie Eilish: z Ele dormiu. Deixa.
+Tony Stark: n Isso travou em 2009. Com carinho.
+Ashley: s A bolinha tá girando! ISSO É BOM OU RUIM?!
+Olivia Rodrigo: t Igual à resposta dele: digitando... digitando...
+1155 do ET: n Assopra do lado que volta.
 
 # Multiverso nos trios. "eco": o que o segundo diz quando um igual a ele já deu a resposta.
 # "vendo": o que cada um comenta quando assiste a dois iguais.
@@ -2379,6 +2683,17 @@ Ashley: t Eu caí num alçapão de castelo. E SEM PLATEIA!
 1r Eu só converso assim com o meu caderno.
 1p Que sorte! Um esquece a letra, o outro lembra!
 
+= eco 1155 do ET
+1f Copiou e colou, né?
+1n Duas respostas e nenhum ganho.
+1p Deu eco. Fecha a outra aba.
+1e Saiu liso nos DOIS!
+1r Pera. Você é o meu backup?
+= vendo 1155 do ET
+1e DOIS?! Dá pra ligar em paralelo!
+1n Qual é o original e qual veio no lote?
+1p Iguais por fora. Quero ver a temperatura.
+
 # Conversas de trio. "?" abre um assunto; cada um tem a sua resposta, e quem pergunta também responde no fim.
 
 ? n Qual é o lanche perfeito?
@@ -2396,6 +2711,8 @@ Billie Eilish: n Abacate. Em tudo. Sempre.
 Tony Stark: f Donut. Dois. E café até tremer.
 Ashley: f Qualquer coisa que venha embalada.
 Olivia Rodrigo: f Batata frita com sorvete. Bad idea, right?
+1155 do ET: p Qualquer um que não suje o teclado.
+
 
 ? f O que vocês fariam com um dia livre?
 Homem de Ferro: p Ia construir uma coisa totalmente inútil. E linda.
@@ -2412,6 +2729,8 @@ Billie Eilish: f Deitar no chão com um cachorro.
 Tony Stark: n Dormir! Tá, mentira. Oficina.
 Ashley: f Dormir com a porta destrancada.
 Olivia Rodrigo: f Dirigir sem destino. E estacionar MUITO.
+1155 do ET: e Feira de peça usada! Às seis da manhã!
+
 
 ? n Do que vocês têm medo?
 Homem de Ferro: n De não dar tempo de consertar.
@@ -2428,6 +2747,8 @@ Billie Eilish: n Do escuro. Por isso eu canto nele.
 Tony Stark: n De casa em silêncio.
 Ashley: s Eu fiz uma lista: sino, corda, armadura que anda...
 Olivia Rodrigo: t De buraco. No chão, de preferência.
+1155 do ET: s De ouvir o estalo e não achar a faísca.
+
 
 ? p Quem ronca mais aqui?
 Homem de Ferro: p Eu? Eu ligo o silencioso e tchau.
@@ -2444,6 +2765,8 @@ Billie Eilish: f Eu gravei. Agora é música.
 Tony Stark: p Eu precisaria dormir pra roncar.
 Ashley: n Eu não ronco. Eu grito dormindo.
 Olivia Rodrigo: p Eu não ronco. Eu faço vocalize.
+1155 do ET: p Não é ronco. É a ventoinha.
+
 
 ? f Qual é o maior talento de vocês?
 Homem de Ferro: p Todos! Próxima!
@@ -2460,6 +2783,8 @@ Billie Eilish: n Eu sussurro e todo mundo ouve.
 Tony Stark: p Me dá uma sucata e um café. Só.
 Ashley: f Caber em qualquer armário.
 Olivia Rodrigo: e Baliza. Sério. De primeira.
+1155 do ET: f Achar uso pra cabo que ninguém conhece.
+
 
 ? e E se a gente montasse uma banda?
 Homem de Ferro: p Eu cuido da luz! E da conta!
@@ -2476,6 +2801,8 @@ Billie Eilish: p Eu canto. Baixinho, tá?
 Tony Stark: e Eu monto a caixa de som. Do tamanho da parede.
 Ashley: e Eu faço o agudo! Vocês já ouviram.
 Olivia Rodrigo: b O megafone é MEU!
+1155 do ET: e Eu toco o leitor de disquete!
+
 
 ? n Como vocês acordam de manhã?
 Homem de Ferro: t Eu não acordo. Eu nem dormi.
@@ -2492,6 +2819,8 @@ Billie Eilish: z Me pergunta à tarde.
 Tony Stark: z Com a testa em cima do teclado.
 Ashley: s Assustada. Depois vejo que era o despertador.
 Olivia Rodrigo: t Com um refrão na cabeça e o cabelo no teto.
+1155 do ET: t Apertando o botão três vezes até ligar.
+
 
 ? r Que poder falta para vocês?
 Homem de Ferro: n Dormir oito horas. Isso existe?
@@ -2508,6 +2837,8 @@ Billie Eilish: n Ficar invisível no mercado.
 Tony Stark: n Saber parar. Pera, só mais uma coisa...
 Ashley: n Abrir porta sem precisar de alavanca.
 Olivia Rodrigo: p Apagar mensagem enviada. De todo mundo.
+1155 do ET: n Ver um PC no lixo e passar reto.
+
 
 ? t Quem lava a louça hoje?
 Homem de Ferro: p Eu invento um robô. Volto em três dias.
@@ -2524,6 +2855,8 @@ Billie Eilish: n Eu não lavo. Eu escolho a música.
 Tony Stark: p O Dum-E. São dois pratos quebrados por dia.
 Ashley: f Eu! Depois de tudo, pia cheia é um sonho.
 Olivia Rodrigo: b Eu lavo. Com raiva sai mais limpo.
+1155 do ET: n Eu. A seco. Com pincel.
+
 
 ? b Como se ganha uma briga?
 Homem de Ferro: p Com dinheiro, campeão. Muito dinheiro.
@@ -2540,6 +2873,8 @@ Billie Eilish: n Só encara. Quieta. Eles vão embora.
 Tony Stark: n Voltando pra casa com todo mundo.
 Ashley: p Gritando o nome de quem sabe brigar.
 Olivia Rodrigo: p Escrevendo a última palavra. Com refrão.
+1155 do ET: n Cansando o outro. Eu não desligo.
+
 
 ? n O que vocês levariam para uma ilha deserta?
 Homem de Ferro: p Uma caixa de ferramentas. Volto no mesmo dia.
@@ -2556,6 +2891,8 @@ Billie Eilish: f Fone, caderno e um cachorro.
 Tony Stark: p Nada. Já montei muita coisa numa caverna.
 Ashley: s Ilha de novo?! Um lampião e um jet ski.
 Olivia Rodrigo: f Caderno, lápis e alguém pra ouvir o drama.
+1155 do ET: p Uma caixa de cabo. Algum deles serve.
+
 
 ? p Qual é o segredo do cabelo de vocês?
 Homem de Ferro: p Capacete com ventinho. Eu que inventei.
@@ -2572,6 +2909,8 @@ Billie Eilish: n Tinta verde e zero arrependimento.
 Tony Stark: t Mão suja de graxa, sem querer.
 Ashley: f Corte novo. Cansei de prender em galho.
 Olivia Rodrigo: z Sono ruim, vento e muito volume.
+1155 do ET: f Boné. Acabou o segredo.
+
 
 ? s E se o computador travar com a gente aqui dentro?
 Homem de Ferro: p Calma, eu reescrevo isso em cinco minutos.
@@ -2588,6 +2927,8 @@ Billie Eilish: f Silêncio total. Adoro.
 Tony Stark: f Aí a gente desmonta e faz um melhor.
 Ashley: n Eu procuro um duto. Eu caibo.
 Olivia Rodrigo: s E OS MEUS RASCUNHOS?!
+1155 do ET: s NINGUÉM DESLIGA NO BOTÃO!
+
 
 ? r Vocês notaram que tem alguém olhando a gente?
 Homem de Ferro: p Claro. Eu sou o destaque da tela.
@@ -2604,6 +2945,8 @@ Billie Eilish: n Oi. Bebe água.
 Tony Stark: f Vi. Tá com cara de quem precisa de café.
 Ashley: s Tem alguém?! Ah... oi! Parece gente boa.
 Olivia Rodrigo: f Oi! Se perguntarem, eu não tava chorando.
+1155 do ET: n Oi! Quanto de memória tem aí?
+
 
 ? n Se vocês pudessem repetir um dia, qual seria?
 Homem de Ferro: f O primeiro voo. Até a parte do teto.
@@ -2620,6 +2963,7 @@ Billie Eilish: f Qualquer dia gravando no quarto.
 Tony Stark: n Um dia comum, com alguém me chamando pra jantar.
 Ashley: f O do jet ski. O sol nascendo e ninguém atrás.
 Olivia Rodrigo: n O da baliza. Com mais gente filmando.
+1155 do ET: f O dia em que o lote veio com placa BOA.
 
 # A voz de cada um. As falas que qualquer personagem pode dizer têm aqui a versão dele: o texto igual ao de cima, => e o que ele diz.
 # Antes de mudar, leia o arquivo dele em personagens/. A Billie tem também a versão dela das perguntas dos trios.
@@ -3477,3 +3821,64 @@ Acabou a pausa. Quando quiser, começa de novo! => Acabou a pausa. Mas tipo assi
 Acabou! Agora descanse um pouco. => ACABOU! Eu tô PASSADA! Good 4 u! Dessa vez é amor!
 Ciclo completo! Descanse {0} minutos. => VOCÊ FEZ TUDO! {0} minutos! Vou chorar em roxo!
 Acabou! Descanse {0} minutos. => Acabou! {0} minutos! Vai fazer drama no sofá!
+
+= voz 1155 do ET
+Qual é o lanche perfeito? => Lanche de quem monta PC: qual é? Não pode engordurar a placa!
+O que vocês fariam com um dia livre? => Um dia livre. Sem boleto, sem frete. O que vocês fariam?
+Do que vocês têm medo? => Do que vocês têm medo? O meu tem cheiro de queimado.
+Quem ronca mais aqui? => Quem tá roncando? Ou é a minha fonte? Vou checar.
+Qual é o maior talento de vocês? => No que vocês são bons? Eu acho parafuso só pelo barulho.
+E se a gente montasse uma banda? => E se a gente montasse uma banda? Eu tenho cinco leitores de DVD!
+Como vocês acordam de manhã? => Como vocês ligam de manhã? Eu demoro pra dar imagem.
+Que poder falta para vocês? => Que poder falta aí? Memória, placa ou coragem?
+Quem lava a louça hoje? => Quem lava a louça? Eu com água dou curto.
+Como se ganha uma briga? => Como se ganha uma briga? Por gráfico eu já sei.
+O que vocês levariam para uma ilha deserta? => Ilha deserta. Sem TOMADA. O que vocês levam?
+Qual é o segredo do cabelo de vocês? => Qual é o segredo do cabelo? O meu é boné, já vou avisando.
+E se o computador travar com a gente aqui dentro? => E se isso aqui travar com a gente dentro? Alguém salvou a gente?
+Vocês notaram que tem alguém olhando a gente? => Tem alguém olhando a gente. Será que o PC é bom?
+Se vocês pudessem repetir um dia, qual seria? => Se desse pra restaurar um dia, qual seria? Tipo ponto de restauração!
+Foi você que pisou no meu pé! => Pisou no meu pé! E no meu CABO!
+Pisei, e piso de novo! => Pisei! Cabo no chão é obstáculo!
+Tá bom... empate? => Empate técnico. Os dois superaqueceram.
+Devolve isso aqui! => Devolve! Isso ainda FUNCIONA!
+Só se me alcançar! => Só se me alcançar! Eu tô com zero de atraso!
+Cansei. Pode ficar. => Fica. Já tô em oitenta graus.
+Quem chegar por último paga o lanche! => O último a carregar paga o lanche!
+Já estou na frente! => Passei! Liso, liso, liso!
+Ganhei! Quero batata grande. => Ganhei! Batata grande! E guardanapo pro teclado!
+Puxa com vontade! => Puxa! Igual a cabo preso atrás da mesa!
+Estou puxando! => Tô puxando! Esse conector não SAI!
+Quem trouxe essa corda velha? => Essa corda é minha. É cabo de rede. São uns vinte.
+Lembra do nosso toque secreto? => Lembra do nosso toque? Pera, tô carregando.
+Claro! Agora gira! => Lembro! Tava na memória! Agora gira!
+Cada vez melhor! => Saiu liso! Sem um gap!
+Quem comeu o meu lanche?! => Cadê o meu lanche?! Eu deixei esquentando em cima do gabinete!
+Eu é que não fui! => Não fui eu! Pode olhar o histórico!
+Nem eu... => Nem eu. E esse farelo no teclado é antigo.
+Ih. Eu que comi. => Ih. Fui eu. Comi em segundo plano.
+Torre humana! Subam! => Torre humana! Gabinete modelo torre! Sobe!
+Que vista! => Que vista! Tem poeira em cima de TUDO!
+Por que eu fui parar no topo? => Por que eu tô em cima? O calor SOBE, gente!
+Quase encostamos no teto! => Quase no teto! Faltou um pezinho de gabinete!
+Trenzinho! Todo mundo atrás! => Trenzinho! Todo mundo ligado em série!
+Piuí! => Piuí! Esse apito é da minha fonte!
+Mais uma volta! => Mais uma! A mil e duzentas rotações!
+Próxima estação: a geladeira. => Próxima parada: geladeira! O melhor gabinete da casa!
+Me dá essa bola! => Dá essa bola! Eu tô travando, não vale!
+Pega! Quase! => Pega! Ih, a imagem chegou atrasada!
+Que persistência! => Não desiste nunca. É o temido Pentium da turma!
+Agora outra pessoa fica no meio! => Troca a peça do meio! Essa já esquentou!
+Alguém aí tem bom equilíbrio? => Alguém tem equilíbrio aí? Tem parafuso no chão, hein.
+Opa, opa, opa! => Opa, opa! Deu gap! DEU GAP!
+Quem foi?! => Quem foi?! Vou abrir o gerenciador de tarefas!
+Foi o vento. => Foi o vento. A ventoinha é minha, mas foi o vento.
+Clique em mim! Para estudar: botão direito, Começar foco. => Clica em mim! Pra estudar: botão direito, Começar foco. Nem precisa instalar nada.
+Para, que vergonha! => Ô, para! Vai esquentar o meu processador!
+Hora de descansar! => Pausa! Deixa a ventoinha baixar!
+Bora estudar! => Bora estudar! Fecha as cem abas. Fica com uma!
+Acabou a pausa. Bora voltar! => Esfriou? Então liga de novo! Bora!
+Acabou a pausa. Quando quiser, começa de novo! => Acabou a pausa. Aperta o botão quando quiser. HD antigo demora mesmo.
+Acabou! Agora descanse um pouco. => Acabou! Liso, liso, liso! Agora deixa esfriar.
+Ciclo completo! Descanse {0} minutos. => Ciclo completo e não travou! {0} minutos de ventoinha no máximo!
+Acabou! Descanse {0} minutos. => Acabou! {0} minutos desligado. Só não puxa da tomada!

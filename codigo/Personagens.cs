@@ -28,7 +28,7 @@ public partial class Personagem
     public bool Metal; // a luz reflete em faixas
     public double AteOndeManga = 1, AteOndeMangaD = double.NaN, AteOndeCalca = 1, InicioLuva = 1.35, InicioBota = 1.25, Grosso = 1, BocaManga = 11, BocaCalca = 13.5; // 0.5 é manga curta ou bermuda; a boca é a largura na ponta
     public double Largo = 1, Alto = 1, Perna = 1; // largura e altura do tronco e comprimento das pernas; os braços acompanham
-    public string Pose; // como fica parado: peito, cintura, quadril, alerta, cruza, junta, nuca, bolso, tomba, abraca, larga, explica, aconchega ou atras
+    public string Pose; // como fica parado: peito, cintura, quadril, alerta, cruza, junta, nuca, bolso, tomba, abraca, larga, explica, aconchega, atras ou examina
     public Andar Andar = new Andar();
     public Rect Olhada; // sem nada para ver, por onde os olhos passeiam: x e y de -1 a 1, negativo é para cima
     public double Demora; // segundos em cada ponto

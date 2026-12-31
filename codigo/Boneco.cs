@@ -254,6 +254,7 @@ public class Boneco : Canvas
             case "gato": Mao(a, 96 + calmo, 226, 118 + calmo, 230); a[CotoveloE] = 0.2; a[CotoveloD] = 0.2; a[Cabeca] = -13 + calmo; a[CabecaY] = 5; Pe(a, 104 + calmo * 2, 279, 122 + calmo * 2, 282, -46, -50); break; // mole, como filhote pego pela nuca
             case "bancada": Mao(a, 82, 212 + p * 6, 112, 226 - p * 4); a[CotoveloE] = -1; a[CotoveloD] = -1; Pe(a, 112 + p * 11, 283, 136 - p * 11, 283, -16 - p * 12, -16 + p * 12); break; // continua andando de uma bancada para a outra
             case "debate": Mao(a, 80, 208 + corre * 10, 166, 226 + Math.Cos(t * 13) * 12); a[CotoveloE] = -1; a[CotoveloD] = 1; a[Cabeca] += corre * 3; Pe(a, 110 + corre * 13, 279, 140 - corre * 13, 279, -24 - corre * 16, -24 + corre * 16); break;
+            case "aba": Mao(a, 62, 240 + p * 3, 162, 185); a[CotoveloE] = -1; a[CotoveloD] = 1; Pe(a, 113 + p * 9, 284, 138 - p * 9, 284, -18 - p * 10, -26 + p * 10); break; // uma mão na placa, a outra no boné
             case "drama": Mao(a, 84, 206 + calmo * 2, 166, 186); a[CotoveloE] = -1; a[CotoveloD] = 0.3; a[Cabeca] += 6; Pe(a, 114, 287, 148 + calmo * 3, 274, -22, -62); break;
         }
         a[PeEX] -= pendurado * 0.45; a[PeDX] -= pendurado * 0.45;
@@ -296,6 +297,7 @@ public class Boneco : Canvas
             case "larga": a[QuadrilX] = 121; a[QuadrilY] = 249; a[Tronco] = 9; a[Cabeca] = -9 + lento * 2; a[CabecaX] = -4; a[CabecaY] += 2; a[JoelhoE] = 0.7; a[JoelhoD] = 0.5; Pe(a, 107, 284, 143, 284, 0, 0); maos(-22, 1, 21, 2, 0.4, -0.4); break;
             case "aconchega": a[Cabeca] = 4 + lento * 2; a[Tronco] = 1; Pe(a, 115, 284, 135, 284, 0, 0); maos(3, -18, -7, -29, 1.2, -1.2); break; // uma mão no lenço, a outra cruzada embaixo
             case "atras": a[QuadrilX] = 128; a[Tronco] = -3; a[Cabeca] = 5 + lento * 2.4; Pe(a, 108, 284, 141, 284, 0, 0); maos(-5, -21, 16, -5, 1.2, -1.2); break; // uma mão na cintura e a outra atrás
+            case "examina": a[QuadrilX] = 130; a[Tronco] = -7; a[Cabeca] = -5 + lento * 2.4; a[CabecaX] = -3; a[JoelhoE] = 0.5; Pe(a, 108, 284, 144, 284, 0, 0); maos(-19, 1, 21, -8, 0.6, -1.2); break; // curvado para a frente, examinando a peça
         }
     }
 
@@ -406,6 +408,7 @@ public class Boneco : Canvas
                 break;
             case "firma": a[QuadrilY] = 257 + p; a[Tronco] = -4 + Math.Sin(t * 3.4) * 2; a[Cabeca] = 3; Mao(a, 80, 232 + p * 2, 172, 232 - p * 2); Pe(a, 98, 284, 154, 284, 0, 0); a[CotoveloE] = -0.6; a[CotoveloD] = 0.6; break; // agachado, de braços abertos
             case "surfa": a[QuadrilX] = 129; a[QuadrilY] = 255 + p * 2; a[Tronco] = -10 + p * 2; a[Cabeca] = 6; Mao(a, 70, 206 + p * 4, 176, 200 - p * 4); Pe(a, 92, 284, 158, 284, 0, -6); a[CotoveloE] = -0.5; a[CotoveloD] = 0.5; a[Abre] = 12; break;
+            case "bone": a[QuadrilY] = 255 + p; a[Tronco] = -5 + Math.Sin(t * 3.4) * 2; a[Cabeca] = 5; Mao(a, 78, 226 + p * 3, 160, 183); a[CotoveloE] = -0.6; a[CotoveloD] = 1; Pe(a, 98, 284, 152, 284, 0, 0); break; // segura o boné contra o vento
             case "agarra": a[QuadrilX] = 134; a[QuadrilY] = 266; a[Tronco] = -18 + p; a[Cabeca] = -4 + p; Mao(a, 86, 283, 112, 284); Pe(a, 126, 284, 158, 284, 0, -10); a[CotoveloE] = a[CotoveloD] = -0.4; break; // segura no chão
             case "umpe": a[Tronco] = Math.Sin(t * 3) * 5; a[Cabeca] = -Math.Sin(t * 3) * 4; MaosNaNuca(a); Pe(a, 122, 284, 140, 262, 0, 24); break; // num pé só, mãos atrás da cabeça
         }

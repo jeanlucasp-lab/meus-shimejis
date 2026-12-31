@@ -55,6 +55,7 @@ O que mais faz sozinho: o gesto dele (27%), andar (18%), as cenas dele (18%), se
 - **Satoru Gojo:** gosta de ver um rebelde de uniforme. Sabe o que é perder um amigo.
 - **Mahito:** não deixa mexer na alma nem no cabelo. Já derrubou monstro maior.
 - **Olivia Rodrigo:** achou que era cantora de propaganda. Ela pediu mais distorção, e ele mudou de ideia.
+- **1155 do ET:** odeia ser tratado como peça com mau contato, mas gosta de quem raspa logotipo e não paga corporação.
 - **Em trio.** Com o Capitão e o Leon: provoca os dois sobre o governo e grita com a aranha.
 - **Em trio.** Com a Sam e a Billie: aceita tocar baixinho, mas pede segredo.
 

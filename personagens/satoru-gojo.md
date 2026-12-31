@@ -64,6 +64,7 @@ Sério ou encantado, tira a venda ou os óculos. Sapeca, espia por baixo da vend
 - **Johnny Silverhand:** quer uma música sobre si mesmo. Aceitou a instrumental.
 - **Sam:** aluna que ele queria ter. Ela já sabe que ele vai oferecer mochi.
 - **Olivia Rodrigo:** pede uma música sobre ele. Ela escreveu, e ele adorou sem entender que era bronca.
+- **1155 do ET:** foi chamado de cooler perfeito e adorou, sem saber o que é um cooler. Joga fora computador novo, e ele vai atrás da lixeira.
 - **Em trio.** Com o Harry e o Mahito: dá aula flutuando e fica com a nota mil.
 - **Em trio.** Com o Thor e o Meliodas: descobre que gosto ruim passa pelo infinito.
 

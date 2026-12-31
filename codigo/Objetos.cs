@@ -305,6 +305,28 @@ public partial class Personagem
         });
     }
 
+    // Placa de vídeo velha do 1155 do ET, com a ventoinha girando. Desenho próprio, sem marca.
+    public static void PlacaDeVideo(Tela t, double s)
+    {
+        t.Em(19, -14, -8, 0.84, () =>
+        {
+            t.Forma("M-34,10 L20,10 L20,17 L-34,17 Z", "#2F7D54", 1.7); t.Linha("M-28,14.6 L-8,14.6 M-3,14.6 L13,14.6", "#E6C25A", 3);
+            t.Forma("M-38,-17 L26,-17 L29,-13 L29,11 L-38,11 Z", "#3A3D49", 2.2); t.Lisa("M-36.6,-15.6 L25,-15.6 L27,-12.4 L-36.6,-12.4 Z", "#646979"); t.Lisa("M24,-11 L27.6,-11 L27.6,9.6 L24,9.6 Z", "#D8493E");
+            t.Forma("M-43,-21 L-38,-21 L-38,19 L-43,19 Z", "#C3CAD6", 1.7);
+            foreach (double x in new[] { -21.0, 7 })
+            {
+                t.Bola(x, -2, 11.6, "#1F2129", 1.6);
+                for (int i = 0; i < 5; i++) t.Em(x, -2, s * 420 + i * 72, 1, () => t.Lisa("M0,-2 C4,-4 6,-8 4,-10.4 C0,-10.6 -3,-7 -2,-2 Z", "#8E96A8"));
+                t.Bola(x, -2, 3, "#C3CAD6", 1);
+            }
+        });
+    }
+
+    public static void Memoria(Tela t, double s)
+    {
+        t.Forma("M-26,-8 L26,-8 L26,8 L3,8 L3,5 L-1,5 L-1,8 L-26,8 Z", "#2F8F5B", 2); foreach (double x in new[] { -21.0, -10, 2, 13 }) t.Forma(G("M{0:0.#},-5 L{1:0.#},-5 L{1:0.#},2 L{0:0.#},2 Z", x, x + 8), "#24262E", 1); t.Linha("M-23,6 L-3,6 M6,6 L23,6", "#E6C25A", 2.6);
+    }
+
     public static void Lampiao(Tela t, double s)
     {
         t.Em(0, 0, Math.Sin(s * 2.2) * 5, 1, () =>

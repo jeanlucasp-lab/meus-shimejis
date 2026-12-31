@@ -59,6 +59,7 @@ Uniforme da polícia de Raccoon City: camisa azul, colete escuro com RPD, luvas 
 - **Satoru Gojo:** acha que ele cobra barato, porque cobra em doces.
 - **Sam:** viu que ela não grita. Aceita o abraço dela no fim da semana.
 - **Olivia Rodrigo:** ouviu que ela tinha uma música sobre vampiro e pediu a localização.
+- **1155 do ET:** o computador dele ronca igual a zumbi. Já quis desligar por segurança.
 - **Em trio.** Com o Capitão e o Johnny: comanda a ronda e pede segredo sobre a aranha.
 
 ## Como reage
