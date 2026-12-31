@@ -29,6 +29,10 @@ O que falta, na ordem sugerida. Quando um item ficar pronto, passe para "Já fei
    - [x] Billie Eilish: desenhado pela referência
    - [x] Olivia Rodrigo: desenhado pela referência
 
+2. **Criar um site de uma página para baixar o programa.** No GitHub, quem chega vê primeiro uma lista de arquivos, e isso assusta quem não programa. O site mostra a animação (`interacoes.gif`), os personagens e um botão grande de baixar. É também o link para usar nas postagens.
+
+   Hospedagem grátis no GitHub Pages. A lista de personagens dele precisa entrar no `ferramentas/documentos.ps1`, para não ficar velha.
+
 ## Para depois: interação com você
 
 Só ideias. A única pronta é a reação ao ser pego com o mouse; fora ela, as interações são só entre os personagens: **não comece nenhuma destas sem um pedido.** Nenhuma pode usar internet, ler o texto das janelas, guardar o que é digitado ou mexer no mouse de verdade.
