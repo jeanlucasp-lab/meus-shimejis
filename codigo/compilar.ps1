@@ -4,8 +4,10 @@ $exe = Join-Path (Split-Path $PSScriptRoot) 'MeusShimejis.exe'
 $net = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319"
 $refs = 'WPF\PresentationCore','WPF\PresentationFramework','WPF\WindowsBase','WPF\UIAutomationClient','WPF\UIAutomationTypes','System.Xaml' | ForEach-Object { "/r:$net\$_.dll" }
 # O número da versão é a hora em que foi montada (UTC): a mais nova é sempre maior. É por ele que o programa instalado sabe que precisa se atualizar.
+# Quem baixou o ZIP pode montar dias depois, com o código já velho: fica como 0.0.0.0 e recebe a publicada logo que abre.
+$numero = if (Test-Path "$(Split-Path $PSScriptRoot)\.git") { [DateTime]::UtcNow.ToString('yyyy.MMdd.HHmm.ss') } else { '0.0.0.0' }
 $versao = Join-Path ([IO.Path]::GetTempPath()) "shimejis-versao-$PID.cs"
-"[assembly: System.Reflection.AssemblyVersion(""$([DateTime]::UtcNow.ToString('yyyy.MMdd.HHmm.ss'))"")]" | Set-Content $versao -Encoding ascii
+"[assembly: System.Reflection.AssemblyVersion(""$numero"")]" | Set-Content $versao -Encoding ascii
 & "$net\csc.exe" /nologo /codepage:65001 /optimize /target:winexe "/out:$exe" "/win32icon:$(Split-Path $PSScriptRoot)\icone\icone.ico" $refs "$PSScriptRoot\*.cs" $versao "/resource:$PSScriptRoot\encontros.txt,encontros.txt"
 Remove-Item $versao
 if ($LASTEXITCODE) { throw 'Não compilou. Se o programa estiver aberto, feche e tente de novo.' }
