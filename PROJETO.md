@@ -80,7 +80,21 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 
 ## Documentar sempre
 
-Toda mudança atualiza o [GUIA-DE-PERSONAGENS](GUIA-DE-PERSONAGENS.md) no mesmo envio: a parte do guia que mudou e uma linha no histórico. A pessoa dona do projeto quer acrescentar mais personagens no futuro, e eles devem nascer com a mesma qualidade dos atuais.
+Toda mudança atualiza os documentos **no mesmo envio** (pedido de 31/12/2026). Texto velho é defeito, igual a programa quebrado.
+
+| Mudou | Atualize |
+|---|---|
+| qualquer coisa em `codigo/` | [GUIA-DE-PERSONAGENS](GUIA-DE-PERSONAGENS.md): a parte que mudou e uma linha no histórico |
+| algo que quem usa percebe | [CHANGELOG](CHANGELOG.md), em linguagem simples; a primeira parte dele vira o texto da página de download |
+| personagem novo | tabela, quantidade e frase em inglês do [README](README.md); tabela e números daqui; contas do GUIA e da [REGRA](REGRA.md); [AVISO](AVISO.md); `personagens.png` |
+| desenho de um personagem | `personagens.png` (`fotos.exe retrato personagens.png`) e, se ele aparece lá, `interacoes.gif` |
+| item de menu | a tabela "Como usar" do README |
+| arquivo novo em `codigo/` | a lista "Como mexer", abaixo |
+| ideia pronta | [PENDENCIAS](PENDENCIAS.md): passe para "Já feito" |
+
+`ferramentas/documentos.ps1` confere nomes, contas, menu, arquivos, links, histórico e a foto da turma. Ele roda também no GitHub: **enquanto algo estiver velho, nenhuma versão é publicada.** O que ele não sabe conferir, como o sentido de um texto, continua sendo leitura: releia o que fala do que você mudou.
+
+A pessoa dona do projeto quer acrescentar mais personagens no futuro, e eles devem nascer com a mesma qualidade dos atuais.
 
 ## Como mexer
 
@@ -99,12 +113,15 @@ Toda mudança atualiza o [GUIA-DE-PERSONAGENS](GUIA-DE-PERSONAGENS.md) no mesmo 
 - `codigo/Cabelo.cs`: cabelo em mechas soltas, de quem tem o cabelo comprido, no queixo ou preso, e o movimento das pontas de quem tem o cabelo curto.
 - `codigo/Atualizacao.cs`: busca e troca de versão. Quem publica é o `.github/workflows/publicar.yml`.
 - `codigo/Instalar.cs`: o exe baixado se instala sozinho no primeiro clique, chamando o `instalar.ps1` escondido.
+- `codigo/Personagens.cs`: o que forma um personagem, o rosto, o cabelo e a luz.
+- `codigo/Objetos.cs`: armas, objetos e roupas desenhadas.
 - `codigo/MeusShimejis.cs`: janela, passeio, física, menu e pomodoro.
 
 Depois de mudar:
 
 1. Rode `codigo/compilar.ps1`. Ele monta o programa e confere todas as falas, inclusive se falta a voz de alguém.
-2. Rode `codigo/instalar.ps1`. Ele fecha o programa aberto, atualiza e abre de novo (com `-SemAbrir`, deixa fechado). O relógio de foco recomeça.
-3. No GitHub, cada mudança vai em um ramo próprio, com pull request mesclado na `main`.
+2. Rode `ferramentas/montar.ps1` e `ferramentas/documentos.ps1`. O segundo diz o que ficou desatualizado nos documentos.
+3. Rode `codigo/instalar.ps1`. Ele fecha o programa aberto, atualiza e abre de novo (com `-SemAbrir`, deixa fechado). O relógio de foco recomeça.
+4. No GitHub, cada mudança vai em um ramo próprio, com pull request mesclado na `main`.
 
 Toda edição termina instalada e mesclada, sem perguntar antes (pedido de 30/12/2026). Só não instale nem envie o que falhou nos testes.

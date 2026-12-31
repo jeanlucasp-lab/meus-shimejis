@@ -16,13 +16,14 @@ public static class Fotos
     static double N(string s) { return double.Parse(s, CultureInfo.InvariantCulture); }
     static readonly Personagem[] Quem = Personagem.Todos.Concat(Personagem.Novos).ToArray(); // nas fotos, também quem ainda espera aprovação
 
-    static void Retrato(string saida)
+    static RenderTargetBitmap Turma()
     {
-        var quem = Quem;
+        typeof(Boneco).GetField("acaso", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic).SetValue(null, new Random(1)); // olhar e respiração sempre iguais, para dar para comparar
+        var quem = Quem; int alto = (quem.Length + 6) / 7 * 440;
         var v = new DrawingVisual();
         using (DrawingContext dc = v.RenderOpen())
         {
-            dc.DrawRectangle(new SolidColorBrush(Color.FromRgb(0xAF, 0xC3, 0xDD)), null, new Rect(0, 0, 2450, 880));
+            dc.DrawRectangle(new SolidColorBrush(Color.FromRgb(0xAF, 0xC3, 0xDD)), null, new Rect(0, 0, 2450, alto));
             for (int i = 0; i < quem.Length; i++)
             {
                 var b = new Boneco(quem[i], 1.35);
@@ -34,10 +35,79 @@ public static class Fotos
                 dc.DrawText(f, new Point(x + 175 - f.Width / 2, y + 398));
             }
         }
-        var r = new RenderTargetBitmap(2450, 880, 96, 96, PixelFormats.Pbgra32); r.Render(v);
+        var r = new RenderTargetBitmap(2450, alto, 96, 96, PixelFormats.Pbgra32); r.Render(v);
+        return r;
+    }
+
+    static void Gravar(BitmapSource r, string saida)
+    {
         var enc = new PngBitmapEncoder(); enc.Frames.Add(BitmapFrame.Create(r));
         using (var s = File.Create(saida)) enc.Save(s);
-        Console.WriteLine(saida);
+    }
+
+    static byte[] Pontos(BitmapSource r) { var c = new FormatConvertedBitmap(r, PixelFormats.Bgr32, null, 0); var px = new byte[r.PixelWidth * r.PixelHeight * 4]; c.CopyPixels(px, r.PixelWidth * 4, 0); return px; }
+
+    // Fotos retrato-confere <personagens.png>: a foto da turma guardada ainda é igual ao desenho de hoje?
+    static void ConferirRetrato(string guardada)
+    {
+        BitmapSource agora = Turma(), antes = BitmapFrame.Create(new Uri(Path.GetFullPath(guardada)), BitmapCreateOptions.None, BitmapCacheOption.OnLoad);
+        var velhos = new List<string>();
+        if (antes.PixelWidth != agora.PixelWidth || antes.PixelHeight != agora.PixelHeight) velhos.Add("o tamanho (entrou ou saiu alguém)");
+        else
+        {
+            byte[] x = Pontos(antes), y = Pontos(agora);
+            for (int i = 0; i < (Quem.Length + 6) / 7 * 7; i++)
+            {
+                int mudou = 0;
+                for (int l = i / 7 * 440; l < i / 7 * 440 + 440; l++) for (int c = i % 7 * 350; c < i % 7 * 350 + 350; c++) { int o = (l * 2450 + c) * 4; if (Math.Abs(x[o] - y[o]) + Math.Abs(x[o + 1] - y[o + 1]) + Math.Abs(x[o + 2] - y[o + 2]) > 90) mudou++; }
+                if (mudou > 60) velhos.Add((i < Quem.Length ? Quem[i].Nome : "lugar vazio") + " (" + mudou + " pontos)"); // letra e borda variam um pouco de um Windows para outro
+            }
+        }
+        Console.WriteLine(velhos.Count == 0 ? "personagens.png em dia" : "personagens.png está velho: " + string.Join(", ", velhos) + ". Rode: fotos.exe retrato personagens.png");
+        Environment.ExitCode = velhos.Count;
+    }
+
+    // Fotos animar <A+B> <qual das 10 cenas da dupla> <pasta> <escala>: a cena com as falas, como na tela, um PNG por quadro, 15 por segundo.
+    static void Animar(string[] a)
+    {
+        var quem = a[1].Split('+').Select(nn => Quem.First(pp => pp.Nome.StartsWith(nn))).ToArray(); double esc = N(a[4]);
+        var grupos = (Cena[][])typeof(Roteiro).GetMethod("Cenas3", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic).Invoke(null, new object[] { quem, new Random(1) });
+        var cena = grupos[0].Concat(grupos[2]).ElementAt(int.Parse(a[2])); quem = cena.Quem;
+        var e = new Encontro(cena, quem.Select((p, i) => new Vector(cena.Sinal(i) * 190 + (i == 0 ? 1 : 0), 0)).ToArray());
+        var bs = quem.Select(p => new Boneco(p, esc)).ToArray(); var dita = new string[quem.Length]; var desde = new double[quem.Length];
+        const double L = 900, A = 440; Directory.CreateDirectory(a[3]); int n = 0; bool vivo = true;
+        for (int q = 0; vivo; q++)
+        {
+            double t = q * Dt; vivo = e.Andar(Dt);
+            for (int i = 0; i < bs.Length; i++)
+            {
+                Papel p = e.De(i); bs[i].Passo = p; bs[i].NoPasso = e.Tempo; bs[i].Posar(p.Pose, 100 + t, Dt, e.Lado(i), 0, new Point(), new Point(), new Vector(), p.Cara, 0, 66);
+                if (p.Fala != null && p.Fala != dita[i]) { dita[i] = p.Fala; desde[i] = t; }
+            }
+            if (q % 2 == 1) continue;
+            var v = new DrawingVisual();
+            using (DrawingContext dc = v.RenderOpen())
+            {
+                dc.DrawRectangle(new SolidColorBrush(Color.FromRgb(0xAF, 0xC3, 0xDD)), null, new Rect(0, 0, L, A)); dc.PushTransform(new TranslateTransform(L / 2, A - 30));
+                for (int i = bs.Length - 1; i >= 0; i--)
+                {
+                    bs[i].Measure(new Size(320, 345)); bs[i].Arrange(new Rect(0, 0, 320, 345)); bs[i].UpdateLayout(); Vector o = e.Onde(i);
+                    dc.PushTransform(new TranslateTransform(o.X - Boneco.Meio, o.Y - Boneco.Chao)); dc.PushTransform(new RotateTransform(e.Giro(i), Boneco.Meio, 205)); dc.DrawDrawing(VisualTreeHelper.GetDrawing(bs[i])); dc.Pop(); dc.Pop();
+                }
+                e.Pintar(dc);
+                for (int i = 0; i < bs.Length; i++)
+                {
+                    if (dita[i] == null || t - desde[i] > Cena.Leitura(dita[i])) continue;
+                    string[] ls = MeusShimejis.Linhas(dita[i]); double foi = (t - desde[i]) / Cena.Leitura(dita[i]) * ls.Sum(l => l.Length + 8); int k = 0; while (k < ls.Length - 1 && foi >= ls[k].Length + 8) foi -= ls[k++].Length + 8;
+                    var ft = new FormattedText(ls[k], CultureInfo.InvariantCulture, FlowDirection.LeftToRight, new Typeface("Segoe UI"), 25, new SolidColorBrush(Color.FromRgb(0xF2, 0xF2, 0xF2)));
+                    double x = Math.Max(-L / 2 + 26, Math.Min(L / 2 - 26 - ft.Width, e.Onde(i).X - ft.Width / 2)), y = Math.Max(-A + 42, e.Onde(i).Y - Roteiro.Topo(quem[i]) - 104);
+                    dc.DrawRoundedRectangle(new SolidColorBrush(Color.FromArgb(0xD8, 0x1C, 0x1E, 0x26)), null, new Rect(x - 18, y - 5, ft.Width + 36, ft.Height + 11), 18, 18); dc.DrawText(ft, new Point(x, y));
+                }
+                dc.Pop();
+            }
+            var r = new RenderTargetBitmap((int)(L * esc), (int)(A * esc), 96 * esc, 96 * esc, PixelFormats.Pbgra32); r.Render(v); Gravar(r, Path.Combine(a[3], (n++).ToString("0000") + ".png"));
+        }
+        Console.WriteLine(n + " quadros em " + a[3]);
     }
 
     // Fotos encontro <coreografia[:coisa]> <A+B[+C]> <saida> <colunas> <escala> <quantas fotos> [espelha]
@@ -393,7 +463,9 @@ public static class Fotos
         if (a[0] == "marcha") { Marcha(a); return; }
         if (a[0] == "cabelo") { Cabelo(a); return; }
         if (a[0] == "olhar") { Olhar(a); return; }
-        if (a[0] == "retrato") { Retrato(a[1]); return; }
+        if (a[0] == "retrato") { Gravar(Turma(), a[1]); Console.WriteLine(a[1]); return; }
+        if (a[0] == "retrato-confere") { ConferirRetrato(a[1]); return; }
+        if (a[0] == "animar") { Animar(a); return; }
         if (a[0] == "trios") { Vivo.Trios(); return; }
         if (a[0] == "cruzar") { Vivo.Cruzar(); return; }
         if (a[0] == "maos") { Maos(a); return; }
@@ -725,6 +797,8 @@ static class Vivo
         Faz(m, "Etapa", true, true, DateTime.Now); Confere(!(bool)Le(m, "PodeRenascer"), "na pausa: espera");
         Faz(m, "Recomecar"); Confere((bool)Le(m, "PodeRenascer"), "acabou: pode de novo");
         Poe(m, "atualizar", false); Faz(m, "Salvar"); var outra = new MeusShimejis(); Confere(!(bool)Le(outra, "atualizar"), "desligada no menu, continua desligada depois de fechar");
+        Poe(m, "herdado", new[] { "321", "234", "1", "x", "1", "1" }); var nova = new MeusShimejis(); Confere(nova.Left == 321 && nova.Top == 234 && (int)Le(nova, "lado") == 1, "na troca de versão, aparece no mesmo lugar e virado para o mesmo lado");
+        Poe(m, "herdado", new[] { "x", "234", "1" }); Confere(new MeusShimejis().Left == 700, "lugar estragado: usa o que estava guardado"); Poe(m, "herdado", null);
         Console.WriteLine(falhas + " falhas"); Environment.ExitCode = Math.Min(1, falhas);
     }
 

@@ -13,6 +13,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 } # para saber o que mudou
       - name: Monta o programa e confere as falas
         shell: powershell
         run: ./codigo/compilar.ps1
@@ -21,3 +22,7 @@ jobs:
         run: |
           ./ferramentas/montar.ps1
           ./ferramentas/fotos.exe conferir
+          if ($LASTEXITCODE) { throw 'O teste conferir falhou.' }
+      - name: Confere se os documentos acompanharam
+        shell: powershell
+        run: ./ferramentas/documentos.ps1 -Desde HEAD~1

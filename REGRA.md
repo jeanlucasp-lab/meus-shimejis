@@ -100,7 +100,8 @@ Se ele combina muito com dois personagens, vale uma cena exclusiva desse trio.
 - [ ] `codigo/compilar.ps1` não acusa nada faltando
 - [ ] os testes da ferramenta de fotos passam: `conferir`, `puxar`, `jogar`, `bater`, `trios`, `dia`, `rolar` e `vivo` com ele na tela
 - [ ] ele aparece no menu e em Meus trios, e o menu continua cabendo na tela
-- [ ] PROJETO, README, AVISO, `personagens.png` e as tabelas e o histórico do guia estão atualizados, inclusive os números de duplas e trios
+- [ ] `ferramentas/documentos.ps1` não acusa nada: PROJETO, README, AVISO, REGRA, `personagens.png` e as tabelas, as contas e o histórico do guia estão atualizados
+- [ ] o CHANGELOG anuncia o personagem, e o README diz o jeito dele em uma linha
 - [ ] o programa foi instalado, sem abrir se a ordem for manter fechado
 - [ ] a imagem final foi mostrada, com o que ficou sem conferir
 

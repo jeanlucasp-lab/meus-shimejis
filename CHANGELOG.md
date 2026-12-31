@@ -4,8 +4,9 @@ As mudanças que você percebe no programa, da mais nova para a mais antiga. O n
 
 ## 31 de dezembro de 2026
 
+- **Atualização sem piscar.** O personagem sumia por um instante quando a versão nova entrava. Agora ela aparece no lugar da antiga antes de ela fechar, com a companhia onde estava.
 - **Instalação silenciosa.** O arquivo baixado se instala sozinho no primeiro clique, sem janela nenhuma, e fica no Menu Iniciar.
-- **Atualização automática.** Com o programa aberto, ele busca versão nova sozinho e troca num momento calmo, sem o personagem sumir. Com o programa fechado, nada acontece. Dá para desligar no menu.
+- **Atualização automática.** Com o programa aberto, ele busca versão nova sozinho e troca num momento calmo. Com o programa fechado, nada acontece. Dá para desligar no menu.
 - **Código aberto.** O projeto virou software livre, com licença MIT. O programa deixou de usar qualquer imagem de fora: tudo é desenhado no código.
 
 ## 30 de dezembro de 2026

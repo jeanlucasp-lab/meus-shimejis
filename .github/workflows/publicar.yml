@@ -17,6 +17,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 } # para saber o que mudou
       - name: Monta e testa
         shell: powershell
         run: |
@@ -26,6 +27,7 @@ jobs:
           if ($LASTEXITCODE) { throw 'O teste conferir falhou.' }
           ./ferramentas/fotos.exe atualizar
           if ($LASTEXITCODE) { throw 'O teste atualizar falhou.' }
+          ./ferramentas/documentos.ps1 -Desde HEAD~1
       - name: Confere se o programa abre e continua aberto
         shell: powershell
         run: |
@@ -40,5 +42,6 @@ jobs:
         run: |
           $versao = [Reflection.AssemblyName]::GetAssemblyName("$PWD\MeusShimejis.exe").Version
           "$versao $((Get-FileHash MeusShimejis.exe -Algorithm SHA256).Hash)" | Set-Content versao.txt -Encoding ascii
-          gh release create "v$versao" MeusShimejis.exe versao.txt --target $env:GITHUB_SHA --title "v$versao" --generate-notes --latest
+          ./ferramentas/novidades.ps1 | Set-Content novidades.md -Encoding utf8
+          gh release create "v$versao" MeusShimejis.exe versao.txt --target $env:GITHUB_SHA --title "Meus Shimejis $versao" --notes-file novidades.md --latest
           if ($LASTEXITCODE) { throw 'Não publicou.' }

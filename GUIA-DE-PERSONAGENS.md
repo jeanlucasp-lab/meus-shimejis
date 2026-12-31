@@ -445,7 +445,7 @@ O Tony fica de 18 a 28 minutos, e o Homem de Ferro, de 12 a 20. O tempo está em
 1. `codigo/compilar.ps1` acusa dupla, voz, reação, queda, batida, rolagem, dia, andar, olhar ou arquivo de personalidade que faltar.
 2. Monte a ferramenta de fotos e olhe as imagens (abaixo).
 3. Compare com os outros lado a lado. Ele precisa parecer da mesma turma.
-4. Atualize a tabela do [PROJETO](PROJETO.md), o README, o AVISO, `personagens.png` e este guia.
+4. Atualize os documentos e rode `ferramentas/documentos.ps1`: ele acusa nome, conta, item de menu, arquivo, link ou foto da turma que ficou para trás. A lista está em "Documentar sempre", no [PROJETO](PROJETO.md).
 
 ## Ferramenta de fotos
 
@@ -459,7 +459,9 @@ Depois rode `ferramentas\fotos.exe` com um destes:
 
 | Comando | Para que serve |
 |---|---|
-| `retrato turma.png` | todos parados, com nome |
+| `retrato personagens.png` | todos parados, com nome; é a foto do README, e cresce sozinha com personagem novo |
+| `retrato-confere personagens.png` | diz quem mudou desde a última foto |
+| `animar "Leon+Ashley" 5 pasta 0.8` | uma das 10 cenas da dupla (0 a 9), com as falas: um PNG por quadro, 15 por segundo. O `interacoes.gif` do README junta esta e `"Homem de Ferro+Thor" 5`, a 12,5 quadros por segundo e 640 de largura |
 | `matriz saida.png 1 0 4 Parado Correndo Mania Voando Caindo Dormindo Caiu` | poses; escala, quantos pular e quantos mostrar |
 | `marcha saida.png Andando 0 4 1` | uma passada completa em 8 fotos; também com `Correndo` |
 | `olhar saida.png 0 4 1` | o rosto olhando para os lados, para cima e para baixo, nas caretas e virando |
@@ -504,6 +506,8 @@ As imagens que você gerar em `ferramentas/` não vão para o GitHub.
 
 Mais novo em cima.
 
+- **31/12/2026: documentos sempre em dia.** Criado o `ferramentas/documentos.ps1`, que roda também no GitHub e impede publicar com nome, conta, menu, arquivo, link, histórico ou foto da turma desatualizados. O README foi refeito para quem quer instalar: animação, botão de baixar no alto, tabela dos personagens e "É seguro?". A página de download traz o que há de novo, tirado do `CHANGELOG.md`. Comandos novos: `animar` e `retrato-confere`; o `retrato` cresce com personagem novo.
+- **31/12/2026: troca de versão sem sumir, de verdade.** Medido na tela, o personagem sumia por 0,3 segundo: a nova só abria depois de a antiga fechar. Agora a antiga fica parada, a nova aparece no mesmo lugar, virada para o mesmo lado e com a companhia onde estava, avisa (`Troca`) e só então a antiga fecha. Se a nova não aparecer em 20 segundos, a antiga continua. A troca espera todos estarem no chão e não repete mais a fala de boas-vindas.
 - **31/12/2026: instalação silenciosa.** O `MeusShimejis.exe` baixado se instala sozinho no primeiro clique, sem janela, rodando o `instalar.ps1` escondido (`Instalar.cs`; o `instalar.ps1` ganhou `-Origem`). A troca de versão deixou de piscar: a nova (`--trocar`) espera a atual fechar e assume o lugar. O teste `atualizar` confere quando o exe precisa se instalar.
 - **31/12/2026: atualização automática.** O programa instalado busca versão nova no GitHub de hora em hora, confere a soma do arquivo (se falhar, anota em `atualizacao.txt` e tenta em 5 minutos), troca e abre de novo quando está livre (`Atualizacao.cs`; opção **Atualizar sozinho** no menu). O número da versão é a hora em que foi montada (`compilar.ps1`); quem monta a partir do ZIP fica com zero e recebe a publicada em seguida. Cada mudança em `codigo/` ou `icone/` na `main` publica uma versão (`publicar.yml`), depois de montar, testar e abrir o programa. `conferir` e `atualizar` agora avisam o GitHub quando falham.
 - **31/12/2026: código aberto.** Licença MIT, `README.md` (era `LEIA-ME.md`) com o passo a passo de instalação, `CONTRIBUTING.md`, `AVISO.md` com os donos dos personagens e conferência automática no GitHub. A camiseta do Johnny trocou o logotipo do jogo por uma estampa nossa (`Estampa`, em `Objetos.cs`), e o programa não usa mais nenhuma imagem de fora.
