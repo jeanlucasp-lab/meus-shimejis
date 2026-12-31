@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Que bom ter você aqui! Só o nome, a origem e o jeito dele são obrigatórios. O resto ajuda muito, mas pode ficar em branco.
-        Antes, veja na [lista de sugestões](../issues?q=label%3Apersonagem) se alguém já pediu. Se já pediu, deixe um 👍 lá.
+        Antes, veja na [lista de sugestões](https://github.com/jeanlucasp-lab/meus-shimejis/issues?q=label%3Apersonagem) se alguém já pediu. Se já pediu, deixe um 👍 lá.
   - type: input
     id: nome
     attributes:
