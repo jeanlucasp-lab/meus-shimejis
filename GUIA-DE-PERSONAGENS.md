@@ -488,7 +488,7 @@ Depois rode `ferramentas\fotos.exe` com um destes:
 | `baguncar 1 50` | mexe em tudo ao acaso por 50 segundos: pega, sacode, solta, cutuca e clica no menu, com o tempo acelerado. Acusa quem quebra, trava, fica pendurado ou sai da tela. O número é o sorteio: o mesmo número repete quase a mesma bagunça |
 | `custo` | quanto custa um quadro de cada um: contas, montagem e pintura |
 
-`ferramentas\medir.ps1` mede o uso do processador e da memória. Referência: 3 personagens no Pequeno gastam uns 9 segundos de processador em 40 segundos e cerca de 95 MB; se os três têm o cabelo em mechas, uns 15 segundos e 105 MB. Com um filme em tela cheia, eles somem e gastam menos de um terço.
+`ferramentas\medir.ps1` mede o uso do processador e da memória. Referência: 3 personagens no Pequeno gastam uns 9 segundos de processador em 40 segundos e cerca de 95 MB; se os três têm o cabelo em mechas, uns 15 segundos e 105 MB. Com um filme em tela cheia, eles somem e gastam menos de um terço. No Grande, três com mechas gastam uns 15 segundos em 26. Mudou muito? Atualize os requisitos no README.
 
 O que mais pesa é pintar bordas suaves: cada mecha nova custa em todo quadro. Três cuidados mantêm o programa leve:
 

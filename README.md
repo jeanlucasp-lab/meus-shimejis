@@ -12,9 +12,30 @@ Seus personagens favoritos vivem na tela: andam, voam, escalam e fazem cenas. No
 - sem anúncio e sem guardar nada do que você digita; a internet serve só para buscar versão nova
 - depois de instalado, atualiza sozinho
 
+## Requisitos do computador
+
+| | Mínimo (1 personagem) | Recomendado (3 personagens) |
+|---|---|---|
+| Windows | 10 ou 11, de 64 bits | 10 ou 11, de 64 bits |
+| Processador | 2 núcleos, 1,6 GHz | 4 núcleos, 2 GHz ou mais |
+| Memória | 4 GB no computador | 8 GB no computador |
+| Espaço em disco | 10 MB | 10 MB |
+| Placa de vídeo | qualquer uma: o programa não usa | qualquer uma |
+| Internet | só para baixar e atualizar | só para baixar e atualizar |
+
+O que ele gasta de verdade, medido num notebook com Intel Core i5 de 13ª geração:
+
+| Na tela | Processador | Memória |
+|---|---|---|
+| 1 personagem, tamanho Pequeno | 1% a 2% | 90 MB |
+| 3 personagens, tamanho Pequeno | 2% a 3% | 105 MB |
+| 3 personagens de cabelo comprido, tamanho Grande | 5% | 120 MB |
+
+O mínimo é uma estimativa a partir dessas medidas; ainda não foi testado num computador fraco. Se o seu ficar lento, use um personagem só, no tamanho Pequeno. Com vídeo ou jogo em tela cheia, eles somem e quase param de gastar.
+
 ## Como instalar
 
-Precisa do Windows 10 ou 11. Não precisa instalar mais nada nem ser administrador.
+Não precisa instalar mais nada nem ser administrador.
 
 1. Clique em **Code > Download ZIP**, no alto desta página, e extraia a pasta.
 2. Abra a pasta extraída, clique com o botão direito num espaço vazio e escolha **Abrir no Terminal**.
