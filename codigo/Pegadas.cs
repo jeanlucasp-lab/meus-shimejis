@@ -98,6 +98,11 @@ public static partial class Roteiro
             Pegou = new[] { "A aba não! Segura no gabinete! No GABINETE!", "Calma, calma! A placa! Cuidado com a PLACA!", "Me pegou pelo boné. Isso é insalubre, cara." },
             Sacudiu = new[] { "Para! Vai soltar a memória! A MINHA!", "Assim desencaixa tudo! Já caiu um parafuso!" },
             Demorou = new[] { "Tá testando o quê? A costura do boné?", "Pendurado liso, liso, liso. Zero gap. Quase." } } },
+
+        { "Ana Jords", new Pegada { Jeito = "fone", Onde = new Point(118, 60), Torto = 6, PorCima = true, Objeto = PlannerNoPeito, Cara = Surpreso, CaraSacode = Tonto, CaraDemora = Fechado,
+            Pegou = new[] { "O fone não, tá? Ele é a porta da minha caverna.", "Bom. Isso não tava no planner. Deixa eu anotar.", "Então você largou a sua tarefa pra me pegar, né?" },
+            Sacudiu = new[] { "Isso é dopamina barata! A SUA!", "Para! Você tá embaralhando os meus dois cérebros!" },
+            Demorou = new[] { "Vinte segundos. Constância você tem. Falta a meta, né?", "Enfim. Aqui em cima ninguém me chama. Gostei." } } },
     };
 
     // A peça esticada, do corpo até a seta.

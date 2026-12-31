@@ -57,6 +57,7 @@ O que mais faz sozinho: voar (20%), as cenas dele (14%), andar (12%), correr atr
 - **Meliodas:** os dois carregaram uma maldição e queriam fazer um clube. A torta dele tem sabor de meia.
 - **Olivia Rodrigo:** entende bem o que é crescer com todo mundo olhando.
 - **1155 do ET:** conserta com um "Reparo" o que ele leva a noite toda para arrumar. Conversar com computador parece normal para quem manda a vassoura subir.
+- **Ana Jords:** perdeu o plano de estudo que ela fez. Diz que guardou num lugar seguro, e foi esse o problema.
 - **Em trio.** Com o Gojo e o Mahito: vira aluno na aula sobre maldições e leva o próprio feitiço de volta.
 
 ## Como reage

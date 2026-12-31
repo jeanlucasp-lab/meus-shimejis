@@ -60,6 +60,7 @@ Uniforme da polícia de Raccoon City: camisa azul, colete escuro com RPD, luvas 
 - **Sam:** viu que ela não grita. Aceita o abraço dela no fim da semana.
 - **Olivia Rodrigo:** ouviu que ela tinha uma música sobre vampiro e pediu a localização.
 - **1155 do ET:** o computador dele ronca igual a zumbi. Já quis desligar por segurança.
+- **Ana Jords:** já mostrou a maleta três vezes. Conferiu a caverna antes de ela entrar, e tinha dois lá dentro.
 - **Em trio.** Com o Capitão e o Johnny: comanda a ronda e pede segredo sobre a aranha.
 
 ## Como reage

@@ -457,8 +457,8 @@ public static class Fotos
         if (a[0] == "atualizar") { Vivo.Atualizar(); return; }
         if (a[0] == "balao") { Vivo.Balao(a[1]); return; }
         if (a[0] == "puxar") { Vivo.Puxar(); return; }
-        if (a[0] == "bater") { Vivo.Bater(a.Length > 1 ? int.Parse(a[1]) : -1); return; }
-        if (a[0] == "jogar") { Vivo.Jogar(); return; }
+        if (a[0] == "bater") { Vivo.Bater(a.Length > 1 ? int.Parse(a[1]) : 0, a.Length > 2 ? int.Parse(a[2]) : a.Length > 1 ? 4 : 1); return; }
+        if (a[0] == "jogar") { Vivo.Jogar(a.Length > 1 ? int.Parse(a[1]) : 0, a.Length > 2 ? int.Parse(a[2]) : a.Length > 1 ? 4 : 1); return; }
         if (a[0] == "vivo") { Vivo.Rodar(a); return; }
         if (a[0] == "marcha") { Marcha(a); return; }
         if (a[0] == "cabelo") { Cabelo(a); return; }
@@ -589,12 +589,12 @@ static class Vivo
         var enc = new PngBitmapEncoder(); enc.Frames.Add(BitmapFrame.Create(b)); using (var f = File.Create(a[2])) enc.Save(f);
     }
 
-    public static void Jogar()
+    public static void Jogar(int parte, int partes)
     {
         File.WriteAllText(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferencias.txt"), "700|500|50|Thor|Pequeno|passeia|5|15|4|emenda|", System.Text.Encoding.UTF8);
         var m = new MeusShimejis(); m.Show(); ((System.Windows.Threading.DispatcherTimer)Le(m, "quadros")).Stop(); Poe(m, "olharJanelas", DateTime.MaxValue);
         var lista = (System.Collections.IList)Le(m, "janelas"); var tj = typeof(MeusShimejis).GetNestedType("Janela", Tudo); if (lista == null || lista.IsFixedSize) { lista = (System.Collections.IList)Activator.CreateInstance(typeof(List<>).MakeGenericType(tj)); Poe(m, "janelas", lista); } var area = (Rect)Faz(m, "AreaDeTrabalho", new Point(700, 300)); double e = (double)Le(m, "Escala");
-        foreach (Personagem p in Personagem.Todos)
+        foreach (Personagem p in Personagem.Todos.Where((x, i) => i % partes == parte))
         foreach (bool passeia in new[] { true, false }) foreach (bool janela in new[] { false, true }) foreach (double dt in new[] { 0.033, 0.1 })
         foreach (var v in new[] { new Vector(0, 0), new Vector(900, -1200), new Vector(-1200, 1200) }) foreach (double alto in new[] { 20.0, 60, 300, area.Height - 50 })
         {
@@ -1065,7 +1065,7 @@ static class Vivo
     }
 
     // Joga cada um em cima de cada outro, de vários jeitos, e confere se a cena começa, acaba e deixa os dois no chão.
-    public static void Bater(int parte)
+    public static void Bater(int parte, int partes)
     {
         File.WriteAllText(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferencias.txt"), "700|500|50|Thor|Pequeno|passeia|5|15|4|emenda|Leon", System.Text.Encoding.UTF8);
         var m = new MeusShimejis(); m.Show(); m.Dispatcher.Invoke(System.Windows.Threading.DispatcherPriority.Background, new Action(() => { }));
@@ -1073,7 +1073,7 @@ static class Vivo
         foreach (var x in turma) { ((System.Windows.Threading.DispatcherTimer)Le(x, "quadros")).Stop(); Poe(x, "olharJanelas", DateTime.MaxValue); Poe(x, "janelas", Activator.CreateInstance(typeof(List<>).MakeGenericType(typeof(MeusShimejis).GetNestedType("Janela", Tudo)))); Poe(x, "telaCheia", false); }
         foreach (var x in turma) x.IsHitTestVisible = false; // o mouse de verdade não pode segurar ninguém durante o teste
         var area = (Rect)Faz(m, "AreaDeTrabalho", new Point(700, 500)); int certos = 0;
-        foreach (Personagem a in Personagem.Todos) foreach (Personagem b in Personagem.Todos) if (parte < 0 || Array.IndexOf(Personagem.Todos, a) % 4 == parte) // cada um também com o igual
+        foreach (Personagem a in Personagem.Todos) foreach (Personagem b in Personagem.Todos) if (Array.IndexOf(Personagem.Todos, a) % partes == parte) // cada um também com o igual
         foreach (double onde in new[] { area.Left + 40, area.Left + 600, area.Right - 40 }) foreach (var v in new[] { new Vector(0, 0), new Vector(0, 1200), new Vector(400, -300), new Vector(0, -99) })
         {
             bool longe = v.Y == -99; // cai ao lado: não pode acertar

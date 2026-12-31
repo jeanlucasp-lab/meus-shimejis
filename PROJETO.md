@@ -30,6 +30,7 @@ Leia este arquivo antes de mexer em qualquer coisa. O [README](README.md) explic
 | [Ashley](personagens/ashley.md) | medrosa e corajosa, falante, útil com o lampião | não |
 | [Olivia Rodrigo](personagens/olivia-rodrigo.md) | dramática, sincera, ri de si mesma | não |
 | [1155 do ET](personagens/1155-do-et.md) | empolgado com sucata, otimista, ri de si mesmo | não |
+| [Ana Jords](personagens/ana-jords.md) | calma, direta, leva hábito a sério e admite quando cai na distração | não |
 
 O Tony e o Homem de Ferro são **um personagem só, com duas formas**. O Hawk (com o Meliodas) e o robô Dum-E (com o Tony) aparecem só nas cenas deles.
 
@@ -39,10 +40,10 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 
 ## O que já funciona
 
-- 14 personagens, até 3 na tela, em três tamanhos.
+- 15 personagens, até 3 na tela, em três tamanhos.
 - Pomodoro com pausas, rodadas e lista de sites bloqueados.
 - Cenas de cada um, carinho, arrastar e arremessar.
-- Interações: cada dupla e cada trio tem 5 conversas, 5 físicas padrão e 5 físicas originais. As 91 duplas de pessoas diferentes têm falas próprias, e as 13 com o Tony têm um jogo para cada forma dele; os 364 trios são montados com partes de cada personagem, e cinco deles têm também cenas exclusivas. O que já passou fica em `vistas.txt`.
+- Interações: cada dupla e cada trio tem 5 conversas, 5 físicas padrão e 5 físicas originais. As 105 duplas de pessoas diferentes têm falas próprias, e as 14 com o Tony têm um jogo para cada forma dele; os 455 trios são montados com partes de cada personagem, e cinco deles têm também cenas exclusivas. O que já passou fica em `vistas.txt`.
 - Bordões: cada um tem duas frases icônicas que viram conversa, e todos os outros reagem do seu jeito. As outras frases famosas ele solta sozinho, andando pela tela.
 - Multiverso: o mesmo personagem pode aparecer repetido. Cada um tem 10 interações com ele mesmo, e o Tony tem 10 com o Homem de Ferro.
 - Menu do botão direito completo em todos. Personagem e armadura mudam quem foi clicado; o resto vale para o programa todo. Tirar da tela só existe na companhia.
@@ -74,7 +75,7 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - A luz vem da frente e de cima, igual para todos. A sombra é a própria cor, mais funda, e só o metal reflete em faixas (`Iluminar`, em `Personagens.cs`).
 - O código é aberto, com a licença MIT. Os personagens são desenhos de fã e ficam fora da licença: não vender. O [AVISO](AVISO.md) diz de quem é cada um; personagem novo entra nele.
 - Nenhuma imagem, som ou logotipo de fora entra no repositório. Tudo é desenhado no código.
-- Nada de letra de música, romance ou conteúdo sexual. Citar com carinho o amor que o personagem já tem na história dele pode, como o Meliodas com a Elizabeth (pedido de 31/12/2026). A Billie, a Olivia e o 1155 do ET são pessoas reais: só tom amigável, sem inventar fato da vida deles.
+- Nada de letra de música, romance ou conteúdo sexual. Citar com carinho o amor que o personagem já tem na história dele pode, como o Meliodas com a Elizabeth (pedido de 31/12/2026). A Billie, a Olivia, o 1155 do ET e a Ana Jords são pessoas reais: só tom amigável, sem inventar fato da vida deles. A Ana não vende nada nem promete dinheiro.
 - Por enquanto, interação nova é só entre os personagens. A única com quem usa o programa é a reação ao ser pego com o mouse, pedida em 31/12/2026. As outras ideias de interação com quem usa o programa ficam em [PENDENCIAS](PENDENCIAS.md), para depois.
 - O programa não guarda o que é digitado. A internet serve só para buscar versão nova no GitHub, pedido de 31/12/2026: nada é enviado.
 - **A comunidade participa pelos formulários em `.github/ISSUE_TEMPLATE` e pela aba Discussions.** Sugestão é ponto de partida: frase e fato são conferidos na fonte antes de virar fala, e o personagem segue a [REGRA](REGRA.md) inteira.

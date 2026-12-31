@@ -322,6 +322,26 @@ public partial class Personagem
         });
     }
 
+    // Planner da Ana Jords: capa preta com uma caverna acesa, elástico e fita. Desenho próprio, sem marca.
+    public static void Planner(Tela t, double s)
+    {
+        t.Em(15, -21, 9, 1, () =>
+        {
+            t.Lisa("M4,22 L9,22 L10,33 L6.4,30 L3,33 Z", "#F0913F");
+            t.Forma("M-17,-24 L19,-24 L19,25 L-17,25 Z", "#F6F1E6", 1.8); t.Linha("M18,-20 L18,22", "#C9C0AE", 1.4);
+            t.Forma("M-20,-26 L15,-26 C17,-26 17,-25 17,-24 L17,22 C17,24 16,24 15,24 L-20,24 Z", "#30313A", 2.2); t.Lisa("M-19,-25 L-14.6,-25 L-14.6,23 L-19,23 Z", "#1F2027");
+            t.Forma("M-11,10 C-11,-8 -6,-14 0,-14 C6,-14 10,-8 10,10 Z", "#6B6470", 1.6); t.Forma("M-6,10 C-6,-3 -3.6,-7.6 0,-7.6 C3.6,-7.6 5.6,-3 5.6,10 Z", "#FFB65C", 1.3); t.Lisa("M-3,10 C-3,2 -1.6,-1 0,-1 C1.6,-1 2.8,2 2.8,10 Z", "#FFE6A8");
+            t.Linha("M12.6,-25 L12.6,23", "#F0913F", 2);
+        });
+    }
+
+    // O celular que ela joga para longe.
+    public static void CelularLonge(Tela t, double s)
+    {
+        t.Forma("M-11,-21 L11,-21 C13.6,-21 14,-20 14,-18 L14,18 C14,20.6 13,21 11,21 L-11,21 C-13.6,21 -14,20 -14,18 L-14,-18 C-14,-20.6 -13,-21 -11,-21 Z", "#2A2B34", 2.2); t.Lisa("M-11,-16 L11,-16 L11,16 L-11,16 Z", "#7FB6F2");
+        t.Forma("M-8,-12 L8,-12 L8,-5 L-8,-5 Z", "#FFFFFF", 1); t.Forma("M-8,-2 L8,-2 L8,5 L-8,5 Z", "#FFFFFF", 1); t.Bola(10, -17, 5.4, "#E8454F", 1.4);
+    }
+
     public static void Memoria(Tela t, double s)
     {
         t.Forma("M-26,-8 L26,-8 L26,8 L3,8 L3,5 L-1,5 L-1,8 L-26,8 Z", "#2F8F5B", 2); foreach (double x in new[] { -21.0, -10, 2, 13 }) t.Forma(G("M{0:0.#},-5 L{1:0.#},-5 L{1:0.#},2 L{0:0.#},2 Z", x, x + 8), "#24262E", 1); t.Linha("M-23,6 L-3,6 M6,6 L23,6", "#E6C25A", 2.6);

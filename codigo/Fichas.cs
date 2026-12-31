@@ -710,7 +710,54 @@ public partial class Personagem
             NaCoxa = (t, perto) => { t.Linha("M4,6 C8,4 13,4 17,6 M9,-7 L14,-5", "#2F3F5E", 1.4); if (perto) t.Linha("M1,-3 C4,-1 5,3 3,7", "#7C90B6", 1.2); },
             NaCanela = (t, perto) => { t.Linha("M11,-6 C13,-2 13,2 11,6", "#2F3F5E", 1.4); },
             Mania = "ergue", Objeto = PlacaDeVideo, Arremesso = Memoria, Efeito = Subindo(3, 176, 118, 58, (t, x, y) => { t.Oval(x, y, 7, 6, Tela.Cor("#90D9DCE4")); t.Oval(x + 5, y - 4, 5, 4.6, Tela.Cor("#90EEF0F4")); }),
-            CaraNaMania = Feliz, Humores = new[] { Normal, Feliz, Surpreso, Sapeca }, Falas = new[] { "Rodou games?", "Liso, liso, liso. ...Travou.", "Seco, seco, seco.", "Isso aqui roda jogos E games.", "Respeita. Esse aí é o temido Pentium.", "Tem trinta anos e tá funcionando melhor que eu.", "Cheiro de queimado? Isso é cheiro de desempenho.", "Sobrou parafuso. Sobrou, então não precisava.", "Comprei um lote de sucata. Veio até um garfo.", "Ficou insalubre. Do jeito que eu gosto.", "Montei um servidor. Faz tudo, menos servir.", "Quem precisa de peça nova? Olha a poeira dessa aqui!" }, Bronca = "{0}? Processador em 100% e nem é jogo nem game!" }
+            CaraNaMania = Feliz, Humores = new[] { Normal, Feliz, Surpreso, Sapeca }, Falas = new[] { "Rodou games?", "Liso, liso, liso. ...Travou.", "Seco, seco, seco.", "Isso aqui roda jogos E games.", "Respeita. Esse aí é o temido Pentium.", "Tem trinta anos e tá funcionando melhor que eu.", "Cheiro de queimado? Isso é cheiro de desempenho.", "Sobrou parafuso. Sobrou, então não precisava.", "Comprei um lote de sucata. Veio até um garfo.", "Ficou insalubre. Do jeito que eu gosto.", "Montei um servidor. Faz tudo, menos servir.", "Quem precisa de peça nova? Olha a poeira dessa aqui!" }, Bronca = "{0}? Processador em 100% e nem é jogo nem game!" },
+
+        new Personagem { Nome = "Ana Jords",
+            Andar = new Andar { Ritmo = 102, Passo = 16, Levanta = 7, Tronco = 0, Cabeca = 1, Sobe = 1.4, Ginga = 0.6, Aceno = 0.6, Bracos = 11 }, // reta e constante, com a cabeça parada
+            Olhada = new Rect(-0.5, -0.2, 0.7, 0.4), Demora = 4.5, // firme, para a frente
+            Pose = "pondera", Largo = 0.95, Alto = 0.95, Perna = 0.95, FormaTronco = TroncoMoca, Olhao = 0.95, Palpebra = 0.3, OlhoCai = -1, Testa = 1.4, SobrancelhaPerto = 1.4, Sobrancelha = 2.3, Labio = "batom", Batom = "#C8757A", Corado = 0.2, Grupo = "YouTube", Mulher = true, SemOrelha = true, Pele = "#F5D0B4", Iris = "#6B4229", Cabelo = "#43302B", Pelo = "#33231F", TomSombra = "#2C1E1C", Camisa = "#30313A", Manga = "#30313A", AteOndeManga = 1, Calca = "#CBBBA2", Sapato = "#ECE8E0", Sola = "#A9A39A", Destaque = "#F0913F",
+            // Pelo canal: cabelo escuro, liso e repartido no meio, sobrancelha marcada, suéter preto com a gola branca e fone grande. A calça é escolha nossa.
+            Tras = "M124,74 C170,72 194,104 195,142 C196,164 193,184 184,198 C168,208 84,208 68,198 C57,186 55,164 56,140 C59,102 88,75 124,74 Z",
+            Elmo = true, TopoDe = 92, TopoAte = 118, Mechas = new[]
+            {
+                new Mecha { Meio = "122,118 121,150 121,182 120,214 120,238", Largura = 26, Atras = true, Peso = 1.15 },
+                new Mecha { Meio = "104,118 101,150 100,182 99,214 99,236", Largura = 25, Atras = true, Peso = 1.15 },
+                new Mecha { Meio = "141,118 143,150 144,182 145,214 145,238", Largura = 25, Atras = true, Peso = 1.15 },
+                new Mecha { Meio = "88,108 80,146 79,180 79,212 80,234", Largura = 23, Atras = true, Peso = 1.15 },
+                new Mecha { Meio = "158,110 165,146 167,180 168,212 167,236", Largura = 24, Atras = true, Peso = 1.15 },
+                new Mecha { Meio = "78,106 66,146 64,180 64,210 66,230", Largura = 20, Atras = true, Peso = 1.15 },
+                new Mecha { Meio = "170,106 183,146 186,180 187,210 185,234", Largura = 22, Atras = true, Peso = 1.15 },
+                // na frente, de fora para dentro
+                new Mecha { Meio = "166,100 182,128 188,156 190,188 190,214 187,232", Largura = 16 },
+                new Mecha { Meio = "154,98 173,124 180,152 182,186 182,214 179,236", Largura = 17 },
+                new Mecha { Meio = "140,98 162,124 171,150 173,184 173,214 171,233", Largura = 16 },
+                new Mecha { Meio = "88,100 69,124 61,152 59,184 60,212 63,228", Largura = 14 },
+                new Mecha { Meio = "98,98 76,122 67,150 65,184 66,212 69,232", Largura = 13 },
+            },
+            Franja = "M114,68 C90,65 67,85 61,117 C56,142 53,166 52,190 C52,206 54,220 60,230 C66,234 72,233 76,229 C73,212 72,194 73,176 C74,160 78,146 85,134 C94,120 107,110 113,95 C121,111 141,120 152,136 C160,150 164,166 165,184 C166,202 165,220 163,234 C171,239 183,238 190,231 C196,216 198,196 196,176 C194,156 194,140 190,126 C184,102 166,72 130,67 C124,66 118,67 114,68 Z",
+            Sombras = "M62,226 C58,200 62,168 80,130 M178,232 C182,200 176,162 156,132 M113,94 C116,86 122,79 130,76", Luzes = "M72,114 C78,102 88,93 100,88 M138,90 C154,96 168,108 175,124",
+            Riscos = "M112,92 C94,100 78,116 70,138 C63,160 62,190 64,222 M117,88 C142,97 162,113 170,138 C176,162 178,194 176,228 M125,79 C153,83 175,102 183,128 C188,150 190,180 188,212 M106,84 C90,88 76,99 68,116",
+            SobreFranja = t =>
+            {
+                t.Duro = true;
+                // o arco passa por cima da cabeça; a concha de perto cobre a orelha e a de longe quase some atrás do rosto
+                const string arco = "M56,148 C53,88 82,58 125,58 C169,58 194,88 188,146 L178,146 C182,98 162,71 125,71 C88,71 64,98 66,148 Z";
+                t.Lisa(arco, "#34353F"); t.Dentro(arco, d => { d.Pincel("M61,116 C67,86 90,65 124,63", "#5E606E", 3.4); d.Pincel("M184,120 C180,94 162,75 138,69", "#1F2027", 4); }); t.Contorno(Tela.Ler(arco), 2.6);
+                t.Forma("M57,137 C51,139 49.6,147 50,156 C50.4,166 53,173 59,174 C64,173 66,165 66,155 C66,146 63,137 57,137 Z", "#34353F", 2.6); t.Linha("M55,145 C53.6,150 53.8,158 55,164", "#6A6C7B", 2);
+                const string concha = "M181,133 C171,133 166.6,143 167,156 C167.4,169 172,178 181,178 C191,178 196.6,168 196.4,155 C196,142 191,133 181,133 Z";
+                t.Lisa(concha, "#34353F"); t.Dentro(concha, d => { Borda(d, concha, "#1F2027", -4, -5); d.Linha("M173,146 C174.6,140.6 178,138 182,138", "#7C7F90", 2.2); }); t.Contorno(Tela.Ler(concha), 2.8);
+                t.Forma("M182,144 C176.6,144 174.6,150 174.8,156 C175,163 178,168 182.6,168 C187.8,168 190,162 189.8,155.6 C189.6,149 187,144 182,144 Z", "#484A57", 1.6); t.Bola(182.4, 156, 2.4, "#F0913F", 0.9);
+            },
+            Roupa = t =>
+            {
+                t.Forma("M-13,-51 C-15,-44 -13.4,-38 -8.6,-33.6 L-1,-40.6 L6.8,-33.6 C11.6,-38 13.4,-44 12,-51 Z", "#F6F3EC", 1.6); t.Linha("M-1,-40.6 L-1,-48", "#B9B2A6", 1.3);
+                t.Linha("M-15,-44 C-14.6,-36 -7,-30.6 -1,-30.6 C6,-30.6 13.4,-36 14,-44", "#4B4D59", 2);
+                t.Linha("M-9,-27 L-9,-6 M-3,-28 L-3,-5 M3,-28 L3,-5 M9,-27 L9,-6", "#3B3D48", 1.5); t.Linha("M-21,-0.6 C-8,3 9,3 21,-0.6", "#4B4D59", 1.6);
+            },
+            NoBraco = (t, perto) => { t.Linha("M4,5 C7,6.6 9,6.4 11,5", "#4B4D59", 1.4); }, NoAntebraco = (t, perto) => { t.Linha("M12.4,-6 L12.4,6", "#4B4D59", 1.7); },
+            NaCoxa = (t, perto) => { t.Linha("M4,6 C8,4 13,4 17,6 M9,-7 L14,-5", "#A39377", 1.4); }, NaCanela = (t, perto) => { t.Linha("M11,-6 C13,-2 13,2 11,6", "#A39377", 1.4); },
+            Mania = "ergue", Objeto = Planner, Arremesso = CelularLonge, Efeito = Subindo(3, 196, 112, 58, (t, x, y) => { t.Bola(x, y, 8, "#F0913F", 1.4); t.Linha(G("M{0:0.#},{1:0.#} l3,3.4 l5.4,-6.6", x - 4.2, y + 0.2), "#FFFFFF", 2.2); }),
+            CaraNaMania = Feliz, Humores = new[] { Normal, Feliz, Sapeca }, Falas = new[] { "Entrei no modo caverna. Volto em seis meses, tá?", "Então. São três passos. O primeiro é levantar daí.", "Isso não é cansaço. É dopamina barata, né?", "Quer sair na frente de 99%? Começa fechando essa aba.", "Eu hackeei o meu cérebro. A senha era dormir cedo.", "Triplique a sua produtividade. Só que três vezes zero...", "Não é sobre força bruta. É sobre voltar amanhã.", "Meu segundo cérebro lembra. O primeiro tá no café.", "Bom, escondi o meu celular de mim. Enfim, cadê?", "Um pouco todo dia. É chato? É. Funciona? Funciona.", "A motivação foi embora às nove. O hábito ficou, né?", "Cinco minutinhos? Eu anotei os últimos. Foram quarenta." }, Bronca = "{0}? Isso aí é dopamina barata, tá?" }
     };
 
     // Desenhados, à espera da aprovação. Só a ferramenta de fotos enxerga; quando tiver cenas e interações, a ficha passa para Todos.

@@ -26,6 +26,8 @@ Billie Eilish e Olivia Rodrigo são homenagens de fã. As falas foram inventadas
 
 O 1155 do ET, do canal de hardware do YouTube, também é uma pessoa real e entra pelas mesmas regras: homenagem de fã, sem ligação com o canal. As falas foram inventadas, salvo as expressões que ele usa nos vídeos, e o desenho não copia a marca nem os logotipos dele.
 
+A Ana Jords, do canal de hábitos e produtividade do YouTube, também é uma pessoa real e entra pelas mesmas regras: homenagem de fã, sem ligação com o canal nem com o trabalho dela. As falas foram inventadas, salvo as expressões que ela usa nos vídeos. Aqui ela não vende nada, não promete resultado e não dá conselho profissional.
+
 ## Pedido de retirada
 
 É dono de uma obra ou uma das pessoas retratadas e quer que algo saia? Abra uma [issue](../../issues) dizendo o que é, e o conteúdo será retirado.

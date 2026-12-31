@@ -69,6 +69,7 @@ Cabelo castanho curto, penteado para trás, e o cavanhaque desenhado. Malha pret
 - **Homem de Ferro:** é ele mesmo de armadura. Ouve da oficina a junta que faz barulho e conserta reclamando.
 - **Olivia Rodrigo:** arruma o som dela e passa antes do show conferindo se tem buraco no palco.
 - **1155 do ET:** enxerga nele a própria caverna: sucata, pouco sono e só mais um teste. Deixa levar o que está na lixeira.
+- **Ana Jords:** ela elogia a entrega e reprova o sono. Mandado descansar na caverna, ele fez outro reator.
 
 ## Como reage
 - **Ao ser jogado:** faz a conta da queda em voz alta e quase acerta.
