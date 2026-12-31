@@ -1,0 +1,18 @@
+# Histórico de versões
+
+As mudanças que você percebe no programa, da mais nova para a mais antiga. O número de cada versão é a data e a hora em que ela foi montada, e todas ficam em [Publicações](../../releases). A lista técnica detalhada, com nomes de arquivo, fica no [GUIA-DE-PERSONAGENS](GUIA-DE-PERSONAGENS.md).
+
+## 31 de dezembro de 2026
+
+- **Instalação silenciosa.** O arquivo baixado se instala sozinho no primeiro clique, sem janela nenhuma, e fica no Menu Iniciar.
+- **Atualização automática.** Com o programa aberto, ele busca versão nova sozinho e troca num momento calmo, sem o personagem sumir. Com o programa fechado, nada acontece. Dá para desligar no menu.
+- **Código aberto.** O projeto virou software livre, com licença MIT. O programa deixou de usar qualquer imagem de fora: tudo é desenhado no código.
+
+## 30 de dezembro de 2026
+
+- **Primeira versão.** 14 personagens que vivem na tela — andam, correm, voam, escalam, sobem nas janelas e fazem cenas, cada um com o jeito do seu original.
+- **Pomodoro.** O personagem principal vira um relógio de foco, com pausas, rodadas e bloqueio de sites que distraem.
+- **Interações.** Cada dupla e cada trio conversa e se enrosca de um jeito próprio; dá para repetir o mesmo personagem (multiverso), e ele lembra o que já aconteceu.
+- **Bordões e falas.** Cada um solta frases famosas sozinho e reage às dos outros.
+- **Movimento com peso.** Sombra no chão, arrancada, freada, impacto, respiração, olhar que segue quem passa, cabelo que balança e reação a ser pego, jogado e sacudido.
+- **Reações ao dia.** Boceja de madrugada, comemora a cada três focos e reclama se você pula a pausa.
