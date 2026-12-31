@@ -8,7 +8,7 @@ $refs = 'WPF\PresentationCore','WPF\PresentationFramework','WPF\WindowsBase','WP
 $numero = if (Test-Path "$(Split-Path $PSScriptRoot)\.git") { [DateTime]::UtcNow.ToString('yyyy.MMdd.HHmm.ss') } else { '0.0.0.0' }
 $versao = Join-Path ([IO.Path]::GetTempPath()) "shimejis-versao-$PID.cs"
 "[assembly: System.Reflection.AssemblyVersion(""$numero"")]" | Set-Content $versao -Encoding ascii
-& "$net\csc.exe" /nologo /codepage:65001 /optimize /target:winexe "/out:$exe" "/win32icon:$(Split-Path $PSScriptRoot)\icone\icone.ico" $refs "$PSScriptRoot\*.cs" $versao "/resource:$PSScriptRoot\encontros.txt,encontros.txt"
+& "$net\csc.exe" /nologo /codepage:65001 /optimize /target:winexe "/out:$exe" "/win32icon:$(Split-Path $PSScriptRoot)\icone\icone.ico" $refs "$PSScriptRoot\*.cs" $versao "/resource:$PSScriptRoot\encontros.txt,encontros.txt" "/resource:$PSScriptRoot\instalar.ps1,instalar.ps1"
 Remove-Item $versao
 if ($LASTEXITCODE) { throw 'Não compilou. Se o programa estiver aberto, feche e tente de novo.' }
 

@@ -54,7 +54,7 @@ Programa de Windows em que personagens vivem na tela: andam, voam, escalam, sobe
 - Jogado em cima de outro, os dois fazem uma cena curta: cada um recebe do seu jeito.
 - O Tony veste e tira a armadura: fica de 18 a 28 minutos como Tony e de 12 a 20 como Homem de Ferro, ou troca na hora pelo menu.
 - O Gojo alterna entre três visuais: com a venda, sem nada e de óculos.
-- Atualização automática: o programa instalado busca a versão nova de hora em hora e abre de novo quando ninguém está no foco, na pausa nem em cena. Dá para desligar no menu.
+- Instalação silenciosa e atualização automática: o `MeusShimejis.exe` baixado se instala no primeiro clique, sem janela, e fica no Menu Iniciar. Depois busca versão nova de hora em hora; com o app fechado nada roda, e com ele aberto a versão nova entra num momento calmo (fora de foco, pausa, cena ou arraste), sem o personagem sumir. Dá para desligar no menu.
 - Balão de fala escuro e meio transparente, acima da cabeça, com uma linha por vez.
 - Símbolos de emoção na cabeça: veia de raiva, galo com estrelas, gota, risquinhos de surpresa e brilhos.
 - Cada um anda e corre do seu jeito, com velocidade própria (`Andar`, na ficha).
@@ -98,6 +98,7 @@ Toda mudança atualiza o [GUIA-DE-PERSONAGENS](GUIA-DE-PERSONAGENS.md) no mesmo 
 - `codigo/Boneco.cs`: poses, peso, sombra e desenho.
 - `codigo/Cabelo.cs`: cabelo em mechas soltas, de quem tem o cabelo comprido, no queixo ou preso, e o movimento das pontas de quem tem o cabelo curto.
 - `codigo/Atualizacao.cs`: busca e troca de versão. Quem publica é o `.github/workflows/publicar.yml`.
+- `codigo/Instalar.cs`: o exe baixado se instala sozinho no primeiro clique, chamando o `instalar.ps1` escondido.
 - `codigo/MeusShimejis.cs`: janela, passeio, física, menu e pomodoro.
 
 Depois de mudar:

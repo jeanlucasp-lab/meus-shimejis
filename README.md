@@ -35,29 +35,39 @@ O mínimo é uma estimativa a partir dessas medidas; ainda não foi testado num 
 
 ## Como instalar
 
-Não precisa instalar mais nada nem ser administrador.
+Precisa do Windows 10 ou 11. Há dois jeitos.
+
+### O jeito fácil (recomendado)
+
+1. Baixe o `MeusShimejis.exe` na [última versão](../../releases/latest).
+2. Dê dois cliques.
+
+Pronto: o personagem aparece, o programa fica no Menu Iniciar e passa a se atualizar sozinho. Não abre janela nenhuma, não precisa instalar mais nada nem ser administrador.
+
+Na primeira vez, o Windows pode mostrar uma tela azul (SmartScreen) dizendo que não conhece o programa, porque ele não é assinado. Clique em **Mais informações > Executar assim mesmo**. Isso acontece só nessa primeira vez.
+
+Para tirar: **Configurações do Windows > Aplicativos > Meus Shimejis**.
+
+### Montando do código (para mexer no programa)
 
 1. Clique em **Code > Download ZIP**, no alto desta página, e extraia a pasta.
 2. Abra a pasta extraída, clique com o botão direito num espaço vazio e escolha **Abrir no Terminal**.
-3. Monte o programa:
+3. Monte e instale:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File codigo\compilar.ps1
-```
-
-4. Instale:
-
-```powershell
 powershell -ExecutionPolicy Bypass -File codigo\instalar.ps1
 ```
 
-Ele abre sozinho e passa a aparecer no Menu Iniciar.
-
 ### Atualização automática
 
-Instalou uma vez, não precisa voltar aqui. Uns 20 segundos depois de abrir, e de hora em hora, ele procura versão nova nas [publicações](../../releases) deste projeto, baixa, confere se o arquivo chegou inteiro e abre de novo já atualizado. Nunca faz isso no meio de um foco, de uma pausa ou de uma cena: espera acabar. Os seus ajustes continuam iguais.
+Instalou uma vez, não precisa voltar aqui. Uns 20 segundos depois de abrir, e de hora em hora, ele procura versão nova nas [publicações](../../releases) deste projeto, baixa e confere se o arquivo chegou inteiro.
 
-Para desligar, clique com o botão direito e desmarque **Atualizar sozinho**. **Desligue também se você mudou as falas ou o código:** a versão nova apagaria a sua mudança. Sem internet, tudo continua funcionando: ele só tenta de novo a cada 5 minutos. O último erro fica em `atualizacao.txt`, na pasta do programa. A versão anterior fica guardada na pasta do programa, como `MeusShimejis.exe.antigo`.
+- **Com o programa fechado, nada acontece:** ele não roda sozinho, não baixa nada e nunca abre na sua frente. A busca só existe com o programa aberto.
+- **Com o programa aberto**, a troca acontece num momento calmo — fora de um foco, de uma pausa, de uma cena ou de um arraste. A versão nova aparece no lugar da antiga, sem o personagem sumir e sem roubar o foco de onde você está. Os seus ajustes continuam iguais.
+- **Sem internet**, tudo funciona igual; ele só tenta de novo a cada 5 minutos. O último erro fica em `atualizacao.txt`, na pasta do programa, e a versão anterior fica guardada como `MeusShimejis.exe.antigo`.
+
+Para desligar, clique com o botão direito e desmarque **Atualizar sozinho**. **Desligue também se você mudou as falas ou o código:** a versão nova apagaria a sua mudança.
 
 ## Como usar
 
@@ -129,7 +139,7 @@ Para mudar uma fala, edite `codigo/encontros.txt` (o começo do arquivo explica 
 - `MeusShimejis.exe`: o programa montado. O instalado é uma cópia dele, em `%LOCALAPPDATA%\Programs\Meus Shimejis`.
 - `sites.txt` e `preferencias.txt`: criados pelo programa, ao lado dele. Guardam os sites, o seu personagem, tamanho e lugar, quantos focos você fez no dia e os seus trios e se ele atualiza sozinho.
 - `vistas.txt`: as cenas que já passaram. Pode apagar para começar de novo.
-- `codigo/`: `MeusShimejis.cs` (funcionamento), `Fichas.cs` (cada personagem: cores, corpo, pose e rosto), `Cenas.cs` (cenas e falas de um só), `Pegadas.cs` (reação de cada um ao ser pego com o mouse), `Quedas.cs` (ao ser jogado), `Batidas.cs` (quando cai em cima de outro), `Dias.cs` (sono, comemoração e pausa pulada), `Encontros.cs` (movimentos das interações), `encontros.txt` (falas das interações), `Atualizacao.cs` (busca de versão nova), `Objetos.cs` (armas e objetos), `Personagens.cs` (rosto e cabelo), `Boneco.cs` (poses e movimento), `compilar.ps1`, que monta o programa de novo, e `instalar.ps1`, que instala ou atualiza neste PC (rode depois do `compilar.ps1`).
+- `codigo/`: `MeusShimejis.cs` (funcionamento), `Fichas.cs` (cada personagem: cores, corpo, pose e rosto), `Cenas.cs` (cenas e falas de um só), `Pegadas.cs` (reação de cada um ao ser pego com o mouse), `Quedas.cs` (ao ser jogado), `Batidas.cs` (quando cai em cima de outro), `Dias.cs` (sono, comemoração e pausa pulada), `Encontros.cs` (movimentos das interações), `encontros.txt` (falas das interações), `Atualizacao.cs` (busca de versão nova), `Instalar.cs` (instala no primeiro clique), `Objetos.cs` (armas e objetos), `Personagens.cs` (rosto e cabelo), `Boneco.cs` (poses e movimento), `compilar.ps1`, que monta o programa de novo, e `instalar.ps1`, que instala ou atualiza neste PC (rode depois do `compilar.ps1`).
 - `GUIA-DE-PERSONAGENS.md`: como criar um personagem do zero e o histórico das mudanças. `ferramentas/` tira fotos do programa para conferir o desenho.
 - `PROJETO.md`: o arquivo base, com as regras e decisões do projeto. `personagens/` tem a personalidade de cada um, `PENDENCIAS.md` tem as ideias para depois e `CLAUDE.md` faz o Claude ler o arquivo base sozinho.
 - `CONTRIBUTING.md`: como contribuir. `AVISO.md`: de quem são os personagens. `LICENSE`: a licença. `.github/`: a conferência automática do GitHub.

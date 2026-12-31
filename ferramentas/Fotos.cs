@@ -705,6 +705,13 @@ static class Vivo
         caso("aviso sem o programa: não mexe", "2027.101.5.0 " + soma, false, null);
         caso("nada publicado: não mexe", null, false, null);
         servidor.Close(); caso("sem internet: não mexe", null, false, null);
+
+        Func<string, bool> precisa = x => (bool)typeof(Instalar).GetMethod("PrecisaInstalar", Tudo).Invoke(null, new object[] { x });
+        Confere(!precisa(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Meus Shimejis\MeusShimejis.exe")), "a cópia instalada não se instala de novo");
+        string baixado = System.IO.Path.Combine(pasta, "baixado"); Directory.CreateDirectory(baixado);
+        Confere(precisa(System.IO.Path.Combine(baixado, "MeusShimejis.exe")), "exe baixado solto se instala");
+        string fonte = System.IO.Path.Combine(pasta, "fonte"); Directory.CreateDirectory(System.IO.Path.Combine(fonte, "codigo")); File.WriteAllText(System.IO.Path.Combine(fonte, @"codigo\MeusShimejis.cs"), "x");
+        Confere(!precisa(System.IO.Path.Combine(fonte, "MeusShimejis.exe")), "ao lado do código, roda sem instalar");
         Directory.Delete(pasta, true);
         Confere(!(bool)typeof(Atualizacao).GetMethod("Instalado", Tudo).Invoke(null, new object[] { typeof(Atualizacao).Assembly.Location }), "fora da pasta de instalação, não procura");
 

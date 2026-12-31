@@ -113,17 +113,17 @@ public class MeusShimejis : Window
     DateTime inicioClique;
 
     [STAThread]
-    static void Main()
+    static void Main(string[] a)
     {
-        bool unico;
-        using (new Mutex(true, "MeusShimejis", out unico))
-            if (unico)
-            {
-                // Janela pequena e transparente gasta menos sem a placa de vídeo.
-                RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;
-                new Application().Run(new MeusShimejis());
-            }
-        if (renascer) Process.Start(Assembly.GetExecutingAssembly().Location); // já é a versão nova, e a trava desta já saiu
+        if (Instalar.Garantir()) return; // cópia baixada solta: instala sem janela e abre a instalada
+        bool meu;
+        var trava = new Mutex(true, "MeusShimejis", out meu);
+        if (!meu && a.Length > 0 && a[0] == "--trocar") meu = trava.WaitOne(TimeSpan.FromSeconds(15)); // troca de versão: espera a anterior fechar e assume o lugar dela
+        if (!meu) return; // já há um aberto
+        // Janela pequena e transparente gasta menos sem a placa de vídeo.
+        RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;
+        new Application().Run(new MeusShimejis());
+        trava.ReleaseMutex();
     }
 
     // Companhia: até dois bonecos que só passeiam. Relógio, sites e preferências ficam com o principal, que é o dono deles.
@@ -1323,7 +1323,12 @@ public class MeusShimejis : Window
 
     void AtualizarRelogio(DateTime agora)
     {
-        if (Atualizacao.Pronta && !renascer && PodeRenascer) { renascer = true; Salvar(); Dispatcher.BeginInvoke(new Action(Close)); } // fecha depois deste quadro
+        if (Atualizacao.Pronta && !renascer && PodeRenascer)
+        {
+            try { Process.Start(new ProcessStartInfo(Assembly.GetExecutingAssembly().Location, "--trocar")); } // a nova espera esta fechar e aparece no mesmo lugar
+            catch { return; } // não consegui abrir a nova: fico com a atual e tento no próximo quadro
+            renascer = true; Salvar(); Dispatcher.BeginInvoke(new Action(Close));
+        }
         if (fim != null && agora >= fim) { AcabarEtapa(agora); SystemSounds.Exclamation.Play(); }
         Comemorar(agora);
         TimeSpan falta = fim == null ? resta : fim.Value - agora;
