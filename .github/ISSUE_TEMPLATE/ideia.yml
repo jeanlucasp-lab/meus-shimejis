@@ -1,0 +1,34 @@
+name: Dar uma ideia ou escrever uma fala
+description: Uma fala, uma cena entre personagens ou algo novo para o programa. Não precisa saber programar.
+title: "[ideia]: "
+labels: ["ideia"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: O que você traz?
+      options:
+        - Uma fala para um personagem
+        - Uma conversa ou cena entre personagens
+        - Uma ideia para o programa
+    validations:
+      required: true
+  - type: input
+    id: quem
+    attributes:
+      label: Para quais personagens?
+      description: Deixe em branco se a ideia é para o programa.
+      placeholder: "Ex.: Thor e Billie Eilish"
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Conte a ideia
+      description: |
+        Se for conversa, escreva como em um teatro: o nome e a fala. Curta é melhor, porque ela cabe em um balão.
+        Letra de música, romance e conteúdo sexual não entram.
+      placeholder: |
+        Capitão América: Tony, como eu aumento a letra do celular?
+        Homem de Ferro: Afasta os dois dedos, vovô.
+        Capitão América: Aumentou! E como volta?
+    validations:
+      required: true
